@@ -1,7 +1,53 @@
-1) Set prerequisites; get and build source ([Project README](https://github.com/apache/royale-asjs))
+- Set prerequisites; get and build source ([Project README](https://github.com/apache/royale-asjs))
 
-2) Download and install Visual Studio Code
+- Download and install [Visual Studio Code](https://code.visualstudio.com/)
 
-3) Do more stuff
+- Install Josh Tynjala's [asconfigc](https://www.npmjs.com/package/asconfigc), a command line utility for compiling AS/MXML projects
 
-4) Test editing using GitHub Wiki edit tool
+- Install the [AS/MXML VSCode Extension](https://nextgenactionscript.com) by the same author
+
+- Select a workspace in VSCode
+
+- Select SDK for workspace
+
+- Set up project:
+
+      project
+      |
+      + -- src
+      |    |
+      |    \ -- HelloFlexJS.mxml
+      |
+      + -- asconfig.json
+
+  - in '*asconfig.json*':
+
+    ```json
+    {
+	    "compilerOptions": {
+		    "targets": [
+			    "JSFlex"
+		    ]
+	    },
+	    "files": [
+		    "src/HelloFlexJS.mxml"
+	    ]
+    }
+    ```
+
+  - in '*src/HelloFlexJS.mxml*'
+
+    ```xml
+    <?xml version="1.0" encoding="utf-8"?>
+    <js:Application xmlns:fx="http://ns.adobe.com/mxml/2009" xmlns:js="library://ns.apache.org/flexjs/express">
+    	<js:initialView>
+    		<js:View>
+    			<js:Label text="Hello World" x="100" y="100"/>
+    		</js:View>
+    	</js:initialView>
+    </js:Application>
+    ```
+
+- Select the Debug panel in VSCode and hit the green arrow ('run') to build and run the application.
+
+- Hello World!
