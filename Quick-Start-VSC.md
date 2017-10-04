@@ -8,7 +8,7 @@
 
 - Select SDK for workspace
 
-- Set up project:
+- Set up project: (Note: [Yeoman can be used to automate this step](https://github.com/BowlerHatLLC/generator-flexjs).)
 
       project
       |
