@@ -6,6 +6,6 @@
 
     - [Visual Studio Code](https://github.com/apache/royale-asjs/wiki/Quick-Start-VSC)
 
-    - Moonshine
+    - Moonshine IDE
 
     - IntelliJ
