@@ -8,4 +8,4 @@
 
     - Moonshine IDE
 
-    - IntelliJ
+    - IntelliJ IDEA
