@@ -30,7 +30,7 @@ Future reports will contain information about:
       - Number of known installs
 
 ## TRADEMARKS
-Several PMC members wanted to allow another PMC member to use royalesdk.io to externally host some content to promote Apache Royale.  Trademarks denied use of that domain name. We might revisit the topic if and when there is a concrete reason to do so.
+Several PMC members wanted to allow another PMC member to use royalesdk.io and/or royalesdk.org to externally host some content to promote Apache Royale.  Trademarks denied use of that domain name. We might revisit the topic if and when there is a concrete reason to do so.
  
 ## SECURITY
 Nothing to report.
