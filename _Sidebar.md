@@ -10,9 +10,10 @@
 
     - IntelliJ IDEA
 
-## Migration
-- [From Flex](migrating-flex)
-- [From FlexJS](migrating-flexjs)
+## Project Setup & Migration
+- [Sample Build Scripts](build-scripts)
+- [Migrating From Flex](migrating-flex)
+- [Migrating From FlexJS](migrating-flexjs)
 
 ## Board Reports
 
