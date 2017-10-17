@@ -10,3 +10,7 @@ To run the script, save the script to a file ( i.e. `migrateflexjs.sh`) and plac
     find . -name "*" -type f -exec perl -i -ne 's/ns\.apache\.org\/flexjs/ns\.apache\.org\/royale/g;print;' {} \;
     find . -name "*" -type f -exec perl -i -ne 's/ROYALE_HOME/ROYALE_HOME/g;print;' {} \;
     find . -name "*" -type f -exec perl -i -ne 's/royale-config/royale-config/g;print;' {} \;
+    find . -name "asconfig.json" -type f -exec perl -i -ne 's/flexjs/royale/g;print;' {} \;
+    find . -name "asconfig.json" -type f -exec perl -i -ne 's/"config":\s?"flex"/"config": "royale"/g;print;' {} \;
+    find . -name "asconfig.json" -type f -exec perl -i -ne 's/JSFlex/JSRoyale/g;print;' {} \;
+    find . -name "tasks.json" -type f -exec perl -i -ne 's/--flexHome/--royaleHome/g;print;' {} \;
