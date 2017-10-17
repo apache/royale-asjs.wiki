@@ -2,21 +2,21 @@
 
 ## Tutorials
 
-- [Quick Start](https://github.com/apache/royale-asjs/wiki/Quick-Start)
+- [Quick Start](Quick-Start)
 
-    - [Visual Studio Code](https://github.com/apache/royale-asjs/wiki/Quick-Start-VSC)
+    - [Visual Studio Code](Quick-Start-VSC)
 
     - Moonshine IDE
 
     - IntelliJ IDEA
 
 ## Migration
-- From Flex
-- From FlexJS
+- [From Flex](migrating-flex)
+- [From FlexJS](migrating-flexjs)
 
 ## Board Reports
 
-- [Board Reports](https://github.com/apache/royale-asjs/wiki/Board-Reports)
+- [Board Reports](Board-Reports)
 
-    - [October 2017](https://github.com/apache/royale-asjs/wiki/Board-Report-2017-10)
+    - [October 2017](Board-Report-2017-10)
     - [January 2018](Board-Report-2018-1)
