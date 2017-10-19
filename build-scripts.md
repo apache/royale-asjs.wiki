@@ -10,7 +10,7 @@ Here's a collection of sample scripts which can be used as a starting point for 
 ### Ant Scripts
 - Application Script
 - Library Script
-- Typedef Script
+- [Typedef Script](typedef-ant)
 
 ### Maven
 - Maven experts??
