@@ -1,4 +1,4 @@
-## Sample Config File for Typdefs
+## Sample Config File for Typedefs
 
 To use this file:
 
