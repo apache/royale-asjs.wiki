@@ -10,6 +10,9 @@ To use this script, you need the following:
   - main
     - config
       - compile-as-config.xml
+- typdefs
+  - js.swc (copy the js.swc file from the SDK)
+
 2. Create the `compile-as-config.xml` using the [provided template](typedef-config-file).
 3. Create the `build.xml` file at the root of your project.
 4. Replace `PROJECT_NAME` with the name of your project.
