@@ -18,7 +18,7 @@ There are no issues requiring board attention at this time.
 ## COMMUNITY
 The community is still working through the transition from Apache Flex to Apache Royale.  There is much documentation remaining to be transitioned from the Apache Flex wiki to some place in Apache Royale.
 
-Currently, users@royale has 38 (up from 29) subscribers and dev@royale has 47 (up from 42) subscribers.  We hope to find some new contributors among these new people.
+Currently, users@royale has 38 subscribers (up from 29) and dev@royale has 47 (up from 42) subscribers.  We are not sure why more folks from the Flex mailing lists haven't subscribed to Royale, but I think once we get our website and documentation moved over we will ask again on the Flex lists to see if folks want to come over.
 
 We have not added any new committers or PMC members yet.
 
