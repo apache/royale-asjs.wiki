@@ -1,0 +1,1 @@
+Royale Board Report for November 2017
