@@ -24,3 +24,4 @@
 
 ## User Manual
 - [User Manual](User-Manual)
+    - [Tips](Tips)
