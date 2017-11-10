@@ -1,4 +1,4 @@
-## Tips
+## Contents
 - [Transferring Beads](#transferring-beads)
 - [Another Tip Here](#another-tip-here)
 
@@ -41,8 +41,8 @@ After the View bead creates the sub-component (Container for the Panel), add the
         // continue creating the contentArea
     }
 
-Add the sub-component to the strand. Now that the sub-component has the bead in its list, it will not supplant that with a bead pre-defined for the sub-component in the sub-component's style definition. [Back to top](#tips)
+Add the sub-component to the strand. Now that the sub-component has the bead in its list, it will not supplant that with a bead pre-defined for the sub-component in the sub-component's style definition. [Back to top](#contents)
 
 ## Another Tip Here
 
-Lorem ipsum.[Back to top](#tips)
+Lorem ipsum.[Back to top](#contents)
