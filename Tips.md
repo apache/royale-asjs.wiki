@@ -1,3 +1,7 @@
+## Tips
+- [Transferring Beads](#transferring-beads)
+- [Another Tip Here](#another-tip-here)
+
 ## Transferring Beads
 
 It is possible to transfer beads from one component strand to another, but it must be done at the right point within the strand life cycle.
