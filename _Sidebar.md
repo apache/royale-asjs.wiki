@@ -6,7 +6,7 @@
     - [Visual Studio Code](Quick-Start-VSC)
     - Moonshine IDE
     - IntelliJ IDEA
-    - [Flash Builder 4.7)(Flash-Builder-4.7)
+    - [Flash Builder 4.7](Flash-Builder-4.7)
 
 ## Setup & Migration
 - [Sample Build Scripts](build-scripts)
