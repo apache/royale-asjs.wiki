@@ -42,7 +42,7 @@ This tool is currently only available as source code. This means that it will ha
 npm install -g webassembly-binary-toolkit
 ```
 
-> Note: this will take a considerable time to finish!
+> Note: this will take a considerable amount of time to finish!
 
 # Your first Royale AS2WASM project
 
