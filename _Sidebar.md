@@ -25,4 +25,4 @@
 ## User Manual
 - [User Manual](User-Manual)
     - [Tips](Tips)
-- [wastc (Actionscript -> WebAssembly)](User-Manual-WAST)
+- [AS2WASM (Actionscript -> WebAssembly)](User-Manual-AS2WASM)
