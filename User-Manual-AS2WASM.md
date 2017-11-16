@@ -12,7 +12,8 @@ Your system will need to have the following tools available/installed:
 The build of *wat2wasm* requires *make* and *CMake* to be installed on your computer:
 
 make: <https://www.google.com/search?q=install+make>
-cmake: <https://cmake.org/download/>
+
+Cmake: <https://cmake.org/download/>
 
 - **PATH**
 
