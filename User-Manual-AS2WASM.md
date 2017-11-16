@@ -21,16 +21,12 @@ git checkout feature/wast
 
 ## Build the code
 
-Now we build all the projects in the repos by running:
+Now we build the compiler project by running:
 
 ```bash
-ant super-clean all
+cd royale-compiler
+ant sdk
 ```
-
-> Note: I get build fails during some of the asjs framework project tests. I locally commented out or removed these bits of code:
-> 
-> - comment out the ant task in the 'CoreTest' target in *frameworks/build.xml*
-> - remove the 'test' dependency from the 'main' target in *frameworks/projects/Basic/build.xml*
 
 ## WAT2WASM
 
