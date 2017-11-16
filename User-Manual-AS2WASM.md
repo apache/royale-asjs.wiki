@@ -7,7 +7,7 @@ Your system will need to have the following tools available/installed:
 - [Node and npm](https://docs.npmjs.com/getting-started/installing-node)
 - [playerglobal.swc](https://github.com/apache/royale-asjs#playerglobalswc)
 
-### Make and CMake
+### *make* and *CMake*
 
 The build of *wat2wasm* requires *make* and *CMake* to be installed on your computer:
 
@@ -23,7 +23,7 @@ cmake: <https://cmake.org/download/>
   export PATH=/Applications/CMake.app/Contents/bin:$PATH
   ```
 
-### WAT2WASM
+### *wat2wasm*
 
 The compiler puts out '.wat' files (WebAssembly Text format). In order to compile these files into the binary '.wasm', we have to use the *wat2wasm* tool.
 
