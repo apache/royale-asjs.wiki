@@ -23,6 +23,16 @@ The build of *wat2wasm* requires *make* and *CMake* to be installed on your comp
   export PATH=/Applications/CMake.app/Contents/bin:$PATH
   ```
 
+### WAT2WASM
+
+The compiler puts out '.wat' files (WebAssembly Text format). In order to compile these files into the binary '.wasm', we have to use the *wat2wasm* tool.
+
+```bash
+npm install -g webassembly-binary-toolkit
+```
+
+> Note: this will take a considerable amount of time to finish!
+
 ## Get the code
 
 To use Royale WAST you need - for now - to get and set up 2 git repos:
@@ -45,16 +55,6 @@ Now we build the compiler project by running:
 cd royale-compiler
 ant sdk
 ```
-
-## WAT2WASM
-
-The compiler puts out '.wat' files (WebAssembly Text format). In order to compile these files into the binary '.wasm', we have to use the *wat2wasm* tool.
-
-```bash
-npm install -g webassembly-binary-toolkit
-```
-
-> Note: this will take a considerable amount of time to finish!
 
 # Your first Royale AS2WASM project
 
