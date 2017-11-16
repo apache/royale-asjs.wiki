@@ -33,37 +33,24 @@ npm install -g webassembly-binary-toolkit
 
 > Note: this will take a considerable amount of time to finish!
 
-## Get the code
+## Get and build the code
 
-To use Royale WAST you need - for now - to get and set up 2 git repos:
+To use Royale WAST you need - for now - to get and (partially) build 2 git repos:
 
 ```bash
 git clone https://github.com/apache/royale-compiler.git royale-compiler
 cd royale-compiler
 git checkout feature/wast
+ant sdk
 cd ..
 git clone https://github.com/apache/royale-asjs.git royale-asjs
 cd royale-asjs
 git checkout feature/wast
-```
-
-## Build the code
-
-Now we build the compiler project by running:
-
-```bash
-cd royale-compiler
-ant sdk
+cd wast
+npm run dev-build
 ```
 
 # Your first Royale AS2WASM project
-
-## Build the 'wastc' compiler
-
-```bash
-cd royale-asjs/wast
-npm run dev-build
-```
 
 ## Create a project
 
