@@ -10,8 +10,7 @@ You need to upgrade Flash Builder to run with Java 7 or Java 8. This link will t
 # Build Royale SDK
 
 > As of this writing, a special installer is not yet working for Royale, so these instructions
-> use the Github Royale repository. There are also special launch configuration tools that
-> can help you use Flash Builder with Royale, but they are not yet working as of this writing.
+> use the Github Royale repository.
 
 Clone the royale-asjs repository for Royale SDK from Github. Once that has done, build it in its entirety:
 
