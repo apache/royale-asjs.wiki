@@ -88,6 +88,6 @@ At this point you can create, run, and debug Royale applications from Flash Buil
 Flash Builder normally builds applications to run in the Flash Player. But Royale is designed to also run as JavaScript/HTML natively in the browser. To do this, your Royale ActionScript and MXML files need to be cross-compiled (or "transpiled") into JavaScript. Flash Builder can do this a launch configuration tool.
 
 1. Select either your project in the Package Explorer or select the main application MXML file.
-1. From the "Run" menu, pick "External Tools" and "ASJSC (Debug Build)"
+1. From the "Run" menu, pick "External Tools" and "Royale (FalconJX Debug Build)"
 
 Flash Builder will launch the compiler to convert your application into JavaScript. The result be in the bin/js-debug directory. In that directory will be an index.html file you can open from your browser.
