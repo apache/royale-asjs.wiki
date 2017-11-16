@@ -1,9 +1,27 @@
 # Prepare
 ## Set up your system
 
-Install [Node.js and NPM](https://nodejs.org/en/download/).
+Your system will need to have the following tools available/installed:
+- [Java](https://github.com/apache/royale-asjs#java)
+- [Ant](https://github.com/apache/royale-asjs#ant)
+- [Node and npm](https://docs.npmjs.com/getting-started/installing-node)
+- [playerglobal.swc](https://github.com/apache/royale-asjs#playerglobalswc)
 
-Next, set up the requirements for the Royale ASJS SDK, following [these instructions](https://github.com/apache/royale-asjs#prerequisites).
+### Make and CMake
+
+The build of *wat2wasm* requires make and CMake to be installed on your computer:
+
+- make: <https://www.google.com/search?q=install+make>
+- cmake: <https://cmake.org/download/>
+
+**PATH**
+
+  Add the bin directory of CMake to the PATH:
+
+  On a Mac, set PATH to
+  ```bash
+  export PATH=/Applications/CMake.app/Contents/bin:$PATH
+  ```
 
 ## Get the code
 
@@ -31,8 +49,6 @@ ant sdk
 ## WAT2WASM
 
 The compiler puts out '.wat' files (WebAssembly Text format). In order to compile these files into the binary '.wasm', we have to use the *wat2wasm* tool.
-
-This tool is currently only available as source code. This means that it will have to be compiled on your system. For this you'll need to have the following tools installed: [make](https://www.google.com/search?q=install+make) and [CMAKE](https://cmake.org/download/). Make sure that CMAKE is on your PATH ("export PATH=/Applications/CMake.app/Contents/bin:$PATH"), then run:
 
 ```bash
 npm install -g webassembly-binary-toolkit
