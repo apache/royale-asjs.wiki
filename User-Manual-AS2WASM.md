@@ -36,7 +36,7 @@ npm run build
 ## Create a project
 
 ```bash
-cd royale-asjs/wast
+cd royale-asjs/as2wasm
 npm run create-project -- -dir=[root dir] -name=[project name]
 ```
 
