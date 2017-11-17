@@ -5,7 +5,7 @@ Your system will need to have the following tools available/installed:
 - [Java](https://github.com/apache/royale-asjs#java)
 - [Ant](https://github.com/apache/royale-asjs#ant)
 - [Node and npm](https://docs.npmjs.com/getting-started/installing-node)
-- [mak](https://www.google.com/search?q=install+make)
+- [make](https://www.google.com/search?q=install+make)
 - [Cmake](https://cmake.org/download/)
   - **PATH**
 
