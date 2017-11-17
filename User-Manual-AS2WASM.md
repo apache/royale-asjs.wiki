@@ -1,5 +1,4 @@
-# Prepare
-## Set up your system
+# Set up your system
 
 Your system will need to have the following tools available/installed:
 - [Java](https://github.com/apache/royale-asjs#java)
@@ -17,7 +16,7 @@ Your system will need to have the following tools available/installed:
     ```
 
 
-## Get and build the code
+# Get and build the code
 
 To use *as2wasm* you need to get and partially build a git repo:
 
