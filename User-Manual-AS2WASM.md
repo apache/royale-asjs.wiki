@@ -24,7 +24,6 @@ To use *as2wasm* you need to get and partially build a git repo:
 git clone https://github.com/apache/royale-asjs.git
 cd royale-asjs
 git checkout feature/as2wasm
-git pull
 cd as2wasm
 npm run build
 ```
