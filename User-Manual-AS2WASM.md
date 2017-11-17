@@ -36,7 +36,7 @@ cd as2wasm
 npm run build
 ```
 
-> Note: this will take a considerable amount of time to finish!
+> Note: the build will take a long time to finish!
 
 # Your first *as2wasm* project
 
