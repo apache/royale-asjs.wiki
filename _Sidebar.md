@@ -10,6 +10,7 @@
 
 ## Setup & Migration
 - [Sample Build Scripts](build-scripts)
+    - [Build Apache Royale with Maven](Build-Apache-Royale-with-Maven)
 - [Migrating From Flex](migrating-flex)
 - [Migrating From FlexJS](migrating-flexjs)
 
