@@ -5,28 +5,20 @@ Your system will need to have the following tools available/installed:
 - [Java](https://github.com/apache/royale-asjs#java)
 - [Ant](https://github.com/apache/royale-asjs#ant)
 - [Node and npm](https://docs.npmjs.com/getting-started/installing-node)
-- [playerglobal.swc](https://github.com/apache/royale-asjs#playerglobalswc)
+- [mak](https://www.google.com/search?q=install+make)
+- [Cmake](https://cmake.org/download/)
+  - **PATH**
 
-### *make* and *CMake*
+    Add the bin directory of CMake to the PATH:
 
-The build of *wat2wasm* requires *make* and *CMake* to be installed on your computer:
-
-make: <https://www.google.com/search?q=install+make>
-
-Cmake: <https://cmake.org/download/>
-
-- **PATH**
-
-  Add the bin directory of CMake to the PATH:
-
-  On a Mac, set PATH to
-  ```bash
-  export PATH=/Applications/CMake.app/Contents/bin:$PATH
-  ```
+    On a Mac, set PATH to
+    ```bash
+    export PATH=/Applications/CMake.app/Contents/bin:$PATH
+    ```
 
 ## Get and build the code
 
-To use *as2wasm* you need - for now - to get and partially build a git repo:
+To use *as2wasm* you need to get and partially build a git repo:
 
 ```bash
 git clone https://github.com/apache/royale-asjs.git
