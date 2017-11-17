@@ -36,7 +36,7 @@ npm install -g webassembly-binary-toolkit
 
 ## Get and build the code
 
-To use Royale WAST you need - for now - to get and (partially) build 2 git repos:
+To use Royale WAST you need - for now - to get and (partially) build a git repo:
 
 ```bash
 git clone https://github.com/apache/royale-asjs.git
