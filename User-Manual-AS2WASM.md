@@ -46,7 +46,7 @@ cd as2wasm
 npm run build
 ```
 
-# Your first Royale AS2WASM project
+# Your first *as2wasm* project
 
 ## Create a project
 
