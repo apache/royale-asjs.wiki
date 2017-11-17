@@ -1,5 +1,3 @@
-> THIS PAGE IS STILL UNDER CONSTRUCTION <
-
 Follow these instructions to use Flash Builder 4.7 for developing Royale applications. These instructions will guide you through building the Royale SDK and making modifications to your Flash Builder 4.7 installation so that it recognizes Royale.
 
 # Modify Flash Builder 4.7 Installation
@@ -9,16 +7,17 @@ You need to upgrade Flash Builder to run with Java 7 or Java 8. This link will t
 
 # Build Royale SDK
 
-> As of this writing, a special installer is not yet working for Royale, so these instructions
-> use the Github Royale repository.
+> As of this writing, a release-copy installer is not yet working for Royale, so these instructions
+> use a nightly build of Royale instead. Bear in mind that a nightly build is not guaranteed to work. Unlike an official release - 
+> which is checked and tested by members of the Apache Royale committee - a nightly build is just an assembly of that day's 
+> commits to the repository. We try to make sure it always works, but sometimes it is broken. Should that happen, try a day
+> earlier.
 
-Clone the royale-asjs repository for Royale SDK from Github. Once that has done, build it in its entirety:
+Download a nightly build of the Apache Royale SDK: <http://apacheflexbuild.cloudapp.net:8080/job/royale-asjs/>
 
-    % ant
+Once downloaded, decompress it. The resulting directory contains binary executables for the Royale compiler as well as source and binaries for the Royale application frameworks.
 
-This will build Royale ASJS, downloading third-party software as needed (you will need to answer some questions along the way).
-
-Once the build has completed, you need to turn this into an SDK that Flash Builder 4.7 will recognize.
+At this point you need to turn this into an SDK that Flash Builder 4.7 will recognize.
 
     % ant -f InstallAdobeSDKs.xml
 
