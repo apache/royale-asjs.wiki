@@ -16,7 +16,6 @@ Your system will need to have the following tools available/installed:
     export PATH=/Applications/CMake.app/Contents/bin:$PATH
     ```
 
-
 # Get and build the code
 
 To use *as2wasm* you need to get and partially build a git repo:
@@ -32,6 +31,9 @@ npm run build
 
 > Note: the build will take a long time to finish!
 
+### Global var
+
+- For now, create a system variable *WAT2WASM_HOME* and set it to the absolute path of the *wat2wasm* binary the setup just created (e.g. '/usr/local/lib/node_modules/webassembly-binary-toolkit/wabt/bin'). This should not be needed for the final version...
 
 # Your first *as2wasm* project
 
