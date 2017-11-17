@@ -13,7 +13,7 @@ Here's a collection of sample scripts which can be used as a starting point for 
 - [Typedef Script](typedef-ant)
 
 ### Maven
-- [https://github.com/apache/royale-asjs/wiki/Build-Apache-Royale-with-Maven]
+- [Build-Apache-Royale-with-Maven]
 
 ### Travis
 - sample yml files for compiling using Travis...
