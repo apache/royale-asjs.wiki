@@ -24,16 +24,6 @@ Cmake: <https://cmake.org/download/>
   export PATH=/Applications/CMake.app/Contents/bin:$PATH
   ```
 
-### *wat2wasm*
-
-The compiler puts out '.wat' files (WebAssembly Text format). In order to compile these files into the binary '.wasm', we have to use the *wat2wasm* tool.
-
-```bash
-npm install -g webassembly-binary-toolkit
-```
-
-> Note: this will take a considerable amount of time to finish!
-
 ## Get and build the code
 
 To use *as2wasm* you need - for now - to get and partially build a git repo:
@@ -45,6 +35,8 @@ git checkout feature/as2wasm
 cd as2wasm
 npm run build
 ```
+
+> Note: this will take a considerable amount of time to finish!
 
 # Your first *as2wasm* project
 
