@@ -16,6 +16,7 @@ Your system will need to have the following tools available/installed:
     export PATH=/Applications/CMake.app/Contents/bin:$PATH
     ```
 
+
 ## Get and build the code
 
 To use *as2wasm* you need to get and partially build a git repo:
@@ -29,6 +30,7 @@ npm run build
 ```
 
 > Note: the build will take a long time to finish!
+
 
 # Your first *as2wasm* project
 
