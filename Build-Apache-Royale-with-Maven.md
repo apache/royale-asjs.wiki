@@ -33,8 +33,8 @@ It also has a feature of **assembling a fully functional Royale distribution** i
     `git clone https://github.com/apache/royale-compiler.git royale-compiler`
 
     2. Go into the new directory:
-    `cd royale-compiler
-    git checkout develop'
+    `.   cd royale-compiler
+         git checkout develop'
 
     3. Build the compiler:
     `mvn -s settings-template.xml clean install`
