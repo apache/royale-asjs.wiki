@@ -61,9 +61,6 @@ It also has a feature of **assembling a fully functional Royale distribution** i
     mvn -s settings-template.xml -DskipITs clean install
     ```
 
-     Note: we are fixing the text due to the migration, so you need to add -DskipTests to the line above to get a    successful build. We'll remove this line when we fix all the test.
-
-
 5. Build Typedefs (royale-typedefs)
 
     1. Clone:
