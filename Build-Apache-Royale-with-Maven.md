@@ -18,7 +18,7 @@ It also has a feature of **assembling a fully functional Royale distribution** i
 3. Download the "Flash Player projector content debugger" for your system from: https://www.adobe.com/support/flashplayer/debug_downloads.html (The Browser plugin or ActiveX component will not work)
     1. Set an environment variable called FLASHPLAYER_DEBUGGER and set it to the path of the Flash Debug Player executable (On windows and Linux machined this is trivial as you simply provide the full path (including the executable name), on Mac's this will look something like this: {Place the Player is installed to}/Flash Player.app/Contents/MacOS/Flash Player Debugger)
 
-     Example for Windows: 
+     Example for Windows:
     `FLASHPLAYER_DEBUGGER=C:\Program Files\Adobe\Flash\flashplayer_22_sa_debug.exe`
 
      Example for Linux:
@@ -51,7 +51,7 @@ It also has a feature of **assembling a fully functional Royale distribution** i
 5. Build Typedefs (royale-typedefs)
 
     1. Clone:
-    `git clone https://github.com/apache/royale-typedefs.git royale-typedefs
+    `git clone https://github.com/apache/royale-typedefs.git royale-typedefs`
 
     2. Go into the new directory:
     `cd royale-typedefs
