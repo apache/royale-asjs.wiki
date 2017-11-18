@@ -83,7 +83,7 @@ It also has a feature of **assembling a fully functional Royale distribution** i
 
     1. Clone:
     ```
-    git clone https://git-wip-us.apache.org/repos/asf/royale-asjs.git royale-asjs
+    git clone https://github.com/apache/royale-asjs.git royale-asjs
     ```
 
     2. Go into the new directory:
