@@ -97,16 +97,17 @@ It also has a feature of **assembling a fully functional Royale distribution** i
     mvn -s settings-template.xml clean install
     ```
 
-### Build distribution (Royale SDK) with Maven
+   Now you have compiler, typedefs and framework ready. If you want to make some modification you can make the change and build only the part that was modified and you'll be ready to use it in your own project.
 
-    optionally you can also build the distribution binaries:
-    ```
-    mvn -s settings-template.xml -P build-distribution clean install
-    ```
+   ### Build distribution (Royale SDK) with Maven
+   Optionally you can also build the distribution binaries:
+   ```
+   mvn -s settings-template.xml -P build-distribution clean install
+   ```
 
-    optionally you can also build the distribution binaries and a local distribution (including dependencies for Flash, AIR) in a local directory:
-    ```
-    mvn -s settings-template.xml -DdistributionTargetFolder={pathToDistributionDirectory} -P build-distribution clean install
-    ```
+   Optionally you can also build the distribution binaries and a local distribution (including dependencies for Flash, AIR) in a local directory:
+   ```
+   mvn -s settings-template.xml -DdistributionTargetFolder={pathToDistributionDirectory} -P build-distribution clean install
+   ```
 
-The reason for specifying the "-s settings-template.xml" is that we currently are using unreleased artifacts for the mavenizer. If we don't explicitly tell maven to also look in the Apache Snapshot Repo, it will not find these. This option will no longer be needed as soon as we have released the Mavenizer for a first time.
+>The reason for specifying the "-s settings-template.xml" is that we currently are using unreleased artifacts for the mavenizer. If we don't explicitly tell maven to also look in the Apache Snapshot Repo, it will not find these. This option will no longer be needed as soon as we have released the Mavenizer for a first time.
