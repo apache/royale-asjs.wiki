@@ -102,6 +102,8 @@ It also has a feature of **assembling a fully functional Royale distribution** i
     mvn -s settings-template.xml -P build-distribution clean install
     ```
 
+## Build distribution (Royale SDK) with Maven
+
     optionally you can also build the distribution binaries and a local distribution (including dependencies for Flash, AIR) in a local directory:
     ```
     mvn -s settings-template.xml -DdistributionTargetFolder={pathToDistributionDirectory} -P build-distribution clean install
