@@ -32,6 +32,6 @@ Docs are the repository that holds and maintain the documentation for Apache Roy
 
 ### Royale Website
 
-Website holds the Apache Royale official website shown at (http://royale.apache.org)
+Website holds the Apache Royale official website shown at [http://royale.apache.org](http://royale.apache.org)
 
 [https://github.com/apache/royale-website](https://github.com/apache/royale-website)
