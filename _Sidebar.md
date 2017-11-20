@@ -4,7 +4,7 @@
 
 - [Quick Start](Quick-Start)
     - [Visual Studio Code](Quick-Start-VSC)
-    - Moonshine IDE
+    - [Moonshine IDE](Moonshine-IDE)
     - IntelliJ IDEA
     - [Flash Builder 4.7](Flash-Builder-4.7)
 
