@@ -46,7 +46,12 @@ It also has a feature of **assembling a fully functional Royale distribution** i
     git checkout develop
     ```
 
-    3. Build the compiler:
+    3. Build the compiler utilities (if needed):
+    ```
+    mvn -s settings-template.xml clean install -P utils
+    ```
+
+    4. Build the compiler:
     ```
     mvn -s settings-template.xml clean install
     ```
