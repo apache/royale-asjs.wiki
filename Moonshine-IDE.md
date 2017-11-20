@@ -6,6 +6,9 @@ Follow these instructions to use [Moonshine IDE](http://moonshine-ide.com/) for 
      - In the "**Default Apache Flex or FlexJS SDK**" section, choose "**Change**".
      - Click on the "**+**" button to locate the directory of the downloaded SDK.
 
+### Notable Known Issues
+Moonshine IDE currently is not fully compatible with Apache Royale compiler, because Nightly build include `fxg-base-class` option that did not exists in compiler 0.8.0 which has been used in IDE for code completion support. A temporary workaround which allows to have full experience of usage is to remove line `<fxg-base-class>flash.display.Sprite</fxg-base-class>` from file `frameworks\flex-config.xml` downloaded Royale SDK.
+
 # Create Royale project
 This functionality will be available in version 1.7.0.
 
