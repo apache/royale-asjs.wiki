@@ -1,4 +1,6 @@
-Follow these instructions to use [Moonshine IDE](http://moonshine-ide.com/) for developing Apache Royale applications. From version [1.6.1](https://github.com/prominic/Moonshine-IDE/releases/tag/v1.6.1), Moonshine IDE has started to partially support Apache Royale. In the upcoming version 1.7.0, the missing functionalities will be available.
+Follow these instructions to use [Moonshine IDE](http://moonshine-ide.com/) for developing Apache Royale applications. 
+
+From version [1.6.1](https://github.com/prominic/Moonshine-IDE/releases/tag/v1.6.1), Moonshine IDE has started to partially support Apache Royale. In the upcoming version 1.7.0, the missing functionalities will be available.
 
 # Add the Royale SDK
   1. Start Moonshine IDE and open its settings by clicking "**File**" menu and "**Settings**".
