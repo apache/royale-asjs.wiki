@@ -3,7 +3,7 @@
 ## Tutorials
 
 - [Quick Start](Quick-Start)
-    - [Visual Studio Code](Quick-Start-VSC)
+    - [Visual Studio Code](Visual-Studio-Code)
     - [Moonshine IDE](Moonshine-IDE)
     - [IntelliJ IDEA](IntelliJ-IDEA)
     - [Flash Builder 4.7](Flash-Builder-4.7)
