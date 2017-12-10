@@ -18,10 +18,9 @@
 
 ## Board Reports
 
-- [Board Reports](Board-Reports)
-    - [October 2017](Board-Report-2017-10)
-    - [November 2017](Board-Report-2017-11)
-    - [January 2018](Board-Report-2018-1)
+- [Board Report Overview](Board-Report-Overview)
+- [Current Board Report](Board-Report-2017-12)
+- [Report Archive](Board-Report-Archives)
 
 ## User Manual
 - [User Manual](User-Manual)
