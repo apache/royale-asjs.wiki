@@ -3,13 +3,15 @@
 ## Tutorials
 
 - [Quick Start](Quick-Start)
-    - [Visual Studio Code](Quick-Start-VSC)
-    - Moonshine IDE
-    - IntelliJ IDEA
+    - [Visual Studio Code](Visual-Studio-Code)
+    - [Moonshine IDE](Moonshine-IDE)
+    - [IntelliJ IDEA](IntelliJ-IDEA)
     - [Flash Builder 4.7](Flash-Builder-4.7)
 
 ## Setup & Migration
+- [Source Code Repositories](Apache-Royale-Source-Code-Repositories)
 - [Sample Build Scripts](build-scripts)
+    - [Build Apache Royale with Maven](Build-Apache-Royale-with-Maven)
 - [Migrating From Flex](migrating-flex)
 - [Migrating From FlexJS](migrating-flexjs)
 

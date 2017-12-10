@@ -1,58 +1,45 @@
-# Prepare
-## Set up your system
+# Set up your system
 
-Install [Node.js and NPM](https://nodejs.org/en/download/).
+Your system will need to have the following tools available/installed:
+- [Java](https://github.com/apache/royale-asjs#java)
+- [Ant](https://github.com/apache/royale-asjs#ant)
+- [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+- [Node and npm](https://docs.npmjs.com/getting-started/installing-node)
+- [make](https://www.google.com/search?q=install+make)
+- [Cmake](https://cmake.org/download/)
+  - **PATH**
 
-Next, set up the requirements for the Royale ASJS SDK, following [these instructions](https://github.com/apache/royale-asjs#prerequisites).
+    Add the bin directory of CMake to the PATH:
 
-## Get the code
+    On a Mac, set PATH to
+    ```bash
+    export PATH=/Applications/CMake.app/Contents/bin:$PATH
+    ```
 
-To use Royale WAST you need - for now - to get and set up 2 git repos:
+# Get and build the code
+
+To use *as2wasm* you need to get and partially build a git repo:
 
 ```bash
-git clone https://github.com/apache/royale-compiler.git royale-compiler
-cd royale-compiler
-git checkout feature/wast
-cd ..
-git clone https://github.com/apache/royale-asjs.git royale-asjs
+git clone https://github.com/apache/royale-asjs.git
 cd royale-asjs
-git checkout feature/wast
+git checkout feature/as2wasm
+cd as2wasm
+npm run build
 ```
 
-## Build the code
+> Note: the build will take a long time to finish!
 
-Now we build the compiler project by running:
+### Global var
 
-```bash
-cd royale-compiler
-ant sdk
-```
+- For now, create a system variable *WAT2WASM_HOME* and set it to the absolute path of the *wat2wasm* binary the setup just created (e.g. '/usr/local/lib/node_modules/webassembly-binary-toolkit/wabt/bin'). This should not be needed for the final version...
 
-## WAT2WASM
-
-The compiler puts out '.wat' files (WebAssembly Text format). In order to compile these files into the binary '.wasm', we have to use the *wat2wasm* tool.
-
-This tool is currently only available as source code. This means that it will have to be compiled on your system. For this you'll need to have the following tools installed: [make](https://www.google.com/search?q=install+make) and [CMAKE](https://cmake.org/download/). Make sure that CMAKE is on your PATH ("export PATH=/Applications/CMake.app/Contents/bin:$PATH"), then run:
-
-```bash
-npm install -g webassembly-binary-toolkit
-```
-
-> Note: this will take a considerable amount of time to finish!
-
-# Your first Royale AS2WASM project
-
-## Build the 'wastc' compiler
-
-```bash
-cd royale-asjs/wast
-npm run dev-build
-```
+# Your first *as2wasm* project
 
 ## Create a project
 
 ```bash
-cd royale-asjs/wast
+cd royale-asjs/as2wasm
 npm run create-project -- -dir=[root dir] -name=[project name]
 ```
 
