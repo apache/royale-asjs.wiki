@@ -19,7 +19,7 @@ Once downloaded, decompress it. The resulting directory contains a "royale-asjs"
 
 To be able to use the Flash Builder Launch Configurations, set the current directory to the royale-asjs/ide/flashbuilder folder and run:
 
-    % ant -f antscripts.xml
+    % ant -f antscripts.xml setup
 
 If you want SWF output, set the current directory to the royale-asjs folder and run and follow the instructions in:
 
