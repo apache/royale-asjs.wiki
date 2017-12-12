@@ -18,3 +18,5 @@ In addition, Royale can be used in Ant and Maven and from the command-line.  In 
 For example:
 
 `royale-asjs/js/bin/mxmlc royale-asjs/examples/royale/DataBindingExample/src/main/royale/DataBindingExample.mxml`
+
+If you have installed Royale via NPM, the mxmlc script should be in your path, and the SDK has been installed into the node_modules/royale or node_modules/royale-swf folders wherever NPM installs modules on your computer.
