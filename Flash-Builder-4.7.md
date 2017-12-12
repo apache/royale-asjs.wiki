@@ -15,13 +15,13 @@ You need to upgrade Flash Builder to run with Java 7 or Java 8. This link will t
 
 Download a nightly build of the Apache Royale SDK: <http://apacheflexbuild.cloudapp.net:8080/job/royale-asjs/>.  If you want to build SWFs and well as generate JS output, choose the "apache-royale-0.9.0-bin" package.  If you only want JS output, you can choose the "apache-royale-jsonly-0.9.0-bin" package.
 
-Once downloaded, decompress it. The resulting directory contains binary executables for the Royale compiler as well as source and binaries for the Royale application frameworks.
+Once downloaded, decompress it. The resulting directory contains a "royale-asjs" folder which contains binary executables for the Royale compiler as well as source and binaries for the Royale application frameworks.
 
-To be able to use the Flash Builder Launch Configurations, set the current directory to the ide/flashbuilder folder and run:
+To be able to use the Flash Builder Launch Configurations, set the current directory to the royale-asjs/ide/flashbuilder folder and run:
 
     % ant -f antscripts.xml
 
-If you want SWF output, set the current directory to the root of the SDK and run and follow the instructions in:
+If you want SWF output, set the current directory to the royale-asjs folder and run and follow the instructions in:
 
     % ant -f InstallAdobeSDKs.xml
 
@@ -33,7 +33,7 @@ The script then finishes on its own and the royale-asjs repository is now ready 
 
 ## Add the Royale SDK
 
-Start Flash Builder and open its preferences. Navigate to the "Flash Builder" section and "Installed Flex SDKs". In the dialog that is presented, use the "Browse" button to locate the directory you just built and configured with ANT. Pick "OK" to install it.
+Start Flash Builder and open its preferences. Navigate to the "Flash Builder" section and "Installed Flex SDKs". In the dialog that is presented, use the "Browse" button to locate the royale-asjs folder you just built and configured with ANT. Pick "OK" to install it.
 
 As an option, you can select it from the list and make it the default SDK if you plan on creating mostly Royale applications.
 
@@ -44,7 +44,7 @@ In Flash Builder, "launch configurations" provide scripts that perform useful ta
 1. In Flash Builder, select the "File" menu and "Import".
 1. Find the "Run/Debug" section and expand it. 
 1. Pick "Launch Configurations", then "Next".
-1. In the dialog that appears, browse to the "ide/flashbuilder" sub-directory in the Royale SDK directory.
+1. In the dialog that appears, browse to the "royale-asjs/ide/flashbuilder" sub-directory in the Royale SDK directory.
 1. Select "flashbuilder" in the left pane or pick the check box next to it, selecting all of the launch configurations.
 1. Pick Finish.
 
