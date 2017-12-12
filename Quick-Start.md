@@ -4,7 +4,7 @@ Once the source has been built, or if you have started with a binary release art
 Royale can be used in several IDEs that have ongoing support for Royale.  See instructions here:
 
 * Moonshine
-* VSCode
+* ([Visual Studio Code](https://github.com/apache/royale-asjs/wiki/Visual-Studio-Code))
 
 Royale can also be used in several legacy IDEs like Flash Builder and IntelliJ although you may run into some limitations and problems.
 
