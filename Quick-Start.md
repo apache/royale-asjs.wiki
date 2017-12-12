@@ -1,1 +1,16 @@
-- Set prerequisites; get and build source ([Project README](https://github.com/apache/royale-asjs))
+If you are working with the source release or source code from the repos, you must first build the source.  Follow the instructions in the ([README](https://github.com/apache/royale-asjs/blob/develop/releasemgr/README))
+
+Once the source has been built, or if you have started with a binary release artifact, you can use Royale in several ways.
+Royale can be used in several IDEs that have ongoing support for Royale.  See instructions here:
+
+* Moonshine
+* VSCode
+
+Royale can also be used in several legacy IDEs like Flash Builder and IntelliJ although you may run into some limitations and problems.
+
+* Flash Builder
+* IntelliJ
+
+In addition, Royale can be used in Ant and Maven and from the command-line.  In the royale-asjs/examples folder, there are Ant and Maven scripts for each example.  You can also compile the examples by running:
+
+royale-asjs/js/bin/mxmlc <path to example>/<example name>.mxml
