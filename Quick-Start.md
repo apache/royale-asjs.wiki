@@ -8,7 +8,7 @@ Royale can be used in several IDEs that have ongoing support for Royale.  See in
 
 Royale can also be used in several legacy IDEs like Flash Builder and IntelliJ although you may run into some limitations and problems.
 
-* Adobe Flash Builder
+* [Adobe Flash Builder](https://github.com/apache/royale-asjs/wiki/Flash-Builder-4.7)
 * [IntelliJ](https://github.com/apache/royale-asjs/wiki/IntelliJ-IDEA)
 
 In addition, Royale can be used in Ant and Maven and from the command-line.  In the royale-asjs/examples folder, there are Ant and Maven scripts for each example.  You can also compile the examples by running:
