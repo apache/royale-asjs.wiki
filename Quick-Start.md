@@ -13,4 +13,8 @@ Royale can also be used in several legacy IDEs like Flash Builder and IntelliJ a
 
 In addition, Royale can be used in Ant and Maven and from the command-line.  In the royale-asjs/examples folder, there are Ant and Maven scripts for each example.  You can also compile the examples by running:
 
-royale-asjs/js/bin/mxmlc <path to example>/<example name>.mxml
+`royale-asjs/js/bin/mxmlc <path to example>/src/main/royale/<example name>.mxml`
+
+For example:
+
+`royale-asjs/js/bin/mxmlc royale-asjs/examples/royale/DataBindingExample/src/main/royale/DataBindingExample.mxml`
