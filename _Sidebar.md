@@ -28,3 +28,6 @@
 - [User Manual](User-Manual)
     - [Tips](Tips)
 - [AS2WASM (Actionscript -> WebAssembly)](User-Manual-AS2WASM)
+
+## Release Manager Info
+- [Release Manager Notes](Release-Manager-Notes)
