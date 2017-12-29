@@ -25,5 +25,6 @@ This will clone all the necessary repos and build them all in the correct order.
   - `ROYALE_COMPILER_REPO` can be used to point the build to a `royale-compiler` clone in some place other than the default location.
   - `ROYALE_TYPEDEFS_HOME` can be used to point the build to a `royale-typedefs` clone in some place other than the default location.
 
+---
 ## Maven Build
 TODO need info from Maven folks.
