@@ -18,6 +18,13 @@ This will clone all the necessary repos and build them all in the correct order.
 #### Notes
 - If you are working on Framework features, once the original `ant all` is run, you should be able to build individual swcs by running ant on the specific project.
 - To make changes to the new js swcs available in active projects, you need to clean the project and remove the old .js files in the `bin/js-debug` folder. Those files are not overwritten by default.
+- The above instructions does not include any environment variables. For a basic build, none are needed. However, for a full build which runs all tests, additional environment variables can be specified.
+  - `PLAYERGLOBAL_HOME` should point to a folder which has sub-folders with the playerglobal files. The structure should be `[version_number]/playerglobal.swc` where `version_number` is the specific version(s) being used.
+  - `AIR_HOME` should point to an AIR SDK folder
+  - `FLASHPLAYER_DEBUGGER` should point to the Flash Player debugged executable. On Mac, it should point to the executable _inside the app package_.
+  - `GOOG_HOME` Can point to a folder containing `closure-library`. Using the environment variable can save some time and prevent downloading the closure files after cleaning.
+  - `ROYALE_COMPILER_REPO` can be used to point the build to a `royale-compiler` clone in some place other than the default location.
+  - `ROYALE_TYPEDEFS_HOME` can be used to point the build to a `royale-typedefs` clone in some place other than the default location.
 
 ### Maven Build
 TODO need info from Maven folks.
