@@ -6,7 +6,7 @@ The release manager must be able to run Maven and Ant and have an Adobe AIR SDK 
 * PLAYERGLOBAL_HOME
 * FLASHPLAYER_DEBUGGER
 
-Maven release steps use the Maven release plugin which makes uses SSH instead of HTTPS to connect to Git.  So you must first follow the steps for their OS:
+Maven release steps use the Maven release plugin which uses SSH instead of HTTPS to connect to Git.  So you must first follow the steps for their OS:
 
 * [Windows](http://help.github.com/msysgit-key-setup/)
 * [Mac OSX](http://help.github.com/mac-git-installation/)
