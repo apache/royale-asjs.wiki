@@ -7,6 +7,7 @@
     - [Moonshine IDE](Moonshine-IDE)
     - [IntelliJ IDEA](IntelliJ-IDEA)
     - [Flash Builder 4.7](Flash-Builder-4.7)
+    - [Create Royale project with Maven](Create-Royale-project-with-Maven)
 
 ## Setup & Migration
 - [Source Code Repositories](Apache-Royale-Source-Code-Repositories)
