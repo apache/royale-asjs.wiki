@@ -34,3 +34,7 @@ Revert these entries via "git revert <hash of commit>"
 Do the above for all 3 repos.  Then you can accept the changes to the release branch and run the "maven" step again.  Note that you should not merge the develop branch into the release branch because Maven has already updated the develop branch to the next release version.
 
 Next, go find the staging repository for Royale in the [Apache Nexus](https://repository.apache.org/#stagingRepositories). In the left navigator choose "Staging Repositories", find "orgapacheroyale" in the top right list, select the checkbox, and click on the "Drop" button.  Wait a few seconds then refresh the page and it should be gone.
+
+## Fixing an RC
+
+Some times, during the creation of an RC, you'll see something you want to change before you tell everyone to start examining the RC.  In order to use the "maven" step again, you will have to undo things as described in "Canceling an RC", but also remove any tags in Git that the "maven" step created.   Make sure the repos are synced up and then on each of the 3 repos do "git tag" to list the tags.  Look for the tag for that RC.  It will look like "org.apache.royale.compiler-0.9.0-rc2" (or 'typedefs' or 'framework' instead of 'compiler').  Delete the tag locally with "git tag -d <tag name>" then delete the tag remotely with "git push origin :refs/tags/<tag name>" (for example:  "git push origin :refs/tags/org.apache.royale.compiler-0.9.0-rc2").
