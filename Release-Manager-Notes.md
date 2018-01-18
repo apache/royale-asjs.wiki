@@ -32,3 +32,5 @@ In the royale-asjs and royale-typedefs branches there may be a third:
 Revert these entries via "git revert <hash of commit>"
 
 Do the above for all 3 repos.  Then you can accept the changes to the release branch and run the "maven" step again.  Note that you should not merge the develop branch into the release branch because Maven has already updated the develop branch to the next release version.
+
+Next, go find the staging repository for Royale in the [Apache Nexus](https://repository.apache.org/#stagingRepositories). In the left navigator choose "Staging Repositories", find "orgapacheroyale" in the top right list, select the checkbox, and click on the "Drop" button.  Wait a few seconds then refresh the page and it should be gone.
