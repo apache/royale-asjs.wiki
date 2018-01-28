@@ -1,8 +1,8 @@
 - Download and install [Visual Studio Code](https://code.visualstudio.com/)
 
-- Install Josh Tynjala's [asconfigc](https://www.npmjs.com/package/asconfigc), a command line utility for compiling AS/MXML projects
+- Install Josh Tynjala's [asconfigc](https://www.npmjs.com/package/asconfigc), a command line utility for compiling AS/MXML projects (as of version 0.9.0 this step is optional as asconfigc is now included in the extension.)
 
-- Install the [AS/MXML VSCode Extension](https://nextgenactionscript.com) by the same author
+- Install the [AS/MXML VSCode Extension](https://nextgenactionscript.com) by the same author. (Searching within VS Code is the easiest way to do this.)
 
 - Select a workspace in VSCode
 
@@ -14,7 +14,7 @@
       |
       + -- src
       |    |
-      |    \ -- HelloFlexJS.mxml
+      |    \ -- HelloRoyale.mxml
       |
       + -- asconfig.json
 
@@ -25,11 +25,11 @@
 	    "compilerOptions": {
         "source-map": true,
 		    "targets": [
-			    "JSFlex"
+			    "JSRoyale"
 		    ]
 	    },
 	    "files": [
-		    "src/HelloFlexJS.mxml"
+		    "src/HelloRoyale.mxml"
 	    ]
     }
     ```
@@ -38,7 +38,7 @@
 
     ```xml
     <?xml version="1.0" encoding="utf-8"?>
-    <js:Application xmlns:fx="http://ns.adobe.com/mxml/2009" xmlns:js="library://ns.apache.org/flexjs/express">
+    <js:Application xmlns:fx="http://ns.adobe.com/mxml/2009" xmlns:js="library://ns.apache.org/royale/express">
     	<js:initialView>
     		<js:View>
     			<js:Label text="Hello World" x="100" y="100"/>
