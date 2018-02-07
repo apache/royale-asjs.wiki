@@ -31,5 +31,9 @@
     - [Tips](Tips)
 - [AS2WASM (Actionscript -> WebAssembly)](User-Manual-AS2WASM)
 
+## RELEASE_NOTES Updates
+- [0.9.1](Release-Notes-0.9.1)
+- [0.9.0](Release-Notes-0.9.0)
+
 ## Release Manager Info
 - [Release Manager Notes](Release-Manager-Notes)
