@@ -13,7 +13,7 @@ If an application works in js-debug but not js-release, public variables are oft
 
 We are still learning more about other scenarios that may fail in js-release due to renaming, so we may find that public variables always have to be rewritten as getter/setter.
 
-The compiler has an option "-warn-public-vars" that is on by default.  A warning message will be in the compiler output.  The framework code should compile without these warnings.  Either convert the var to getter/setter or suppress the warning via the @royalesuppresspublicvarwarning ASDoc directive.  The directive can be used on each var or applied to an entire class.
+The compiler has an option "-warn-public-vars" that is on by default.  A warning message will be in the compiler output.  The framework code should compile without these warnings.  Either convert the var to getter/setter or suppress the warning via the @royalesuppresspublicvarwarning ASDoc directive.  The directive can be used on each var or applied to an entire class.  public vars with [Bindable] are exempt and should not cause the output of a warning because [Bindable] instructs the compiler to generate a getter/setter.
 
 If a class is found to be at fault in js-release, check to see if @royalesuppresspublicvarwarning is used in the class and consider whether the renaming is at fault.
 
