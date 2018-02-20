@@ -18,7 +18,7 @@
 - [Migrating From FlexJS](migrating-flexjs)
 
 ## Committer Info
-- [Public Variables](Public Variables)
+- [Public Variables](public-variables)
 
 ## Missing Features
 [Button States](feature-button-states)
