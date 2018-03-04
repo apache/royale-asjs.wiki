@@ -1,8 +1,8 @@
 Apache Royale can be built with maven. Royale consists of three parts: The _compiler_, _typedefs_ and the _framework(asjs)_, each is hosted in a separate GIT repository and have to be built and released separately. The order hereby is:
 
-1. Compiler
-2. Typedefs
-3. Framework
+1. [Compiler](https://github.com/apache/royale-compiler)
+2. [Typedefs](https://github.com/apache/royale-typedefs)
+3. [Framework](https://github.com/apache/royale-asjs)
 
 In addition to building the framework libraries, the framework module also assembles the binary distribution of the Royale SDK.
 
