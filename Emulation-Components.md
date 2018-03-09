@@ -17,9 +17,11 @@ If APIs are not in list, delete them unless you know they are needed to implemen
 
 4) If the current implementation won't work, replace with:
 
+```
   //To Do
   if (goog::DEBUG)
      trace("<name of api> is not implemented");
+```
 
 5) If you need to return a value, just pick a reasonable value for now.
 
@@ -35,6 +37,9 @@ You may need to add an API for a Flash API to UIComponent or some other low-leve
 
 ### API List
 
+This is the list of APIs we know users are using.  Bold lines have been implemented.  Strike-through means that there is currently no plans to emulate.  The number after each API is a relative number of how often it was used in the applications that we have data on.
+
+```
 mx.charts.AreaChart:dataProvider 	6
 mx.charts.AreaChart:height 	6
 mx.charts.AreaChart:horizontalAxis 	6
@@ -2180,4 +2185,4 @@ spark.skins.SparkSkin:mxmlContent 	28
 spark.skins.SparkSkin:states 	13
 spark.skins.SparkSkin:updateDisplayList 	45
 spark.skins.SparkSkin:useChromeColor 	18
-
+```
