@@ -14,6 +14,7 @@
 - [Building From Source](Building-From-Source)
 - [Sample Build Scripts](build-scripts)
     - [Build Apache Royale with Maven](Build-Apache-Royale-with-Maven)
+- [Emulation Components](emulation-components)
 - [Migrating From Flex](migrating-flex)
 - [Migrating From FlexJS](migrating-flexjs)
 
