@@ -8,7 +8,7 @@
 
 - Select SDK for workspace
 
-- Set up project: (Note: [Yeoman can be used to automate this step](https://github.com/BowlerHatLLC/generator-flexjs).)
+- Set up project: (Note: [Yeoman can be used to automate this step](https://github.com/BowlerHatLLC/generator-flexjs).) _The linked project is no longer active and was created for FlexJS. It should be easy to make it compatible with Royale._
 
       project
       |
@@ -47,6 +47,8 @@
     </js:Application>
     ```
 
-- Select the Debug panel in VSCode and hit the green arrow to build and run the application.
+- Select `Tasks > Run Build Task...` to build (or equivalent shortcut).
 
-- Et voila: "Hello World" in your browser!
+- Open `bin/js-debug/index.html` or `bin/js-release/index.html` in your browser and you should see "Hello World".
+
+For instructions on more integrated debugging, please refer to the extension documentation for [Chrome](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome), [Firefox](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox) or [Node JS](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js).
