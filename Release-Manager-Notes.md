@@ -1,4 +1,4 @@
-iRoyale releases will consist of the bundling of all 3 repos (royale-compiler, royale-typedefs, royale-asjs) into a single source artifact, as well as convenience binaries of Maven artifacts, NPM artifacts and IDE-compatible artifacts.
+Royale releases will consist of the bundling of all 3 repos (royale-compiler, royale-typedefs, royale-asjs) into a single source artifact, as well as convenience binaries of Maven artifacts, NPM artifacts and IDE-compatible artifacts.
 
 The release manager must be able to run Maven and Ant and have an Adobe AIR SDK and Adobe Flash SDK (playerglobal.swc and Flash Projector Content Debugger) installed, and environment variables set up.
 
@@ -38,6 +38,23 @@ Next, go find the staging repository for Royale in the [Apache Nexus](https://re
 ## Fixing an RC
 
 Some times, during the creation of an RC, you'll see something you want to change before you tell everyone to start examining the RC.  In order to use the "maven" step again, you will have to undo things as described in "Canceling an RC", but also remove any tags in Git that the "maven" step created.   Make sure the repos are synced up and then on each of the 3 repos do "git tag" to list the tags.  Look for the tag for that RC.  It will look like "org.apache.royale.compiler-0.9.0-rc2" (or 'typedefs' or 'framework' instead of 'compiler').  Delete the tag locally with "git tag -d <tag name>" then delete the tag remotely with "git push origin :refs/tags/<tag name>" (for example:  "git push origin :refs/tags/org.apache.royale.compiler-0.9.0-rc2").
+
+## Other setup
+
+Make sure you have a settings.xml in your .m2 folder that has credentials for deploying artifacts to repository.apache.org.  You should have entries like:
+
+`<servers>`
+  `<server>`
+    `<id>apache.releases.https</id>`
+    `<username>...</username>`
+    `<password>...</password>`
+  `</server>`
+  `<server>`
+    `<id>apache.snapshots.https</id>`
+    `<username>...</username>`
+    `<password>...</password>`
+  `</server>`
+`</servers>`
 
 ## Using Windows
 
