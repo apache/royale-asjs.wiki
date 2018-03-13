@@ -58,7 +58,11 @@ Make sure you have a settings.xml in your .m2 folder that has credentials for de
 
 ## Using Windows
 
-First, make sure you are set up to use SSH for GitHub by following this [link](https://help.github.com/articles/checking-for-existing-ssh-keys/).  You may need to use Git-Bash to execute the the part about setting up a key-agent [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#adding-your-ssh-key-to-the-ssh-agent).
+Set environment variable:
+
+`JAVA_TOOL_OPTIONS=-Dfile.encoding=UTF8`
+
+Next, make sure you are set up to use SSH for GitHub by following this [link](https://help.github.com/articles/checking-for-existing-ssh-keys/).  You may need to use Git-Bash to execute the the part about setting up a key-agent [here](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/#adding-your-ssh-key-to-the-ssh-agent).
 
 Even though you can use GPG4Win to sign releases from the command prompt, Maven might try to use GitBash's gpg which has a different keystore, and signing will fail.  If you run into this, export your keys with GPG4Win and import them in GitBash's GPG.  Use GitBash to verify if your key is in the keystore via:
 
