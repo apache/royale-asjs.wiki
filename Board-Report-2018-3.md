@@ -5,8 +5,8 @@ Apache Royale is a new implementation of the principles of Apache Flex but desig
 There are no issues requiring board attention at this time.
 
 ## RELEASES
-- Apache Royale 0.9.0 was released on 1/28/18.
-- Apache Royale 0.9.1 was released on 2/13/18.
+- Apache Royale 0.9.0 was released on Jan. 28 2018.
+- Apache Royale 0.9.1 was released on Feb. 13 2018.
 - Apache Royale 0.9.2 in progress.
 
 ## ACTIVITY
@@ -22,7 +22,7 @@ There are no issues requiring board attention at this time.
 - Several people are investigating Royale as a way to break their Flex app's dependencies on Flash.  One user claims to be about 4 bugs short of finishing his migration.
 
 ## COMMUNITY
-- Andrew Wetmore as added as a committer on 1/22/18.
+- Andrew Wetmore as added as a committer on Jan. 22 2018.
 - No new PMC members yet.
 - There are some new names on the user and dev lists. Some of these might have the potential of becoming actively involved.
 
