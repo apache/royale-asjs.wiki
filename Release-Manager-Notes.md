@@ -56,6 +56,10 @@ Make sure you have a settings.xml in your .m2 folder that has credentials for de
   `</server>`
 `</servers>`
 
+## SVN
+
+Releases are staged and distributed on SVN at dist.apache.org.  EVERY ASF release is there so don't sync the entire repo.  Instead do partial checkouts of just the Royale folder in dev/Royale and release/Royale.
+
 ## Using Windows
 
 Set environment variable:
