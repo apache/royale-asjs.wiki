@@ -10,7 +10,7 @@ So, I am currently doing the following process:
 
 1) Visit this GitHub issue and place a check in the checkbox next to the components you are going to work on.  You may have to hit the "Edit" button first.  I think there is no "Save" button.  Clicking a checkbox seems to save it.
 
-2) Copy file from flex-sdk.
+2) Copy file from flex-sdk to the proper folder in the frameworks/projects/MXRoyale folders.  UIComponent is in frameworks/projects/MXRoyale/src/main/royale/mx/core/UIComponent, for example.
 
 2) Comment out all import statements and "use namespace mx_internal".
 
@@ -26,6 +26,10 @@ If APIs are not in list, delete them unless you know they are needed to implemen
 ```
 
 5) If you need to return a value, just pick a reasonable value for now.
+
+6) If the component is used in MXML, add it to src/main/resources/mx-royale-manifest.xml.  If not (an Event or helper class), add it to src/main/royale/MXRoyaleClasses.as
+
+7) Make sure it compiles without warnings.  You can use @royalesuppresspublicvarwarning in an ASDoc comment to suppress public var warnings for public vars that are not used in handling server data.  See ListEvent.as for an example.
 
 ###Things to keep in mind:
 
