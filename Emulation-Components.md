@@ -8,7 +8,7 @@ We have created an emulation of UIComponent and several components already.  Emu
 
 So, I am currently doing the following process:
 
-1) Visit this GitHub issue and place a check in the checkbox next to the components you are going to work on.  You may have to hit the "Edit" button first.  I think there is no "Save" button.  Clicking a checkbox seems to save it.
+1) Visit this GitHub [issue](https://github.com/apache/royale-asjs/issues/136) and place a check in the checkbox next to the components you are going to work on.  You may have to hit the "Edit" button first.  I think there is no "Save" button.  Clicking a checkbox seems to save it.
 
 2) Copy file from flex-sdk to the proper folder in the frameworks/projects/MXRoyale folders.  UIComponent is in frameworks/projects/MXRoyale/src/main/royale/mx/core/UIComponent, for example.
 
