@@ -4,11 +4,13 @@ The plan is to quickly create classes with stubs for APIs we know our migrating 
 
 But first, we want to try to get the migrating user's app to compile.  So the process is to quickly create a class of the same package name and class name as the Flex component and either copy in Royale APIs (renaming if necessary), copying in the API from the flex-sdk repo (if it will work as is) or copying in the API from the flex-sdk repo and removing all of the code and leaving a TODO.
 
-We have created an emulation of UIComponent already.  Emulation components don't have to retain their Flex class hierarchy if the intermediate ancestor classes are not directly used in user code.  For example, mx:Application currently just subclasses UIComponent instead of LayoutContainer.  Really, the goal is to toss out as much Flex code as we possibly can and use Royale beads instead to implement the API.  But we are copying APIs from flex-sdk in order to retain the ASDoc on the APIs as it will probably be a better starting point in order to document the emulation components.
+We have created an emulation of UIComponent and several components already.  Emulation components don't have to retain their Flex class hierarchy if the intermediate ancestor classes are not directly used in user code.  For example, mx:Application currently just subclasses Container instead of LayoutContainer.  Really, the goal is to toss out as much Flex code as we possibly can and use Royale beads instead to implement the API.  But we are copying APIs from flex-sdk in order to retain the ASDoc on the APIs as it will probably be a better starting point in order to document the emulation components.
 
 So, I am currently doing the following process:
 
-1) Copy file from flex-sdk.
+1) Visit this GitHub issue and place a check in the checkbox next to the components you are going to work on.  You may have to hit the "Edit" button first.  I think there is no "Save" button.  Clicking a checkbox seems to save it.
+
+2) Copy file from flex-sdk.
 
 2) Comment out all import statements and "use namespace mx_internal".
 
@@ -34,6 +36,8 @@ Some imports can be replaced with Royale imports like org.apache.royale.geom and
 Flash APIs are not being emulated at this time.  Replace DisplayObject, DisplayObjectContainer, Sprite with IUIComponent or UIComponent
 
 You may need to add an API for a Flash API to UIComponent or some other low-level ancestor class like Button.
+
+It should be rare to need to emulate an mx_internal method, but mx_internal should be ok to use.
 
 ### API List
 
