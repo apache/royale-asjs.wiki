@@ -31,7 +31,15 @@ If APIs are not in list, delete them unless you know they are needed to implemen
 
 7) Make sure it compiles without warnings.  You can use @royalesuppresspublicvarwarning in an ASDoc comment to suppress public var warnings for public vars that are not used in handling server data.  See ListEvent.as for an example.
 
-###Things to keep in mind:
+8) References to flash.events.Event in API surfaces like parameters and return types should be replaced by org.apache.flex.events.Event.  Also:
+
+flash.events.MouseEvent should be replaced by org.apache.flex.events.MouseEvent.  
+flash.events.IEventDispatcher should be replaced by org.apache.flex.events.IEventDispatcher.  
+flash.events.EventDispatcher should be replaced by org.apache.flex.events.EventDispatcher.    
+
+The internal implementation can still use flash.*.* if it is in COMPILE::SWF blocks.
+
+### Things to keep in mind:
 
 Infrastructure (commitProperties, measure, updateDisplayList, etc should not be preserved.  Remove it.  We expect the underlying Basic or Express component and beads will effectively result in the same visuals.  We keep invalidateProperties, invalidateSize and invalidateDisplayList because it is called from app code.  I think it can just do nothing.  We'll figure that out later.
 
