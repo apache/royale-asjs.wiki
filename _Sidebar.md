@@ -9,6 +9,10 @@
     - [Flash Builder 4.7](Flash-Builder-4.7)
     - [Create project with Maven](Create-Royale-project-with-Maven)
 
+## Jewel UI Set
+
+- [Introduction](Introduction)
+
 ## Setup & Migration
 - [Source Code Repositories](Apache-Royale-Source-Code-Repositories)
 - [Building From Source](Building-From-Source)
