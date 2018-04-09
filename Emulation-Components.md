@@ -31,13 +31,13 @@ If APIs are not in list, delete them unless you know they are needed to implemen
 
 7) Make sure it compiles without warnings.  You can use @royalesuppresspublicvarwarning in an ASDoc comment to suppress public var warnings for public vars that are not used in handling server data.  See ListEvent.as for an example.
 
-8) References to flash.events.Event in API surfaces like parameters and return types should be replaced by org.apache.flex.events.Event.  Also:
+8) References to `flash.events.Event` in API surfaces like parameters and return types should be replaced by `org.apache.flex.events.Event`.  Also:
 
-flash.events.MouseEvent should be replaced by org.apache.flex.events.MouseEvent.  
-flash.events.IEventDispatcher should be replaced by org.apache.flex.events.IEventDispatcher.  
-flash.events.EventDispatcher should be replaced by org.apache.flex.events.EventDispatcher.    
+`flash.events.MouseEvent` should be replaced by `org.apache.flex.events.MouseEvent`.  
+`flash.events.IEventDispatcher` should be replaced by `org.apache.flex.events.IEventDispatcher`.  
+`flash.events.EventDispatcher` should be replaced by `org.apache.flex.events.EventDispatcher`.    
 
-The internal implementation can still use flash.*.* if it is in COMPILE::SWF blocks.
+The internal implementation can still use `flash.*.*` if it is in `COMPILE::SWF` blocks.
 
 ### Things to keep in mind:
 
