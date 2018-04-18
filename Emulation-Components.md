@@ -55,7 +55,7 @@ It should be rare to need to emulate an mx_internal method, but mx_internal shou
 
 ### API List
 
-This is the list of APIs we know users are using.  The number after each API is a relative number of how often it was used in the applications that we have data on.  There is a separate [GitHub Issue](https://github.com/apache/royale-asjs/issues/136) tracking the progress of creating the emulations of these APIs.  To generate the API List for your Flex app, see [this page](Generating an API Report).
+This is the list of APIs we know users are using.  The number after each API is a relative number of how often it was used in the applications that we have data on.  There is a separate [GitHub Issue](https://github.com/apache/royale-asjs/issues/136) tracking the progress of creating the emulations of these APIs.  To generate the API List for your Flex app, see [this page](Generating-an-API-Report).
 
 ```
 mx.charts.AreaChart:dataProvider 	6
