@@ -18,6 +18,7 @@ To run this example localy you can follow this steps. Note: At this time some pa
 
 4.- In a browser launch "http://localhost:8080" and you would see the following:
 
+![Apache Royale communication with AMF and RemoteObject Example](https://pbs.twimg.com/media/Dbj86b4W4AACSfk.jpg:large)
+
 
 Enjoy!
-
