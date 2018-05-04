@@ -42,7 +42,7 @@ Some times, during the creation of an RC, you'll see something you want to chang
 ## Other setup
 
 Make sure you have a settings.xml in your .m2 folder that has credentials for deploying artifacts to repository.apache.org.  Follow instructions here: https://maven.apache.org/settings.html.  Make sure you have entries like:
-`
+```
 <servers>
   <server>
     <id>apache.releases.https</id>
@@ -55,7 +55,7 @@ Make sure you have a settings.xml in your .m2 folder that has credentials for de
     <password>...</password>
   </server>
 </servers>
-`
+```
 
 
 ## SVN
