@@ -14,7 +14,7 @@ To run this example localy you can follow this steps. Note: At this time some pa
 
 2. Build SampleAmfWebApp with maven using "mvn clean install". This generates the Java Web App with AMF support and will overlay the RemoteObjectAMFTest client compiled in the previous step
 
-3. Launch SampleAmfWebApp in the embedded Jetty web server with "java -jar target/sampleamfwebapp-0.9.3-SNAPSHOT-exec.war" (you should be in root SampleAmfWebApp folder)
+3. Launch SampleAmfWebApp in the embedded Jetty web server with "java -jar target/SampleAmfWebApp-0.9.3-SNAPSHOT-exec.war". you should be in root SampleAmfWebApp folder. Notice: that SNAPSHOT number is just an example and can be different
 
 4.- In a browser launch "http://localhost:8080" and you would see the following:
 
