@@ -105,7 +105,7 @@ And then import in GitBash via:
 
 Then to build an RC, open a command prompt and run start-ssh-agent.  Then you should be able to run the releasecandidate.xml scripts.
 
-## Using Powershell
+## Using Powershell in Windows
 
 There are articles on the internet about using Git and Powershell, but I found that I could just use Git from Powershell without all of that setup.
 
@@ -113,7 +113,7 @@ I first had to set the MAVEN_OPTS environment variable to make sure there is eno
 
 `MAVEN_OPTS='-Xmx2048m -XX:-UseGCOverheadLimit'`
 
-Then, I opened a Powershell Window and ran:
+Then, I opened a Powershell window and ran:
 
 '"C:\Program Files\Git\cmd\start-ssh-agent.cmd"'
 
