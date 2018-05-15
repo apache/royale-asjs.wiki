@@ -27,6 +27,7 @@
 - [Migrating From FlexJS](migrating-flexjs)
 
 ## Committer Info
+- [Terminology and Concepts](Terminology-and-Concepts)
 - [Public Variables](Public-Variables)
 
 ## Missing Features
