@@ -91,5 +91,5 @@ IOW, a Basic Button (which extends UIBase) should be represented by the MXML
 ### CSS
 
 * **ClassReferences** Missing ClassReferences are likely to cause major failures.  Thus they should be specified in the containing SWC's defaults.css.
-* **Visual CSS** should go in theme SWCs
+* **Visual CSS** should go in theme SWCs (located in `frameworks/themes`)
 * **Positional CSS** can be hard-coded into layout classes or specified in class selectors and referenced by layout classes.
