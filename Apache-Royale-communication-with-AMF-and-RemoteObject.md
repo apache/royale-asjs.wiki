@@ -20,5 +20,12 @@ To run this example localy you can follow this steps. Note: At this time some pa
 
 ![Apache Royale communication with AMF and RemoteObject Example](https://pbs.twimg.com/media/Dbj86b4W4AACSfk.jpg:large)
 
+## CompressedRemoteObject
+
+A new RemoteObject, called CompressedRemoteObject, that performs compression has been added to Apache Royale. RemoteObjectAMFTest client and SampleAmfWebApp application has been updated to show this new feature. This remote object compress the AMF data with the zlib algorithm to improve the transfer times even more.
+
+![CompressedRemoteObject Example]
+(https://snag.gy/JZnRF8.jpg)
+
 
 Enjoy!
