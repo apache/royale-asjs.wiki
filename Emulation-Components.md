@@ -1,9 +1,10 @@
 The Emulation Components are components designed to emulate, but not guarantee 100% backward-compatibility with Flex components.  There are two sets right now:  MXRoyale contains emulations of UIComponent and other MX components.  SparkRoyale will contain emulation of Spark components
 
 This document has the following sections:
-[Creating An Emulation Component](#creating-an-emulation-component)
-[Getting An Emulation Component to Run](#getting-an-emulation-component-to-run)
-[Finishing An Emulation Component](#finishing-an-emulation-component)
+
+* [Creating An Emulation Component](#creating-an-emulation-component)
+* [Getting An Emulation Component to Run](#getting-an-emulation-component-to-run)
+* [Finishing An Emulation Component](#finishing-an-emulation-component)
 
 ## Creating An Emulation Component
 
