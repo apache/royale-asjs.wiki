@@ -40,7 +40,7 @@ Note: BlazeDS use by default special extra serialization through small messages.
    <channel-definition ...>
       <properties>
         <serialization>
-            <enable-small-messages>true</enable-small-messages>
+            <enable-small-messages>false</enable-small-messages>
         </serialization>
 ```
 
