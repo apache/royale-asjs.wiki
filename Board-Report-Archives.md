@@ -4,3 +4,4 @@
 - [November 2017](Board-Report-2017-11)
 - [December 2017](Board-Report-2017-12)
 - [March 2018](Board-Report-2018-3)
+- [June 2018](Board-Report-2018-6)
