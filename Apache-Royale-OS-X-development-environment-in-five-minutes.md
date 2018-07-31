@@ -10,10 +10,16 @@ This is a guide step by step on how to install build a development environment o
 
 Note: this step will download and install latest Xcode Command Line Tools
 
-3. **Install Java**. Latest Java version is 10, but you need 7 or later. For Java 8 you need to do:
+3. **Install Java**. Latest Java version is 10, you can use latest version with:
 
-`brew tap caskroom/versions
-brew cask install java8`
+`brew cask install java`
+
+Or a previous version (Royale needs Java 7 or later. For example for Java 8 you need to do:
+
+```
+brew tap caskroom/versions
+brew cask install java8
+```
 
 4. **Install Maven** (latest at the time I write this is 3.5.4)
 
