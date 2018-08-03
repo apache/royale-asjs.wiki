@@ -4,9 +4,9 @@ Read more about AMF here :https://en.wikipedia.org/wiki/Action_Message_Format
 
 Apache Royale supports AMF protocol and you to demonstrate it we provide two projects:
 
-* RemoteObjectAMFTest: Is the Apache Royale Client that uses RemoteObject to communicate with the backend server to send and receive data via AMF.
+* RemoteObjectAMFTest: Is the Apache Royale Client that uses RemoteObject to communicate with the backend server to send and receive data via AMF.[Direct Link to this project](https://github.com/apache/royale-asjs/tree/develop/examples/royale/RemoteObjectAMFTest)
 
-* SampleAmfWebApp: Is a Java WebApp that uses Apache Flex BlazeDS to expose some data and objects through an AMF endpoint.
+* SampleAmfWebApp: Is a Java WebApp that uses Apache Flex BlazeDS to expose some data and objects through an AMF endpoint. [Direct Link to this project](https://github.com/apache/royale-asjs/tree/develop/examples/amf/SampleAmfWebApp)
 
 To run this example localy you can follow this steps. Note: At this time some parts of the example only can be build with maven, we'll be providing at same time ANT build, but this is not priority. If you're interested in ANT build you can submit a PR)
 
