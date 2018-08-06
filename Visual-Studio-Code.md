@@ -34,7 +34,7 @@
     }
     ```
 
-  - in '*src/HelloFlexJS.mxml*'
+  - in '*src/HelloRoyale.mxml*'
 
     ```xml
     <?xml version="1.0" encoding="utf-8"?>
