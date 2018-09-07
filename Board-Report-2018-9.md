@@ -21,12 +21,12 @@ There are no issues requiring board attention at this time.
 - Two new contributors being watched to be committers.
 
 ## Mailing list activity: 
- Both user and dev lists have seen healthy growth:
+ User lists subscribers continue to grow.  Fewer emails to read, but still a lot of emails.
    
 - users@royale.apache.org:  
-    - 58 subscribers (up 11 in the last 3 months): 
-    - 657 emails sent to list (475 in previous quarter) 
+    - 69 subscribers (up 11 in the last 3 months): 
+    - 193 emails sent to list (657 in previous quarter) 
    
  - dev@royale.apache.org:  
-    - 75 subscribers (up 7 in the last 3 months): 
-    - 1768 emails sent to list (1952 in previous quarter) 
+    - 75 subscribers (no change in the last 3 months): 
+    - 1172 emails sent to list (1796 in previous quarter) 
