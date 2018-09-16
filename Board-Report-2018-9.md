@@ -16,6 +16,11 @@ There are no issues requiring board attention at this time.
 - The owner of an ActionScript code base that doesn't use Flex is attempting to use the Royale Compiler to cross compile his code to JavaScript.
 - There have been a number of blog posts on using Royale. They seem to be well received.
 - We are using Disqus for blog comments. It seems to help engagement. We were not able to figure out how to get comments sent to the @dev list.
+- We had huge activity on Social Networks, trying to inform about what is happening in Apache Royale as we progress in the project. We think is important to do this so people out side the project, not following in a daily basis could get a notion of how we are doing. The numbers here are the following:
+    - Twitter gets 375 followers since we open the account, and we are getting around 30 likes when we post something, and between 10 to 20 retweets, showing interest in what we're doing.
+    - Facebook gets 97 likes to the page and we are getting around 10-15 interactions (likes) and some comments, showing interest in Apache Royale.
+    - Google Plus, we post here as well but seem this social networks gets many few interactions and seems not widely user by our target users.
+    - We open a LinkedIn Group where we get 113 in no time since open. Groups in LinkedIn use to be watched by many people but remains silent most of the time, although it seems the way most of LinkedIn groups work.
 
 ## COMMUNITY
 - Alina Kazi was added as committer on April 26 2018.
