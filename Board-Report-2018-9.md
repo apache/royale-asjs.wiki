@@ -6,10 +6,10 @@ There are no issues requiring board attention at this time.
 
 ## RELEASES
 - Apache Royale 0.9.2 was released on March 16 2018.
-- Apache Royale 0.9.3 in progress.
+- Apache Royale 0.9.4 in progress.
 
 ## ACTIVITY
-- No releases this quarter although 0.9.2 was released between the report and the board meeting.  Releases have been stalled by a combination of factors. One is that someone volunteered to be the RM and had not released Royale before and ran into configuration issues. Another is that so many new files were added that the Maven SCM plugin would not work correctly. Another is that there is a disagreement about the organization of files in the release. There has been a lot of work done to reslove this disagreement and it looks like we are close to resolving it. It looks like the Maven plugin has been fixed so hopefully we will release soon.
+- No releases this quarter.  Releases have been stalled by a combination of factors. One is that someone volunteered to be the RM and had not released Royale before and ran into configuration issues. Another is that so many new files were added that the Maven SCM plugin would not work correctly. Another is that there is a disagreement about the organization of files in the release. There has been a lot of work done to reslove this disagreement and it looks like we are close to resolving it. It looks like the Maven plugin has been fixed so hopefully we will release soon.
 - Lots of progress on a new default look (component set) for Royale apps.
 - Lots of progress on migrating a large Flex app to Royale. A new "Flex Emulation" component set is being worked on to ease migrations.
 - New names are showing up on the mailing list asking about Royale.
