@@ -12,6 +12,7 @@
 ## Jewel UI Set
 
 - [Introduction](Introduction)
+- [Minimun Browser versions](Jewel-Minimun-Browser-versions)
 
 ## AMF and RemoteObject
 
