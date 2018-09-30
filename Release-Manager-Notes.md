@@ -156,3 +156,13 @@ Step 6 should tell you to run step 7.
 7) Run: `ant -f releasecandidate.xml -Drelease.version=x.y.z -Drc=1 release.npm`
 8) Draft the announcement. Wait 48 hours for feedback and mirror propagation before sending it.
 9) Send the announcement.
+
+If you see this error: 
+```
+gpg: signing failed: Inappropriate ioctl for device
+```
+
+Run first: 
+```
+export GPG_TTY=$(tty)
+```
