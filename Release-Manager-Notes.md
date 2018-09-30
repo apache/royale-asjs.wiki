@@ -144,7 +144,7 @@ Assuming you have set up properly, creating a release candidate involves:
 1) In an empty folder, set up your local.properties
 2) copy the latest releasecandidate.xml from royale-asjs
 3) Run from that folder: `ant -f releasecandidate.xml -Drelease.version=x.y.z -Drc=1 make_branches`
-4) Run: `ant -f releasecandidate.xml -Drelease.version=x.y.z -Drc=1 maven'
+4) Run: `ant -f releasecandidate.xml -Drelease.version=x.y.z -Drc=1 maven`
 5) Run: `ant -f releasecandidate.xml -Drelease.version=x.y.z -Drc=1`
 
 Step 5 should generate the packages and set up emails to send to the list for vote and discussion.  When the vote passes, do
