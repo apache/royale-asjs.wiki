@@ -1,3 +1,5 @@
+> **Update Oct, 15th, 2018**: We have **mx:RemoteObject** working in develop branch you can check the example here: https://github.com/apache/royale-asjs/tree/develop/examples/mxroyale/RemoteObjectAMFTest, The example can be tested as well with https://github.com/apache/royale-asjs/tree/develop/examples/amf/SampleAmfWebApp, just remember that we still doesn't support Small Messages in BlazeDS (and this should not make a big difference), so remember to disable it like we explain in this document.
+
 AMF is a great way to send data between an Apache Royale client and a backend server. The server could be written in Java, PHP, .NET, Ruby, Python and many other backend technologies.
 
 Read more about AMF here :https://en.wikipedia.org/wiki/Action_Message_Format
