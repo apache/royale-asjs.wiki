@@ -191,8 +191,8 @@ For me, it was empty in GitBash but GPG4Win listed my keys.  I found mykey ID (l
 
 And then import in GitBash via:
 
-`gpg --import > public.key`
-`gpg --import > private.key`
+`gpg --import < public.key`
+`gpg --import < private.key`
 
 Then to build an RC, open a command prompt and run start-ssh-agent.  Then you should be able to run the releasecandidate.xml scripts.
 
