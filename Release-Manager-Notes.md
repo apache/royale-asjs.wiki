@@ -51,7 +51,7 @@ This syncs up the repo.
 
 `git branch --all`
 
-This displays all of the branches.  There should be branches of the form 'remotes/origin/release/0.9.0' for previous releases, but not for the current release.  If there is, delete the branch for this version (assuming it doesn't have any important changes).
+This displays all of the branches.  There should be branches of the form 'remotes/origin/release/0.9.0' for previous releases, but not for the current release.  If there is, delete the branch for this version (assuming it doesn't have any important changes).  To delete a branch, run "git push --delete origin release/0.9.x" and if you have a local copy of the branch, run "git branch -d release0.9.x"
 
 `git tag`
 
