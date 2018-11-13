@@ -252,6 +252,8 @@ The release scripts assume that each of the 3 repos is properly versioned.  The 
 A) All pom.xml files have the SNAPSHOT version of the release.  So if releasing 0.9.4, then the pom.xml files should be version 0.9.4-SNAPSHOT.  There are some properties with versions in the pom.xml files that may need to be upgraded to 0.9.4 as well.
 B) build.properties lists the correct version (without -SNAPSHOT).
 
+Also make sure that your SVN repos for dist/dev/Royale are updated without conflicts.
+
 Assuming you have set up properly, creating a release candidate involves:
 
 1) In an empty folder, set up your local.properties
