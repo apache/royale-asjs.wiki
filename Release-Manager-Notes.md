@@ -27,6 +27,10 @@ Another should be:
 
 In the royale-asjs and royale-typedefs branches there may be a third:
 
+`update other poms to current version`
+
+and fourth:
+
 `remove SNAPSHOT from compiler-build-tools versions`
 
 Revert these entries via "git revert <hash of commit>"
