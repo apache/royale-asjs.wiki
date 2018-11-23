@@ -2229,12 +2229,13 @@ Those two steps should "re-compose" the Basic/Express beads onto the Emulation s
 
 So far, the mx:Button, mx:CheckBox, mx:RadioButton, mx:TextInput, mx:TextArea, mx:ComboBox and s:Button have been made to put something up on the screen in both SWF and JS output.  You can look at the GitHub history and see what changes were needed to get them to run.
 
+A walk-through of getting MX Alert to run can be found here: [Getting MX Alert to Run](#getting-mx-alert-to-run)
+
 ## Finishing An Emulation Component
 
 The current set of running components are not finished.  They do not appear on the screen at roughly the same size and appearance as the Flex components.  We may not bother matching the appearance pixel-for-pixel and we may not match sizes exactly, but we do want the UI controls to be in the same places such that scrollbars aren't forced to appear.
 
 We haven't finished any component yet.  As we do so and better understand good practices for doing so, we will update this section.  But first, we want to see if we can get a migrated app to launch and put something up on the screen without any exceptions being thrown.
-
 
 
 
