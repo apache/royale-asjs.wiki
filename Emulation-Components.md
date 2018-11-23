@@ -2229,7 +2229,7 @@ Those two steps should "re-compose" the Basic/Express beads onto the Emulation s
 
 So far, the mx:Button, mx:CheckBox, mx:RadioButton, mx:TextInput, mx:TextArea, mx:ComboBox and s:Button have been made to put something up on the screen in both SWF and JS output.  You can look at the GitHub history and see what changes were needed to get them to run.
 
-A walk-through of getting MX Alert to run can be found here: [Getting MX Alert to Run](#getting-mx-alert-to-run)
+A walk-through of getting MX Alert to run can be found here: [Getting MX Alert to Run](getting-mx-alert-to-run)
 
 ## Finishing An Emulation Component
 
