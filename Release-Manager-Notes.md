@@ -163,12 +163,14 @@ To get dist.apache.org, use:
 
 Then change to that folder and do:
 
-'svn update --depth empty dev'
-'svn update --depth empty release'
+```
+svn update --depth empty dev
+svn update --depth empty release'
+```
 
 That should introduce dev and release folders under dist.  Then change to the dev folder and do:
 
-'svn update Royale'
+`svn update royale`
 
 And do the same in the release folder.
 
