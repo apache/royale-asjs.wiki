@@ -270,7 +270,8 @@ Assuming you have set up properly, creating a release candidate involves:
 
 Step 5 should generate the packages and set up emails to send to the list for vote and discussion.  When the vote passes, do
 
-6) Run: `ant -f releasecandidate.xml "-Drelease.version=x.y.z" -Drc=1 release`
+6) Verify that your SVN is up to date.  Do an "svn status" on dist/dev and dist/release.  If you have non-Royale folders, they must be up to date otherwise the svn commit will fail.
+7) Run: `ant -f releasecandidate.xml "-Drelease.version=x.y.z" -Drc=1 release`
 Don't forget to run push --all in each repo folder
 
 Step 6 should tell you to run step 7.
