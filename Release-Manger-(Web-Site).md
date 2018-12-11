@@ -22,6 +22,8 @@ People changing things in website must do it through pre-production website. Thi
 
 ![Find/Replace exceptions to avoid](https://snag.gy/nm9PGM.jpg)
 
+Notice: You should add to this list "File Content", "is not", "http://apacheroyaleci.westus2.cloudapp.azure.com:8080", to prevent renaming ci server that is over http
+
 8. find **\/\/royale.apache.org\/?p=** and replace with **https:\/\/royale.apache.org\/?p=** 
 
 9. find **"disqusUrl":"\/\/**  and replace with **"disqusUrl":"https:\/\/**. (This will fix Disqus in the production site)
