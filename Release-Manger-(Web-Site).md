@@ -26,7 +26,7 @@ Notice: You should add to this list "File Content", "is not", "http://apacheroya
 
 8. find `\/\/royale.apache.org\/?p=` and replace with `https:\/\/royale.apache.org\/?p=`
 
-9. find `"disqusUrl":"\/\/`  and replace with "disqusUrl":"https:\/\/__ (This will fix Disqus in the production site)
+9. find `"disqusUrl":"\/\/`  and replace with `"disqusUrl":"https:\/\/` (This will fix Disqus in the production site)
 
 10. Finally you can commit all the changes to the branch, and in few seconds, the changes should be published automatically to production site
 
