@@ -17,6 +17,7 @@ There are no issues requiring board attention at this time.
 ## COMMUNITY
 - No new committers this quarter.
 - No new PMC Members yet
+- Piotr Zarzycki voted in as new PMC Chair
 
 ## Mailing list activity: 
  It's been more-or-less constant this quarter.
