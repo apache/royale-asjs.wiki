@@ -6,7 +6,7 @@
 
 - Select a workspace in VSCode
 
-- Select SDK for workspace
+- [Select Apache Royale SDK for workspace](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
 - Set up project: (Note: [Yeoman can be used to automate this step](https://github.com/BowlerHatLLC/generator-flexjs).) _The linked project is no longer active and was created for FlexJS. It should be easy to make it compatible with Royale._
 
