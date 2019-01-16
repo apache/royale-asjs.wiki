@@ -30,7 +30,7 @@
         },
         "files": [
             "src/HelloRoyale.mxml"
-    ]
+        ]
     }
     ```
 
