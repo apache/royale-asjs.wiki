@@ -2,7 +2,7 @@
 
 - Install Josh Tynjala's [asconfigc](https://www.npmjs.com/package/asconfigc), a command line utility for compiling AS/MXML projects (as of version 0.9.0 this step is optional as asconfigc is now included in the extension.)
 
-- Install the [AS/MXML VSCode Extension](https://nextgenactionscript.com) by the same author. (Searching within VS Code is the easiest way to do this.)
+- Install the [AS3 & MXML VSCode Extension](https://as3mxml.com) by the same author. (Searching within VS Code is the easiest way to do this.)
 
 - Select a workspace in VSCode
 
@@ -51,4 +51,4 @@
 
 - Open `bin/js-debug/index.html` or `bin/js-release/index.html` in your browser and you should see "Hello World".
 
-For instructions on more integrated debugging, please refer to the extension documentation for [Chrome](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome), [Firefox](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox) or [Node JS](https://github.com/BowlerHatLLC/vscode-nextgenas/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js).
+For instructions on more integrated debugging, please refer to the extension documentation for [Chrome](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Google-Chrome), [Firefox](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Mozilla-Firefox) or [Node JS](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/Debug-a-transpiled-ActionScript-project-in-Visual-Studio-Code-with-Node.js).
