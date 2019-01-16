@@ -22,15 +22,15 @@
 
     ```json
     {
-	    "compilerOptions": {
-        "source-map": true,
-		    "targets": [
-			    "JSRoyale"
-		    ]
-	    },
-	    "files": [
-		    "src/HelloRoyale.mxml"
-	    ]
+        "compilerOptions": {
+            "source-map": true,
+            "targets": [
+                "JSRoyale"
+            ]
+        },
+        "files": [
+            "src/HelloRoyale.mxml"
+    ]
     }
     ```
 
