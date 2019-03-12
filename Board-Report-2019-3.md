@@ -20,6 +20,7 @@ There are no issues requiring board attention at this time.
     - Twitter got 507 followers since we open the account, and we are getting around 30 likes when we post something, and between 10 to 20 retweets, showing interest in what we're doing.
     - Facebook gets 116 likes to the page and we are getting around 10-15 interactions (likes) and some comments, showing interest in Apache Royale. 
     - We started a LinkedIn Group where 122 people joined in no time since opened. Groups in LinkedIn used to be watched by many people but remains silent most of the time, although it seems the way most of LinkedIn groups work.
+- A contributor was able to migrate an Apache Flex Application with success. The application is still in the process of validating and testing and should be put in production for a client in about a month. The actual version is first iteration since the flex version is a huge one developed for several years. The plan is continue to migrate other parts in separate phases as the client contract this phases.
 
 ## COMMUNITY
 - Greg Dove was added as committer on October 28 2018.
