@@ -39,7 +39,7 @@ MyClass.prototype.ah = function() {
 MyClass.prototype.somePublicThing = MyClass.prototype.ah;
 ```
 
-That way, all code that used to be "myClassInstance.somePublicThing()" can be shortened to "myClassInstance.ah" saving several bytes per use.  But if someone were to write "myClass.somePublicThing()" or myClass["somePublicThing"]() in another module, it will find the renamed property.  @export basically provides a reference with the original name to the shortened name, it does not actually prevent renaming.
+That way, all code that used to be "myClassInstance.somePublicThing()" can be shortened to "myClassInstance.ah" saving several bytes per use.  But if someone were to write "myClass.somePublicThing()" or myClass\["somePublicThing"\]() in another module, it will find the renamed property.  @export basically provides a reference with the original name to the shortened name, it does not actually prevent renaming.
 
 For read-only class members like the methods and getter/setters, the export reference will reference the original function and all will be good.
 
