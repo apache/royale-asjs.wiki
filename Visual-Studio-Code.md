@@ -1,10 +1,8 @@
 - Download and install [Visual Studio Code](https://code.visualstudio.com/)
 
-- Install Josh Tynjala's [asconfigc](https://www.npmjs.com/package/asconfigc), a command line utility for compiling AS/MXML projects (as of version 0.9.0 this step is optional as asconfigc is now included in the extension.)
+- Install the [AS3 & MXML extension for VSCode](https://as3mxml.com) by Bowler Hat LLC. (Searching within VSCode is the easiest way to do this.)
 
-- Install the [AS3 & MXML VSCode Extension](https://as3mxml.com) by the same author. (Searching within VS Code is the easiest way to do this.)
-
-- Select a workspace in VSCode
+- Open a folder in VSCode to use as your project's workspace
 
 - [Select Apache Royale SDK for workspace](https://github.com/BowlerHatLLC/vscode-as3mxml/wiki/Choose-an-ActionScript-SDK-for-the-current-workspace-in-Visual-Studio-Code)
 
@@ -47,7 +45,7 @@
     </js:Application>
     ```
 
-- Select `Tasks > Run Build Task...` to build (or equivalent shortcut).
+- Select `Tasks > Run Build Task...` to build. Or use the Ctrl+Shift+B keyboard shortcut (Command+Shift+B on macOS).
 
 - Open `bin/js-debug/index.html` or `bin/js-release/index.html` in your browser and you should see "Hello World".
 
