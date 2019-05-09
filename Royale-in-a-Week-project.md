@@ -7,11 +7,16 @@ Although I gained a lot from Flex in a Week, I found some of its structure a lit
 * Prerequisites
   * First thing
 
-* Day 1
+* Day 1 - Introducing Flex
+  * Introducing Flex and Flash
+  * Flex in the client/server world
+  * Setting up Flash Builder
+  * Building a data-driven Flex application
+  * Organizing visual elements and code
 
-* Day 2
+* Day 2 - Event and Data Basics
 
-* Day 3
+* Day 3 - Data Handling and Manipulation
 
 * Day 4
 
