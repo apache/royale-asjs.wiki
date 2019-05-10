@@ -53,6 +53,7 @@ I am putting in italics all the entries in "Flex in a Week" that are not particu
   * Migrating existing Flex apps / Emulation
   * Incorporating JS libraries
   * Style sheets
+  * States, transitions, dynamic displays
   
 ***
 
