@@ -65,7 +65,14 @@ I am putting in italics all the entries in "Flex in a Week" that are not particu
   * Website for testing
   * Other stuff
 
-* Day 1 - Introducing Flex
+* Day 1 - Introducing Royale
+  * Hello, Royale!
+    * From Flex to Royale
+    * How Apache Royale works
+  * Why Royale?
+  * Your development environment
+  * Your project structure
+  * Write and run your first Royale app
 
 * Day 2 - Data basics
 
