@@ -20,7 +20,7 @@ People changing things in website must do it through pre-production website. Thi
 
 7. Search for "http://" and replace in all website files for "//". But before execute you must have into account a few exceptions that you can check in the following image
 
-![Find/Replace exceptions to avoid](https://snag.gy/nm9PGM.jpg)
+![Find/Replace exceptions to avoid](https://snag.gy/OoU3FN.jpg)
 
 Notice: You should add to this list "File Content", "is not", "http://apacheroyaleci.westus2.cloudapp.azure.com:8080", to prevent renaming ci server that is over http
 
