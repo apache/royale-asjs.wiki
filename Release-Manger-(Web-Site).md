@@ -26,4 +26,6 @@ People changing things in website must do it through pre-production website. Thi
 
 ![dxxx](https://snag.gy/SWuZsc.jpg)
 
+You should check as well one or more of the blog post to ensure Disqus comments are working as expected.
+
 And that's all, you get you release of the Apache Royale website done! Enjoy! :)
