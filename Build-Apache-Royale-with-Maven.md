@@ -46,12 +46,7 @@ It also has a feature of **assembling a fully functional Royale distribution** i
     git checkout develop
     ```
 
-    3. Build the compiler utilities (if needed):
-    ```
-    mvn -s settings-template.xml clean install -P utils
-    ```
-
-    4. Build the compiler:
+    3. Build the compiler:
     ```
     mvn -s settings-template.xml clean install
     ```
@@ -99,10 +94,19 @@ It also has a feature of **assembling a fully functional Royale distribution** i
 
     3. Build the framework libs:
     ```
-    mvn -s settings-template.xml clean install
+    mvn -s settings-template.xml clean install -Pgenerate-swcs-for-swf
     ```
 
    Now you have compiler, typedefs and framework ready. If you want to make some modification you can make the change and build only the part that was modified and you'll be ready to use it in your own project.
+
+### Following builds
+
+   Notice that after the first build, you can run a more simple instruction for compiler, typedefs and framwork. You just need to position on each repo and execute:
+
+    ```
+    mvn clean install
+    ```
+Optionaly you can run without test for convenience (-DskipTests)
 
    ### Build distribution (Royale SDK) with Maven
    Optionally you can also build the distribution binaries:
