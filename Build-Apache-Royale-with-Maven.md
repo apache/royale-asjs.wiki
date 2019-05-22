@@ -101,11 +101,10 @@ It also has a feature of **assembling a fully functional Royale distribution** i
 
 ### Following builds
 
-   Notice that after the first build, you can run a more simple instruction for compiler, typedefs and framwork. You just need to position on each repo and execute:
+   Notice that after the first build, you can run a more simple instruction for compiler, typedefs and framework for subsequent builds. You just need to position on each repo and execute the following simple line:
 
-    ```
     mvn clean install
-    ```
+    
 Optionaly you can run without test for convenience (-DskipTests)
 
    ### Build distribution (Royale SDK) with Maven
