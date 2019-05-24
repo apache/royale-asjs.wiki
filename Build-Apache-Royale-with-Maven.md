@@ -104,6 +104,10 @@ It also has a feature of **assembling a fully functional Royale distribution** i
    Notice that after the first build, you can run a more simple instruction for compiler, typedefs and framework for subsequent builds. You just need to position on each repo and execute the following simple line:
 
     mvn clean install
+
+   Optional: if something change in helper jars (compiler-build-tools and compiler-jburg-types), you'll need to build the compiler utilities. This happens rarely:
+
+    mvn -s settings-template.xml clean install -P utils
     
 Optionaly you can run without test for convenience (-DskipTests)
 
