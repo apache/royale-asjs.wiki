@@ -7,8 +7,8 @@ If you find any problems or would like to propose new features in Moonshine IDE,
 # Add the Royale SDK
 ## Option 1:
   1. Open Getting Started page by clicking "**Help**" menu and "**Getting Started**".
-  2. Find on the list "**Apache Royale Compilation**" and click on download icon. Once download complete SDK will be added 
-     to your newly created project, if not follow instructions in "**Option 2**".
+  2. Find on the list "**Apache Royale Compilation**" and click on download icon. 
+     Once download complete SDK will be added to your newly created project, if not follow instructions in "**Option 2**".
 
 ## Option 2:
   1. Start Moonshine IDE and open its settings by clicking "**File**" menu and "**Settings**".
@@ -44,4 +44,5 @@ If you find any problems or would like to propose new features in Moonshine IDE,
 Assuming that you have already opened a project in Moonshine IDE, you have a couple of options to build a project.
 
   * If you would like to build a project for SWF application, go to the "**Project**" menu and choose "**Build Project**" or "**Build & Run**". Note that this option will not work with template **Royale Browser Project Jewel**.
-  * If you would like to build a project for JavaScript application, go to the "**Project**" menu and choose "**Build as JavaScript**" or "**Build & Run as JavaScript**".
+  * If you would like to build a project for JavaScript application, go to the "**Project**" menu and choose 
+    "**Build as JavaScript**" or "**Build & Run as JavaScript**".
