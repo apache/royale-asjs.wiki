@@ -18,6 +18,7 @@ There are no issues requiring board attention at this time.
     - Our Facebook page has 127 (previously 116) likes.
     - Our LinkedIn Group has 125 (previously 122) people.
 - One of the user stated that he has started migrate portion of his large desktop application to Apache Royale in order to investigate possibility of porting whole application.
+- One new user trough pull requests has been made some improvements to Royale documentation.
 
 ## COMMUNITY
 - No new PMC Members yet
