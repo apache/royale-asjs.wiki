@@ -283,6 +283,8 @@ You should also clean up the RC folders on [dist/dev](https://dist.apache.org/re
 3) Draft the announcement. Wait 48 hours for feedback and mirror propagation before sending it.  Check the mirrors by visiting [https://www.apache.org/mirrors/](https://www.apache.org/mirrors/) and making sure that there are few mirrors that have a "mirror age" older than when the bits were pushed to dist/release.
 4) Send the announcement.
 
+## Troubleshooting
+
 If you see this error: 
 ```
 gpg: signing failed: Inappropriate ioctl for device
