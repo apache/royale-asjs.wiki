@@ -256,6 +256,10 @@ Use double blackslash on Windows and single forward slash on Mac.  Set the svn p
 
 Note: There is some evidence that internet connection bandwidth is really important.  The scripts kept hanging for me trying to access the Maven repo if I was watching videos on another computer while waiting for the scripts to finish.
 
+There are at least two ways of creating release artifacts:
+A) Using the CI Server (Instructions below)
+B) [Using the releasecandidate.xml scripts](Creating Releases With releasecandidate.xml)
+
 The release scripts assume that each of the 3 repos is properly versioned.  The scripts assume that the version numbers in certain files reflect the version being released.  The RM may need to verify that the following files have the following versions:
 A) All pom.xml files have the SNAPSHOT version of the release.  So if releasing 0.9.4, then the pom.xml files should be version 0.9.4-SNAPSHOT.  There are some properties with versions in the pom.xml files that may need to be upgraded to 0.9.4 as well.
 B) build.properties lists the correct version (without -SNAPSHOT).
