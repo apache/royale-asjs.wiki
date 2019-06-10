@@ -270,6 +270,7 @@ Assuming you have set up properly, creating a release candidate involves:
 
 1) Run each [Release Steps job on the CI Server](http://apacheroyaleci.westus2.cloudapp.azure.com:8080/view/Royale%20Release/) in order.  As each job completes, it will send an email to dev@royale.apache.org explaining what to do next.  The final steps should generate the packages and set up emails to send to the list for vote and discussion.  
 
+For details on each job see: [Release Steps Jobs on Jenkins](Release-Steps-Jobs-On-Jenkins)
 When the vote passes, do
 1) Verify that your SVN is up to date.  Do an "svn status" on dist/dev and dist/release.  If you have non-Royale folders, they must be up to date otherwise the svn commit will fail.
 2) Run: `ant -f releasecandidate.xml "-Drelease.version=x.y.z" -Drc=1 release`
