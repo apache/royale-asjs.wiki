@@ -108,11 +108,25 @@ It also has a feature of **assembling a fully functional Royale distribution** i
    Optional: if something change in helper jars (compiler-build-tools and compiler-jburg-types), you'll need to build the compiler utilities. This happens rarely:
 
     mvn -s settings-template.xml clean install -P utils
-    
+
 Optionaly you can run without test for convenience (-DskipTests)
 
-   ### Build distribution (Royale SDK) with Maven
+### Build All SWCs
+
+To build all SWCs for Maven, you need to use the profiles that create the SWF SWCs. We changed the default to not require the Adobe artifacts. The command line is :
+
+    mvn clean install -P generate-swcs-for-swf,main
+
+Similarly, when building examples, to get the SWF output you have to specify
+
+    mvn clean install -P generate-swf
+
+### Build distribution (Royale SDK) with Maven
+
+Note: distribution is not completely working and needs to be fixed. In the meanwhile you can use ANT to create a SDK from scratch from royale-asjs root folder using `mvn clean install -Pgenerate-swcs-for-swf`. Use `ant super-clean` to ensure the folder doesn't contain any stale files that could make the process fail.
+
    Optionally you can also build the distribution binaries:
+
    ```
    mvn -s settings-template.xml -P build-distribution clean install
    ```
