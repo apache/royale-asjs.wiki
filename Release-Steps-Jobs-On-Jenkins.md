@@ -14,6 +14,12 @@ One reason for so many release steps is that we do not want to store any credent
 
 Similarly, when GPG signatures are required, the RM must download the artifacts to be signed and do the signing locally.  The RM's keys should never be transferred/copied to the CI Server
 
+## Job Details
+
+### Release Step 001
+
+This step creates the release branch for royale-compiler from the develop branch using Maven.  Maven updates the develop branch to the next version number which is why it needs a "git push".  Then other release steps will modify the release branch so the email at the end of this step requests that the RM run two git commands to set up remote origin tracking of the release branch.
+
 ## Future Improvements
 
 ### Uploading failures
