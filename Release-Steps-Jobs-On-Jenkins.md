@@ -1,6 +1,6 @@
 The Release Steps jobs on Jenkins are an attempt to break the creation of release artifacts into several smaller steps and only require that one computer (the Jenkins server) be configured to create the release artifacts.  The Release Manager must still be configured to VERIFY that the release artifacts are correct.
 
-Historically, only one person has been able to run the releasecandidate.xml scripts successfully.  Others reported issues with network connections and unreliable upload and download of artifacts and dependencies.
+Historically, only one person has been able to run the releasecandidate.xml scripts successfully.  Others reported issues with network connections and unreliable upload and download of artifacts and dependencies.  So, having one machine configured that we know will work should help others become release managers and not have to figure out how to configure their machines and networks.
 
 ## Verification
 
@@ -15,6 +15,8 @@ One reason for so many release steps is that we do not want to store any credent
 Similarly, when GPG signatures are required, the RM must download the artifacts to be signed and do the signing locally.  The RM's keys should never be transferred/copied to the CI Server
 
 ## Job Details
+
+The various jobs all end by sending an email to dev@royale.a.o if successful.  If the emails are not clear, please improve them.  The template for the emails are sort of hidden in a Jenkins job configuration.
 
 ### Release Step 001
 
