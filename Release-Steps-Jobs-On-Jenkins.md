@@ -16,7 +16,7 @@ Similarly, when GPG signatures are required, the RM must download the artifacts 
 
 ## Job Details
 
-The various jobs all end by sending an email to dev@royale.a.o if successful.  If the emails are not clear, please improve them.  The template for the emails are sort of hidden in a Jenkins job configuration.
+The various jobs all end by sending an email to dev@royale.a.o if successful.  If the emails are not clear, please improve them.  The template for the emails are sort of hidden in a Jenkins job configuration.  Go to "Post-Build Actions" at the bottom of the config page, then choose "Advanced Setting", then find the "Success" email and choose "Advanced".
 
 ### Release Step 001
 
