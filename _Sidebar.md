@@ -9,11 +9,6 @@
     - [Flash Builder 4.7](Flash-Builder-4.7)
     - [Create project with Maven](Create-Royale-project-with-Maven)
 
-## Jewel UI Set
-
-- [Introduction](Introduction)
-- [Minimun Browser versions](Jewel-Minimun-Browser-versions)
-
 ## AMF and RemoteObject
 
 - [Communication with AMF and RemoteObject](Apache-Royale-communication-with-AMF-and-RemoteObject)
