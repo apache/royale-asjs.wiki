@@ -27,4 +27,5 @@ This will clone all the necessary repos and build them all in the correct order.
 
 ---
 ## Maven Build
-TODO need info from Maven folks.
+
+[Build Apache Royale with Maven](https://github.com/apache/royale-asjs/wiki/Build-Apache-Royale-with-Maven)
