@@ -15,7 +15,7 @@ The Ant source package is verified in a slightly different way.  The verificatio
 
 ## Security
 
-One reason for so many release steps is that we do not want to store any credentials on the CI Server, so every time there is something to be pushed to Git, the release step has to end and request that the RM login to the CI Server and enter their Github username and password.
+One reason for so many release steps is that we do not want to store any credentials on the CI Server, so every time there is something to be pushed to Git, the release step has to end and request that the RM login to the CI Server and enter their Github username and password. In order to use 2FA authentication user has to [generate token](https://help.github.com/en/articles/creating-a-personal-access-token-for-the-command-line) and use it as password.
 
 Similarly, when GPG signatures are required, the RM must download the artifacts to be signed and do the signing locally.  The RM's keys should never be transferred/copied to the CI Server
 
