@@ -111,6 +111,18 @@ This step generates the [Vote] thread
 
 This step generates the [Discuss] thread
 
+## Troubleshooting
+
+If one of your step fail with following stack trace:
+
+`> > Also:   hudson.remoting.Channel$CallSiteStackTrace: Remote call to JNLP4-connect connection from 52.191.135.173/52.191.135.173:63013`
+`> > 		at hudson.remoting.Channel.attachCallSiteStackTrace(Channel.java:1741)`
+`> > 		at hudson.remoting.Request.call(Request.java:202)`
+`> > 		at hudson.remoting.Channel.call(Channel.java:954)`
+`> > 		at hudson.FilePath.act(FilePath.java:1161)`
+`> > 		at `
+
+It is highly possible that you need to restart Jenkins slave agent on our Remote machine. Close opened application and double click on slave-agent app placed on our desktop. 
 
 ## Future Improvements
 
