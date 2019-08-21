@@ -26,6 +26,7 @@ People changing things in website must do it through pre-production website. Thi
  * http://apacheroyaleci.westus2.cloudapp.azure.com:8080/job/royale-asjs_jsonly/lastSuccessfulBuild/artifact/out/
  * http://apache-royale-users.20374.n8.nabble.com/
  * http://apache-royale-development.20373.n8.nabble.com/
+ * http://ns.adobe.com/mxml/2009
 
 Since we use a plugin to remove "http:" and "https:" and make the website safe for browsers, we need to search for this links (without http:/https: part) and add "http:" to them.
 
