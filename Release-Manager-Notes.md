@@ -6,6 +6,14 @@ The release manager must be able to run Maven and Ant and have an Adobe AIR SDK 
 * PLAYERGLOBAL_HOME
 * FLASHPLAYER_DEBUGGER
 
+Setup FLASHPLAYER_DEBUGGER on Windows is pretty straightforward, but Mac requires a bit more steps to discover what is path to Flash Player Projector Content Debugger.
+1. Once you download Flash Player Projector Content Debugger unpack it from dmg file copy it in some trusted place
+2. Right click on file and choose **Show Package Contents**
+3. Choose from opened folder **Contents** -> **MacOS**
+4. Copy path to file **Flash Player Debugger** and setup environment variable:
+
+`FLASHPLAYER_DEBUGGER='/yourpathtoFlash Player Projector Content Debugger/Contents/MacOS/Flash Player Debugger'`
+
 Maven release steps use the Maven release plugin which uses SSH instead of HTTPS to connect to Git.  So you must first follow the steps for their OS even though you have 2FA set up for regular GitHub work:
 
 * [Windows](http://help.github.com/msysgit-key-setup/)
