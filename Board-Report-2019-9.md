@@ -10,6 +10,7 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 - No releases this quarter; We have created 0.9.6 RC1
+- A lot of time has been invested in obtaining more robust processes and eliminating errors in the compiler.
 - There are some activities and questions from users in area of porting Flex applications to Royale. We have created special page where individuals and companies who can help with port are listed.
 - Great progress in [documentation front](https://apache.github.io/royale-docs/):
     - Added lots of new docs and relationships with our Reference doc and blog examples, that should help users.
