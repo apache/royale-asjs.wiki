@@ -43,6 +43,7 @@
 - [AS2WASM (Actionscript -> WebAssembly)](User-Manual-AS2WASM)
 
 ## RELEASE_NOTES Updates
+- [0.9.6](Release-Notes-0.9.6)
 - [0.9.4](Release-Notes-0.9.4)
 - [0.9.2](Release-Notes-0.9.2)
 - [0.9.1](Release-Notes-0.9.1)
