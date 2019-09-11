@@ -30,8 +30,8 @@ There are no issues requiring board attention at this time.
    
  - users@royale.apache.org:  
     - 73 subscribers (down 3 in the last 3 months)
-    - 189 emails sent in the past 3 months (348 in the previous cycle)
+    - 118 emails sent in the past 3 months (348 in the previous cycle)
    
  - dev@royale.apache.org:  
     - 76 subscribers (down 4 in the last 3 months) 
-    - 1474 emails sent in the past 3 months (1386 in the previous cycle)
+    - 1394 emails sent in the past 3 months (1457 in the previous cycle)
