@@ -23,7 +23,7 @@ There are no issues requiring board attention at this time.
     - Our LinkedIn Group has 126 (previously 125) people.
 
 ## COMMUNITY
-- No new PMC Members yet
+- A committer was voted in as a new PMC member on 9/11.  The board has been notified.
 
 ## Mailing list activity: 
  User-lists continue to grow. Fewer emails to read, but still a lot of emails.
