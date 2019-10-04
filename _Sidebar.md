@@ -27,6 +27,7 @@
 ## Committer Info
 - [Terminology and Concepts](Terminology-and-Concepts)
 - [Public Variables](Public-Variables)
+- [Branch Management](Branch-Management)
 
 ## Missing Features
 [Button States](feature-button-states)
