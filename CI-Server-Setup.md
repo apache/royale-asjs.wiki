@@ -14,3 +14,5 @@ The Server must have:
 * Apache Maven 3.6.0 (installed such that there is a C:\apache\apache-maven-3.6.0\bin)
 * Geckodriver 0.24.0 (installed such that there is a C:\geckodriver\geckodriver.exe)
 * Google Closure Library (v20190929.0.0) (installed such that there is a C:\Google\Closure\Library\third_party)
+* FireFox (currently 68)
+
