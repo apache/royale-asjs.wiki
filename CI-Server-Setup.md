@@ -10,3 +10,6 @@ The Server must have:
 * Adobe AIR SDK 4.0 (installed such that there is a C:\adobe\air\4.0\AdobeAIRSDK\air-sdk-description.xml).
 * Adobe Flash SDK 11.7 (installed such that there is a C:\adobe\flash\11.7\playerglobal.swc)
 * Adobe Flash Projector Debugger (installed such that there is a C:\adobe\flash\11.7\flashplayerdebugger.exe)
+* Apache Ant 1.9.9 (installed such that there is a C:\apache\apache-ant-1.9.9\bin)
+* Apache Maven 3.6.0 (installed such that there is a C:\apache\apache-maven-3.6.0\bin)
+* Geckodriver 0.24.0 (installed such that there is a C:\geckodriver\geckodriver.exe)
