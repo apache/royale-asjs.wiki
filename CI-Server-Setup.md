@@ -6,7 +6,7 @@ The Server must have:
 
 * Git (currently 2.15)
 * Java JDK (currently 1.8.0_201)
-* JAVA_TOOL_OPTIONS -Xms384m -Xmx1g
+* JAVA_TOOL_OPTIONS -Xms384m -Xmx1g (as user environment vars, not system vars because Jenkins has its own JRE that won't like it)
 * Adobe AIR SDK 4.0 (installed such that there is a C:\adobe\air\4.0\AdobeAIRSDK\air-sdk-description.xml).
 * Adobe Flash SDK 11.7 (installed such that there is a C:\adobe\flash\11.7\playerglobal.swc)
 * Adobe Flash Projector Debugger (installed such that there is a C:\adobe\flash\11.7\flashplayerdebugger.exe)
