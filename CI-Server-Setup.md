@@ -16,3 +16,4 @@ The Server must have:
 * Google Closure Library (v20190929.0.0) (installed such that there is a C:\Google\Closure\Library\third_party)
 * FireFox (currently 68)
 
+There is an apacheroyaleci@gmail.com email account for mail from Jenkins CI.  The password is on the private@ list.
