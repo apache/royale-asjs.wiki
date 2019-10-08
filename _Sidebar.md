@@ -29,6 +29,9 @@
 - [Public Variables](Public-Variables)
 - [Which Branch Do I Push To?](Branch-Management)
 
+## Continuous Integration (CI) Server
+- [CI Server Setup](CI-Server-Setup)
+
 ## Missing Features
 [Button States](feature-button-states)
 
