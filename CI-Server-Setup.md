@@ -17,3 +17,10 @@ The Server must have:
 * FireFox (currently 68)
 
 There is an apacheroyaleci@gmail.com email account for mail from Jenkins CI.  The password is on the private@ list.
+
+Before setting up jobs after Jenkins is installed:
+
+* Check the Plugins configuration to make sure the Extended Email plugin is installed
+* In the Tools Configuration, set up the paths to the JDK, Git, Ant, and Maven
+* Set the environment variable GECKODRIVER_HOME to `C:\\geckodriver\\geckodriver.exe`
+* Set the environment variable JAVA_TOOL_OPTIONS to `-Dfile.encoding=UTF-8 -Xms384m -Xmx2g`
