@@ -18,9 +18,14 @@ The Server must have:
 
 There is an apacheroyaleci@gmail.com email account for mail from Jenkins CI.  The password is on the private@ list.
 
-Before setting up jobs after Jenkins is installed:
+Before setting up jobs after Jenkins is installed, got to "Manage Jenkins":
 
 * Check the Plugins configuration to make sure the Extended Email plugin is installed
 * In the Tools Configuration, set up the paths to the JDK, Git, Ant, and Maven
-* Set the environment variable GECKODRIVER_HOME to `C:\\geckodriver\\geckodriver.exe`
-* Set the environment variable JAVA_TOOL_OPTIONS to `-Dfile.encoding=UTF-8 -Xms384m -Xmx2g`
+* In the System Configuration, set the environment variable GECKODRIVER_HOME to `C:\\geckodriver\\geckodriver.exe`
+* In the System Configuration, Set the environment variable JAVA_TOOL_OPTIONS to `-Dfile.encoding=UTF-8 -Xms384m -Xmx2g`
+
+Make sure the VM has outbound ports for 1024 and 843 (This may not be necessary).
+Jenkins requires inbound ports for 8080 and 43210.
+
+In the filesystem, set up an association with .swf and the flashplayerdebugger.exe in C:\adobe\flash\11.7
