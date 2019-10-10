@@ -18,7 +18,7 @@ The Server must have:
 
 There is an apacheroyaleci@gmail.com email account for mail from Jenkins CI.  The password is on the private@ list.
 
-Before setting up jobs after Jenkins is installed, got to "Manage Jenkins":
+Before setting up jobs after Jenkins is installed, go to "Manage Jenkins":
 
 * Check the Plugins configuration to make sure the Extended Email plugin is installed
 * In the Global Security, restrict full access to logged in users (the default) but also allow read-only access to everyone.
