@@ -21,6 +21,7 @@ There is an apacheroyaleci@gmail.com email account for mail from Jenkins CI.  Th
 Before setting up jobs after Jenkins is installed, got to "Manage Jenkins":
 
 * Check the Plugins configuration to make sure the Extended Email plugin is installed
+* In the Global Security, restrict full access to logged in users (the default) but also allow read-only access to everyone.
 * In the Tools Configuration, set up the paths to the JDK, Git, Ant, and Maven
 * In the System Configuration, set the environment variable GECKODRIVER_HOME to `C:\\geckodriver\\geckodriver.exe`
 * In the System Configuration, Set the environment variable JAVA_TOOL_OPTIONS to `-Dfile.encoding=UTF-8 -Xms384m -Xmx2g`
