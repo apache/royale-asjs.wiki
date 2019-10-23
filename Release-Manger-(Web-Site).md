@@ -22,8 +22,8 @@ People changing things in website must do it through pre-production website. Thi
 
 8. Following links must be HTTP instead of HTTPS:
 
- * http://apacheroyaleci.westus2.cloudapp.azure.com:8080/job/royale-asjs/lastSuccessfulBuild/artifact/out/
- * http://apacheroyaleci.westus2.cloudapp.azure.com:8080/job/royale-asjs_jsonly/lastSuccessfulBuild/artifact/out/
+ * http://apacheroyaleci2.westus2.cloudapp.azure.com:8080/job/royale-asjs/lastSuccessfulBuild/artifact/out/
+ * http://apacheroyaleci2.westus2.cloudapp.azure.com:8080/job/royale-asjs_jsonly/lastSuccessfulBuild/artifact/out/
  * http://apache-royale-users.20374.n8.nabble.com/
  * http://apache-royale-development.20373.n8.nabble.com/
  * http://ns.adobe.com/mxml/2009
