@@ -108,4 +108,17 @@ The following profiles can be added to the command line using `-P` maven option:
 * **with-examples**: It builds the all examples in `examples` folder too.
 * **with-distribution**: It lets the build also build the _distribution_ (the Apache Royale SDK to use with an IDE). To build in the folder of your choice use `-DdistributionTargetFolder={pathToDistributionDirectory}`.
 
-> Note: distribution is not completely working yet and needs to be fixed. In the meanwhile you can use ANT to create a SDK from scratch from royale-asjs root folder. Use `ant super-clean` to ensure the folder doesn't contain any stale files that could make the process fail and the ant all`.
+> Note: distribution is not completely working yet and needs to be fixed. In the meanwhile you can use ANT to create a SDK from scratch from royale-asjs root folder. Use `ant super-clean` to ensure the folder doesn't contain any stale files that could make the process fail and the `ant all`.
+
+Quick Summary of build steps using the convenient maven wrapper (mvnw):
+
+```sh
+#!/bin/bash
+export FLASHPLAYER_DEBUGGER="/Users/christofer.dutz/Devtools/Adobe/Flash/FlashPlayer-32.0/Flash Player.app/Contents/MacOS/Flash Player Debugger"
+cd royale-compiler
+./mvnw install
+cd ../royale-typedefs
+./mvnw install
+cd ../royale-asjs
+./mvnw install -P with-examples,with-distribution,with-ui-testsuite,option-with-swf -Dwebdriver.gecko.driver=/Users/christofer.dutz/Downloads/geckodriver
+```
