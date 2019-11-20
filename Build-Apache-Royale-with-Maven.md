@@ -22,17 +22,17 @@ In addition to building the framework libraries, the framework module also assem
     1. Set an environment variable called FLASHPLAYER_DEBUGGER and set it to the path of the Flash Debug Player executable (On windows and Linux machined this is trivial as you simply provide the full path (including the executable name), on Mac's this will look something like this: {Place the Player is installed to}/Flash Player.app/Contents/MacOS/Flash Player Debugger)
 
     Example for Windows:
-    ```
+    ```sh
     FLASHPLAYER_DEBUGGER=C:\Program Files\Adobe\Flash\flashplayer_22_sa_debug.exe
     ```
 
     Example for Linux:
-    ```
+    ```sh
     FLASHPLAYER_DEBUGGER=/opt/adobe/flash/flashplayer_11_sa_debug.i386/flashplayerdebugger
     ```
 
     Example for Mac:
-    ```
+    ```sh
     FLASHPLAYER_DEBUGGER=/Applications/Adobe/Flash/22.0/Flash Player.app/Contents/MacOS/Flash Player Debugger
     ```
 
@@ -41,18 +41,18 @@ In addition to building the framework libraries, the framework module also assem
 1. First you need to build Compiler (royale-compiler)
 
     1. Clone:
-    ```
+    ```sh
     git clone https://github.com/apache/royale-compiler.git royale-compiler
     ```
 
     2. Go into the new directory:
-    ```
+    ```sh
     cd royale-compiler
     git checkout develop
     ```
 
     3. Build the compiler:
-    ```
+    ```sh
     mvn clean install
     ```
 
@@ -61,36 +61,36 @@ In addition to building the framework libraries, the framework module also assem
 2. Next, build Typedefs (royale-typedefs)
 
     1. Clone:
-    ```
+    ```sh
     git clone https://github.com/apache/royale-typedefs.git royale-typedefs
     ```
 
     2. Go into the new directory:
-    ```
+    ```sh
     cd royale-typedefs
     git checkout develop
     ```
 
     3. Build the typedefs:
-    ```
+    ```sh
     mvn clean install
     ```
 
 3. Finally, build the Framework (royale-asjs)
 
     1. Clone:
-    ```
+    ```sh
     git clone https://github.com/apache/royale-asjs.git royale-asjs
     ```
 
     2. Go into the new directory:
-    ```
+    ```sh
     cd royale-asjs
     git checkout develop
     ```
 
     3. Build the framework libs:
-    ```
+    ```sh
     mvn clean install
     ```
 
@@ -110,7 +110,7 @@ The following profiles can be added to the command line using `-P` maven option:
 
 > Note: distribution is not completely working yet and needs to be fixed. In the meanwhile you can use ANT to create a SDK from scratch from royale-asjs root folder. Use `ant super-clean` to ensure the folder doesn't contain any stale files that could make the process fail and the `ant all`.
 
-Quick Summary of build steps using the convenient maven wrapper (mvnw):
+Quick Summary of build steps using the convenient maven wrapper (mvnw) and all available profiles:
 
 ```sh
 #!/bin/bash
