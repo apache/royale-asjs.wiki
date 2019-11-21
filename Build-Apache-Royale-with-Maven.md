@@ -98,9 +98,9 @@ Now you have compiler, typedefs and framework ready. That's all :).
 
 > If you want to make some modification you can make the change and build only the part that was modified and you'll be ready to use it in your own project. To do so just go to the sub project folder and run `mvn clean install`.
 
-### Optional Maven Profiles
+### Optional Maven Profiles for Framework (royale-asjs)
 
-The following profiles can be added to the command line using `-P` maven option:
+If you build without any profile, only framework is built, but no examples or distribution. To build optional parts, the following profiles can be added to the command line using `-P` maven option:
 
 * **with-ui-testsuite**: It also builds the testsuite modules and runs the integration-tests
 > You can use [the latest geckodriver](https://github.com/mozilla/geckodriver/releases) to run the _Selenium UI tests in Firefox_ adding `-Dwebdriver.gecko.driver=/Users/christofer.dutz/Downloads/geckodriver`
