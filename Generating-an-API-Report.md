@@ -6,7 +6,7 @@ To generate an API Report for your application, it is best if you can build your
 <path to Flex SDK>/bin/mxmlc -library-path+=<third-party-library>.swc <path to main MXML File>/MyApp.mxml
 ```
 
-Once you get a successful compile, then download and set up a Royale SDK by following the instructions on [this page](https://apache.github.io/royale-docs/Welcome/Get_Started/Download-Royale.html).  Then run the same compiler in the Royale SDK but with the -api-report option, such as:
+Once you get a successful compile, then download and set up a Royale SDK by following the instructions on [this page](https://apache.github.io/royale-docs/get-started/download-royale).  Then run the same compiler in the Royale SDK but with the -api-report option, such as:
 
 ```
 <path to Royale SDK>/royale-asjs/bin/mxmlc -library-path+=<third-party-library>.swc -api-report=<file to contain report output> -load-config=<path to Apache Flex SDK>/frameworks/flex-config.xml <path to main MXML File>/MyApp.mxml
