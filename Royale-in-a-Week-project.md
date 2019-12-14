@@ -47,15 +47,6 @@ I am putting in italics all the entries in "Flex in a Week" that are not particu
 
 ***
 
-## Stuff to include in Royale in a Week
-
-  * Unit testing
-  * Migrating existing Flex apps / Emulation
-  * Incorporating JS libraries
-  * Style sheets
-
-  
-***
 
 
 ## Royale in a Week
@@ -78,6 +69,8 @@ I am putting in italics all the entries in "Flex in a Week" that are not particu
   * Building a data-driven Royale application
   * Your project structure
   * Organizing visual elements and code
+  * Migrating an existing application
+    *Emulation
 
 * Day 2 - Data Basics
   * Understanding event-driven development
@@ -98,14 +91,14 @@ Day 3 - Dynamic Data Display
   * Creating and navigating "pages" in a UI
   * States
 
-* Day 4 - Adding Visual Appeal
+* Day 5 - Adding Visual Appeal
   * CSS and styling
-  * Transitions, dynamic displays
-  * Localization
-
-
-* Day 5 - Testing, error handling, security
+  * Skinning components
+  * Transitions and dynamic displays
+  * Localizing the UI
 
 
 
 * Next steps
+  * Unit testing
+  * _various links_
