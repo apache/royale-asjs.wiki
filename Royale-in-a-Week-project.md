@@ -77,7 +77,7 @@ I am putting in italics all the entries in "Flex in a Week" that are not particu
   * Retrieving remote data
   * Creating a typed data model
 
-Day 3 - Dynamic Data Display
+^ Day 3 - Dynamic Data Display
   * Extending events
   * Sending remote data
   * Validating and formatting data
