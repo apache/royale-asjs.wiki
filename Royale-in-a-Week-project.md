@@ -52,7 +52,8 @@ The main delivery system was the videos, with the PDFs as downloadable backup ma
 
 
 ## Royale in a Week
-Videos, online transcripts in the help docs, downloadable code samples.
+Tutorial materials in the help docs, videos to illustrate key points, downloadable code samples.
+
 Carlos Rovira: "Videos should be between 1' and 3' mins long. Mostly as pills, more extended videos does not have impact today. In that way we can have lots of videos and promote in social media and have many material to share, and people will take the time to see it, instead of longs videos that people will never watch."
 The main delivery system would be the online text, with the videos illustrating key points.
 
