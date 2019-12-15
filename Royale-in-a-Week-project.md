@@ -6,7 +6,7 @@ I am putting in italics all the entries in "Flex in a Week" that are not particu
 
 ## Flex in a Week
 Videos between 5 and 25 minutes long, downloadable PDFs, downloadable code examples.
-The main delivery system was the videos, with the PDFs as downloadable backup material.
+The main delivery system was the videos, with the PDFs as backup material.
 
 * Introduction
   * Welcome
