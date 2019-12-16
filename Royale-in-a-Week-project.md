@@ -1,11 +1,9 @@
-In this file I will lay out the table of contents of the old [Flex in a Week](https://www.adobe.com/devnet/flex/videotraining.html) series, and how I would adjust that order for a new "Royale in a Week" resource.
+Here is the table of contents of the old [Flex in a Week](https://www.adobe.com/devnet/flex/videotraining.html) series, and the proposed order for a new "Royale in a Week" resource.
 
 Although I gained a lot from Flex in a Week, I found some of its structure a little odd, or not in the ideal order. Beyond that, there are features of Royale, like strands and beads, that do not exist in the old material.
 
-I am putting in italics all the entries in "Flex in a Week" that are not particularly relevant to Royale.
-
 ## Flex in a Week
-Videos between 5 and 25 minutes long, downloadable PDFs, downloadable code examples.
+Tutorial materials delivered as videos between 5 and 25 minutes long, downloadable PDFs, downloadable code examples.
 The main delivery system was the videos, with the PDFs as backup material.
 
 * Introduction
@@ -52,7 +50,7 @@ The main delivery system was the videos, with the PDFs as backup material.
 
 
 ## Royale in a Week
-Tutorial materials in the help docs, videos to illustrate key points, downloadable code samples.
+Tutorial materials delivered through the help docs, and as videos to illustrate key points, with downloadable code samples.
 
 Carlos Rovira: "Videos should be between 1' and 3' mins long. Mostly as pills, more extended videos does not have impact today. In that way we can have lots of videos and promote in social media and have many material to share, and people will take the time to see it, instead of longs videos that people will never watch."
 
