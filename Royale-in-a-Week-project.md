@@ -97,7 +97,7 @@ Carlos Rovira: "Videos should be between 1' and 3' mins long. Mostly as pills, m
 * Day 5 - Adding Visual Appeal
   * CSS and styling
   * Component themes
-  * Transitions and dynamic displays
+  * Transitions
   * Localizing the UI
 
 
