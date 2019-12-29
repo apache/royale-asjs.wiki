@@ -1,0 +1,1 @@
+This page is for notes on code minification. What can be achieved. What are the trade-offs. Where we need to `@export` symbols and why. etc.

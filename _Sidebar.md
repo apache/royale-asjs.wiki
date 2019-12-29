@@ -28,6 +28,7 @@
 - [Terminology and Concepts](Terminology-and-Concepts)
 - [Public Variables](Public-Variables)
 - [Which Branch Do I Push To?](Branch-Management)
+- [Minification Notes](Minification-Notes)
 
 ## Continuous Integration (CI) Server
 - [CI Server Setup](CI-Server-Setup)
