@@ -9,10 +9,6 @@
     - [Flash Builder 4.7](Flash-Builder-4.7)
     - [Create project with Maven](Create-Royale-project-with-Maven)
 
-## AMF and RemoteObject
-
-- [Communication with AMF and RemoteObject](Apache-Royale-communication-with-AMF-and-RemoteObject)
-
 ## Build Development Environment
 - [Mac OS X Development Environment In 5'!](Apache-Royale-OS-X-development-environment-in-five-minutes)
 ## Setup & Migration
