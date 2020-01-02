@@ -1,1 +1,0 @@
-Let's talk about layout. How do people expect layout to work and what do we have today?
