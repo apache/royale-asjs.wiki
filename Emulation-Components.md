@@ -16,7 +16,7 @@ The plan is to quickly create classes with stubs for APIs we know our migrating 
 
 The rest of this document was written back when all we were doing is creating emulation components that wrapped HTMLElements.  Lately, more and more components and features are being developed in a different approach.  That approach is described in [Creating A High-level Emulation Component](creating-a-high-level-emulation-component)
 
-But first, we want to try to get the migrating user's app to compile.  So the process is to quickly create a class of the same package name and class name as the Flex component and either copy in Royale APIs (renaming if necessary), copying in the API from the flex-sdk repo (if it will work as is) or copying in the API from the flex-sdk repo and removing all of the code and leaving a TODO.
+When creating a lower-level emulation component, we first want to try to get the migrating user's app to compile.  So the process is to quickly create a class of the same package name and class name as the Flex component and either copy in Royale APIs (renaming if necessary), copying in the API from the flex-sdk repo (if it will work as is) or copying in the API from the flex-sdk repo and removing all of the code and leaving a TODO.  That way you will hopefully discover that only a subset of the APIs are actually used and need emulation.
 
 We have created an emulation of UIComponent and several components already.  Emulation components don't have to retain their Flex class hierarchy if the intermediate ancestor classes are not directly used in user code.  For example, mx:Application currently just subclasses Container instead of LayoutContainer.  Really, the goal is to toss out as much Flex code as we possibly can and use Royale beads instead to implement the API.  But we are copying APIs from flex-sdk in order to retain the ASDoc on the APIs as it will probably be a better starting point in order to document the emulation components.
 
@@ -61,7 +61,7 @@ Infrastructure (commitProperties, measure, updateDisplayList, etc should not be 
 
 Some imports can be replaced with Royale imports like org.apache.royale.geom and org.apache.royale.events
 
-Flash APIs are not being emulated at this time.  Replace DisplayObject, DisplayObjectContainer, Sprite with IUIComponent or UIComponent
+Most Flash APIs are not being emulated at this time.  Replace DisplayObject, DisplayObjectContainer, Sprite with IUIComponent or UIComponent.  Some Flash APIs have mx.*.* emulations.
 
 You may need to add an API for a Flash API to UIComponent or some other low-level ancestor class like Button.
 
@@ -2242,6 +2242,5 @@ A walk-through of getting MX Alert to run can be found here: [Getting MX Alert t
 The current set of running components are not finished.  They do not appear on the screen at roughly the same size and appearance as the Flex components.  We may not bother matching the appearance pixel-for-pixel and we may not match sizes exactly, but we do want the UI controls to be in the same places such that scrollbars aren't forced to appear.
 
 We haven't finished any component yet.  As we do so and better understand good practices for doing so, we will update this section.  But first, we want to see if we can get a migrated app to launch and put something up on the screen without any exceptions being thrown.
-
 
 
