@@ -8,7 +8,13 @@ This document has the following sections:
 
 ## Creating An Emulation Component
 
+There are two approaches to creating an emulation component.  Which approach to choose depends on what the Flex code for the component looked like and whether there are existing HTML-based components or HTMLElements that can better implement the component than migrating all of that Flex code.  For example, simple controls like Button and TextInput are better implemented as thin wrappers on HTMLElements.  Even Panel and much of DataGrid and AdvancedDataGrid are better implemented on top of the Royale basic components.  That's because those component's Flex code rely on Flash classes that have different behavior in the browser and there are HTMLElements that have the required functionality.
+
+But other components are "higher-level".  They subclass or compose these components that wrap HTMLElements.  Examples are Charts and Spark Form.  There wasn't much Flash dependencies that would be hard to emulate and there weren't HTMLElements that could do the job better.
+
 The plan is to quickly create classes with stubs for APIs we know our migrating users are using based on -api-reports sent in by these users.  The current list is at the end of this page.  The goal is not to try to get every line of code in an existing MX or Spark component to work in Royale.  Instead, we just want to get the public APIs that are actually used to work.
+
+The rest of this document was written back when all we were doing is creating emulation components that wrapped HTMLElements.  Lately, more and more components and features are being developed in a different approach.  That approach is described in [Creating A High-level Emulation Component](creating-a-high-level-emulation-component)
 
 But first, we want to try to get the migrating user's app to compile.  So the process is to quickly create a class of the same package name and class name as the Flex component and either copy in Royale APIs (renaming if necessary), copying in the API from the flex-sdk repo (if it will work as is) or copying in the API from the flex-sdk repo and removing all of the code and leaving a TODO.
 
@@ -2236,7 +2242,6 @@ A walk-through of getting MX Alert to run can be found here: [Getting MX Alert t
 The current set of running components are not finished.  They do not appear on the screen at roughly the same size and appearance as the Flex components.  We may not bother matching the appearance pixel-for-pixel and we may not match sizes exactly, but we do want the UI controls to be in the same places such that scrollbars aren't forced to appear.
 
 We haven't finished any component yet.  As we do so and better understand good practices for doing so, we will update this section.  But first, we want to see if we can get a migrated app to launch and put something up on the screen without any exceptions being thrown.
-
 
 
 
