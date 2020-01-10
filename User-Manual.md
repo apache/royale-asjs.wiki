@@ -1,1 +1,0 @@
-User documentation for Apache Royale, where application developers can find information on a variety of topics, appears here: [User docs](https://apache.github.io/royale-docs/). Contributions, and suggestions for pages to be added, are welcome.
