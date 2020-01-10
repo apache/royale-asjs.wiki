@@ -39,8 +39,7 @@
 - [Report Archive](Board-Report-Archives)
 
 ## User Manual
-- [User Manual](User-Manual)
-    - [Tips](Tips)
+- [Tips](Tips)
 - [AS2WASM (Actionscript -> WebAssembly)](User-Manual-AS2WASM)
 
 ## RELEASE_NOTES Updates
