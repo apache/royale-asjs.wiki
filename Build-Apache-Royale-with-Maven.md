@@ -106,9 +106,7 @@ If you build without any profile, the framework is built, but no examples or dis
 > You can use [the latest geckodriver](https://github.com/mozilla/geckodriver/releases) to run the _Selenium UI tests in Firefox_ adding `-Dwebdriver.gecko.driver=/Users/christofer.dutz/Downloads/geckodriver`
 * **option-with-swf**: Makes each module build the SWF version.
 * **with-examples**: Builds the all examples in an `examples` folder.
-* **with-distribution** (requires `option-with-swf` profile): Also builds the _distribution_ (the Apache Royale SDK to use with an IDE). To build in the folder of your choice use `-DdistributionTargetFolder={pathToDistributionDirectory}`.
-
-> Note: distribution is not completely working yet and needs to be fixed. In the meanwhile you can use ANT to create a SDK from scratch from the royale-asjs root folder. Use `ant super-clean` to ensure the folder doesn't contain any stale files that could make the process fail, and then `ant all`.
+* **with-distribution** (requires `option-with-swf` profile): Also builds the _distribution_ (the Apache Royale SDK to use with an IDE). SDK built with maven allows you to get code intelligence in IDEs and build with standard IDE execution commands. To build distribution (SDK) in the folder of your choice use `-DdistributionTargetFolder={pathToDistributionDirectory}`.
 
 Quick Summary of build steps using the convenient maven wrapper (mvnw) and all available profiles:
 
