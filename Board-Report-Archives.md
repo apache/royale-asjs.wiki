@@ -9,3 +9,4 @@
 - [March 2019](Board-Report-2019-3)
 - [June 2019](Board-Report-2019-9)
 - [September 2019](Board-Report-2019-9)
+- [December 2019](Board-Report-2019-12)
