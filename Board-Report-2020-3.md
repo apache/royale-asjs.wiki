@@ -11,19 +11,19 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 - We are still investing a lot of time in supporting users who wanted to port their applications from Flex to Apache Royale. 
-- Emulation of Flex components has been significantly improved. Developers can use emulation with success for porting most of the existing MX components and some of Spark components.
+- Emulation of Flex components has been significantly improved. Developers can use emulation with success for porting most of their existing MX components and some Spark components.
 - We have made significant refactoring towards better modularization of item renderers.
-- We have filled a gap in the Jewel UI set by adding ButtonBar and DataGrid.
+- Filled a gap in the Jewel UI set by adding ButtonBar and DataGrid.
 - Added Jewel VirtualList and VirtualComboBox to improve performance managing large collections of data.
 - Jewel Button got new "Outlined" and "Unboxed" styles.
-- Jewel got theme switch feature, implemented in Tour De Jewel example to change themes at runtime.
-- Lots of improvements in Jewel UI Set (sizing, themes, disabling, and many more...)
+- Jewel got theme switch feature, implemented in Tour De Jewel example, to change themes at runtime.
+- Lots of improvements in Jewel UI Set (including resizing, themes, and disabling)
 - Added Routing infrastructure classes to allow "routing" or "deep linking" on SPA applications.
-- Added AMFLocalStorage to store in local browsers with AMF encoding, removing the need to encode/decode to/from JSON.
+- Added AMFLocalStorage to allow storing data on the user's machine with AMF encoding, removing the need to encode/decode to/from JSON.
 - Royale compiler gets an improvement in data binding area.
-- Royale Docs continues to be improved as the project is developed.
-- Royale Docs for Crux was added.
-- We created two TodoMVC examples (from (todomvc.com)[http://www.todomvc.com] website), one with Jewel UI set and other adding Crux IoC framework). This example shows MVC good practices in Royale and many features like IoC, DI, Event Handling, Data Binding, Jewel Theme Customization, Routing and LocalStorage (with AMF) and more.
+- Royale Docs continues to be improved as the project develops.
+- Royale Docs for Crux were added.
+- We created two TodoMVC examples (from (todomvc.com)[http://www.todomvc.com] website), one using Jewel UI set and the other adding the Crux IoC framework). This example shows MVC good practices in Royale and many features like IoC, DI, Event Handling, Data Binding, Jewel Theme Customization, Routing and LocalStorage (with AMF).
 - We had a lot of activity on social networks, sharing what is happening in Apache Royale as we progress in the project. We think it is important to do this so people outside the project and not following it on a daily basis can get a notion of how we are doing. The numbers are:
     - Our Twitter account has 643 (previously 610) followers.
     - Our Facebook page has 147 (previously 144) likes.
