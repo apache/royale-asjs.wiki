@@ -12,7 +12,7 @@ There are no issues requiring board attention at this time.
 ## ACTIVITY
 - We are still investing a lot of time to support users who wanted to port their application from Flex to Apache Royale. 
 - Emulation of Flex components has been significant improved and it can be used with success for porting most of the existing MX components and some of the Spark.
-- WE have made significant refactoring towards better modularization of item rendereres.
+- We have made significant refactoring towards better modularization of item rendereres.
 - The gap with missing in Jewel UI set ButtonBar and DataGrid has been successfully filled.
 - Royale compiler gets an improvement in data binding area.
 - Royale Docs continues to be improved as the project is developed.
