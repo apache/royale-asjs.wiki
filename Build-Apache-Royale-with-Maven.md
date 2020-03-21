@@ -107,6 +107,7 @@ If you build without any profile, the framework is built just for Javascript (no
 * **with-ui-testsuite**: It also builds the test suite modules and runs the integration tests
 > You can use [the latest geckodriver](https://github.com/mozilla/geckodriver/releases) to run the _Selenium UI tests in Firefox_ adding `-Dwebdriver.gecko.driver=/Users/christofer.dutz/Downloads/geckodriver`
 * **option-with-swf**: Makes each module build the SWF version.
+* **option-with-sass-compile**: To compile all SASS in themes. You just need to use this profile when update themes and want to generate final CSS.
 * **with-examples**: Builds the all examples in an `examples` folder.
 * **with-distribution**: Also builds the _distribution_ (the Apache Royale SDK to use with an IDE). SDK built with maven allows you to get code intelligence in IDEs and build with standard IDE execution commands. To build distribution (SDK) in the folder of your choice use `-DdistributionTargetFolder={pathToDistributionDirectory}`.
 
