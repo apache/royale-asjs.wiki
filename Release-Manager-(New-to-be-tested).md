@@ -6,6 +6,35 @@ prepare
 export FLASHPLAYER_DEBUGGER="/Users/some-username/Devtools/Adobe/Flash/FlashPlayer-32.0/Flash Player.app/Contents/MacOS/Flash Player Debugger"
 ```
 
+If you see this error: 
+```
+gpg: signing failed: Inappropriate ioctl for device
+```
+
+Run first: 
+```
+export GPG_TTY=$(tty)
+```
+
+### Optional (Release of Tools projects)
+
+In case you need to release compiler-build-tools and compiler-jburg-types:
+
+1. Ensure version in each tool is a SNAPSHOT
+2. Go to each folder and run
+ - mvn release:prepare
+ - mvn release:perform
+
+Then start a VOTE and DISCUSSION threads to approve the release.
+As the vote passes update versions in `royale-compiler` pom.xml to the new version:
+
+```
+<compiler-build-tools.version>1.2.0</compiler-build-tools.version>
+<compiler-jburg-types.version>1.2.0</compiler-jburg-types.version>
+```
+
+Now you can start the release:
+
 ## Release Compiler
 
 ### Branch
