@@ -1,13 +1,14 @@
-# Prepare:
+## Before start
+
+prepare
 
 ```
 export FLASHPLAYER_DEBUGGER="/Users/some-username/Devtools/Adobe/Flash/FlashPlayer-32.0/Flash Player.app/Contents/MacOS/Flash Player Debugger"
 ```
 
-# Release Compiler
+## Release Compiler
 
-
-## Branch:
+### Branch
 
 ```
 mvn -P option-with-swf release:branch -DautoVersionSubmodules=true -DbranchName=release-test/0.9.8
@@ -25,7 +26,7 @@ Just press enter on every question Maven asks you ...
 [INFO] ------------------------------------------------------------------------
 ```
 
-## Release:
+### Release
 
 ```
 git checkout release-test/0.9.8
@@ -45,7 +46,7 @@ Select the suggested versions by hitting enter
 [INFO] ------------------------------------------------------------------------
 ```
 
-## Release Perform
+### Release Perform
 
 ```
 mvn release:perform
@@ -61,10 +62,10 @@ mvn release:perform
 [INFO] ------------------------------------------------------------------------
 ```
 
-# Release Typedefs
+## Release Typedefs
 
 
-Branch:
+### Branch
 
 ```
 mvn -P option-with-swf release:branch -DautoVersionSubmodules=true -DbranchName=release-test/0.9.8
@@ -82,7 +83,7 @@ Just press enter on every question Maven asks you ...
 [INFO] ------------------------------------------------------------------------
 ```
 
-## Release:
+### Release
 
 ```
 git checkout release-test/0.9.8
@@ -108,6 +109,8 @@ Select the suggested versions by hitting enter
 [INFO] ------------------------------------------------------------------------
 ```
 
+### Release Perform
+
 ```
 mvn release:perform
 ```
@@ -122,10 +125,9 @@ mvn release:perform
 [INFO] ------------------------------------------------------------------------
 ```
 
+## Release Framework
 
-# Release Framework
-
-Branch:
+### Branch
 
 ```
 mvn -P with-distribution,with-examples,with-manualtests,option-with-swf release:branch -DautoVersionSubmodules=true -DbranchName=release-test/0.9.8
@@ -143,7 +145,7 @@ Just press enter on every question Maven asks you ...
 [INFO] ------------------------------------------------------------------------
 ```
 
-## Release:
+### Release
 
 ```
 git checkout release-test/0.9.8
@@ -168,6 +170,8 @@ Select the suggested versions by hitting enter
 [INFO] Final Memory: 63M/227M
 [INFO] ------------------------------------------------------------------------
 ```
+
+### Release Perform
 
 ```
 mvn release:perform
