@@ -188,3 +188,19 @@ mvn release:perform
 ```
 
 DONE!
+
+## Validate the release
+
+1. Download the source bundles
+2. Unpack them
+
+### For Maven
+
+3. Run `mvn install` in compiler, typedefs and framework folders.
+
+### For Ant
+
+4. Copy source bundles to a directory and rename them to be `royale-compiler`, `royale-typedefs` and `royale-asjs` since that names are required for the Ant scripts to work.
+5. Run `ant all` from `royale-asjs` folder. 
+
+> for Ant, you can instead run `ant all -Dbuild.noprompt=true -Drelease.target=true` to avoid prompt request
