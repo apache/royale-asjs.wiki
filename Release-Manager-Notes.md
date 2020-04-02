@@ -1,3 +1,5 @@
+[Task List for Royale Releases](Task-List-For-Royale-Releases)
+
 Royale releases will consist of the bundling of all 3 repos (royale-compiler, royale-typedefs, royale-asjs) into a single source artifact, as well as convenience binaries of Maven artifacts, NPM artifacts and IDE-compatible artifacts.
 
 The release manager must be able to run Maven and Ant and have an Adobe AIR SDK and Adobe Flash SDK ([playerglobal.swc](https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html) and [Flash Player Projector Content Debugger](https://www.adobe.com/support/flashplayer/debug_downloads.html)) installed, and environment variables set up.
