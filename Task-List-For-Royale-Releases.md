@@ -14,7 +14,7 @@ The token:
 9. Send an email with the subject [DISCUSS] Discuss Release Apache Royale Compiler Build Tools (note that the word Discuss is both in brackets and outside of brackets so that Gmail and other email clients separate the threads).
 10. Send an email with the subject [VOTE] Release Apache Royale Compiler Build Tools.
 11. When the vote passes:  Hit the "release" button at https://repository.apache.org
-12. Run `svn mv dev/royale/compiler-build-tools release/royale`
+12. Run `svn mv dev/royale/compiler-build-tools/$releaseversion$rc release/royale/compiler-build-tools/$releaseversion`
 13. Commit 'svn commit`.
 14. In royale-compiler run `mvn -P option-with-swf release:branch -DautoVersionSubmodules=true -DbranchName=release/$releaseversion`
 15. `git checkout release/$releaseversion`
@@ -43,8 +43,74 @@ https://repository.apache.org/service/local/repositories/orgapacheroyale-$mavenf
 36. Copy the Readme
 37. Copy the ApproveRoyale.xml file
 38. Commit
-
-
+39. Send an email with the subject [DISCUSS] Discuss Release Apache Royale $releaseversion RC$rc (note that the word Discuss is both in brackets and outside of brackets so that Gmail and other email clients separate the threads).
+40. Send an email with the subject [VOTE] Release Apache Royale $releaseversion RC$rc.
+41. When the vote passes:  Hit the "release" button at https://repository.apache.org
+42. Run `svn mv dev/royale/$releaseversion/rc release/royale/$releaseversion`
+43. Commit 'svn commit`.
+44. In royale-compiler: `git checkout release/$releaseversion`
+45. 'git tag -a apache-royale-$releaseversion -m "Official release of apache-royale-$releaseversion"
+46. 'git push --tags'
+47. In royale-typedefs: `git checkout release/$releaseversion`
+48. 'git tag -a apache-royale-$releaseversion -m "Official release of apache-royale-$releaseversion"
+49. 'git push --tags'
+50. In royale-asjs: `git checkout release/$releaseversion`
+51. 'git tag -a apache-royale-$releaseversion -m "Official release of apache-royale-$releaseversion"
+52. 'git push --tags'
+53. In royale-compiler: `git checkout master`
+54. `git pull --rebase`
+55. `git merge apache-royale-$releaseversion`
+56. `git push --all`
+57. In royale-typedefs: `git checkout master`
+58. `git pull --rebase`
+59. `git merge apache-royale-$releaseversion`
+60. `git push --all`
+61. In royale-asjs: `git checkout master`
+62. `git pull --rebase`
+63. `git merge apache-royale-$releaseversion`
+64. `git push --all`
+65. Still in royale-asjs: `git checkout release/$releaseversion`
+66. `cd npm\release-scripts`
+67. `npm install`
+68. `node publish.js --type=js-only --pathToTarball=$svnreleasefolder/royale/$releaseversion/binaries/apache-royale-$releaseversion-bin-js.tar.gz --username=apache-royale-owner --password=<password from private@`
+69. `node publish.js --type=js-swf --pathToTarball=$svnreleasefolder/royale/$releaseversion/binaries/apache-royale-$releaseversion-bin-js-swf.tar.gz --username=apache-royale-owner --password=<password from private@`
+70. Still in royale-asjs: update versions in build.properties to expected next release version
+71. Update versions in package.json
+72. Update versions in npm/js-only/package.json
+73. Update versions in npm/js-swf/package.json
+74. Replace version number in royale/CordovaCameraExample/CordovaCameraExample-app.xml
+75. Replace version number in royale/DesktopMap/DesktopMap-app.xml
+76. Replace version number in royale/MapSearch/MapSearch-app.xml
+77. Replace version number in royale/MobileMap/MobileMap-app.xml
+78. Replace version number in royale/MobileStocks/MobileStocks-app.xml
+79. Replace version number in royale/StorageExample/StorageExample-app.xml
+80. Update version number in -swf-debugfile-alias=/org/apache/royale/$releaseversion in pom.xml
+81. Check the version for royale.compiler.version in pom.xml is to $nextreleaseversion-SNAPSHOT
+82. Check the version for royale.typedefs.version in pom.xml is to $nextreleaseversion-SNAPSHOT
+83. Check the version for royale.framework.version in archetypes/pom.xml is to $nextreleaseversion-SNAPSHOT
+84. Check the version for royale.framework.version in examples/pom.xml is to $nextreleaseversion-SNAPSHOT
+85. Check the version for royale.framework.version in manualtests/pom.xml is to $nextreleaseversion-SNAPSHOT
+86. `git add .`
+87. `git commit -m "update version to $newreleaseversion"`
+88. In royale-compiler: update versions in build.properties to expected next release version
+89. `git add .`
+90. `git commit -m "update version to $newreleaseversion"`
+91. In royale-typedefs: update versions in build.properties to expected next release version
+92. Check the version for royale.compiler.version in pom.xml is to $nextreleaseversion-SNAPSHOT
+93. `git add .`
+94. `git commit -m "update version to $newreleaseversion"`
+95. In royale-asjs: `git checkout develop`
+96. `git pull --rebase`
+97. `git merge release/$releaseversion`
+98. `git push --all`
+99. In royale-typedefs: `git checkout develop`
+100. `git pull --rebase`
+101. `git merge release/$releaseversion`
+102. `git push --all`
+103. In royale-typedefs: `git checkout develop`
+104. `git pull --rebase`
+105. `git merge release/$releaseversion`
+106. `git push --all`
 
 
 
