@@ -34,3 +34,6 @@ In the filesystem, set up an association with .swf and the flashplayerdebugger.e
 Old versions of FlashPlayer playerglobal.swc and standalone debuggers are available [here](https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html).  We've used this [archive](https://download.macromedia.com/pub/flashplayer/installers/archive/fp_11.7.700.279_archive.zip) for the standalone debugger in the past.  Use the "debug" folder in the archive.
 
 There is a RoyaleDocs_Staging job that requires Jekyll for Windows (via Ruby Gems).
+
+JGit in the release steps may need:
+`git config --global maven-scm.maildomain apache.org`
