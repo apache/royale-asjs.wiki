@@ -35,5 +35,6 @@ Old versions of FlashPlayer playerglobal.swc and standalone debuggers are availa
 
 There is a RoyaleDocs_Staging job that requires Jekyll for Windows (via Ruby Gems).
 
-JGit in the release steps may need:
+JGit in the release steps needs:
 `git config --global maven-scm.maildomain apache.org`
+We are currently using maven-scm-provider-jgit with the patch for [SCM-932](https://issues.apache.org/jira/browse/SCM-932).  We are calling it version 1.13.0-SNAPSHOT
