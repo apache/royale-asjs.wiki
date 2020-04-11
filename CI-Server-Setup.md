@@ -5,6 +5,7 @@ The version numbers of most things don't matter.  The Java version might matter 
 The Server must have:
 
 * Git (currently 2.15)
+* SVN (currently CollabNet's command-line only package, not Subversion Edge, 1.12.2)
 * Java JDK (currently 1.8.0_201)
 * JAVA_TOOL_OPTIONS -Xms384m -Xmx1g (as user environment vars, not system vars because Jenkins has its own JRE that won't like it)
 * Adobe AIR SDK 4.0 (installed such that there is a C:\adobe\air\4.0\AdobeAIRSDK\air-sdk-description.xml).
