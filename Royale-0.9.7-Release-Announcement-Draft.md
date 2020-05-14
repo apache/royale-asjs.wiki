@@ -18,10 +18,13 @@ not handle all production needs.
 
 Changes in 0.9.7:
 
-Apache Royale Framework 0.9.7:
+Apache Royale Framework 0.9.7:<br/>
 https://github.com/apache/royale-asjs/blob/apache-royale-0.9.7/RELEASE_NOTES.md
-Apache Royale Compiler 0.9.7:
+Apache Royale Compiler 0.9.7:<br/>
 https://github.com/apache/royale-compiler/blob/apache-royale-0.9.7/RELEASE_NOTES.md
+
+Specific additional details identified after the release was built may be found here:<br/>
+https://github.com/apache/royale-asjs/wiki/Release-Notes-0.9.7
 
 Please file bugs at:
 
@@ -77,7 +80,7 @@ The documentation is still a work in progress. Volunteers are welcome to
 help improve it. Visit https://royale.apache.org/ for links to other
 resources.
 
-Please try Royale and become involved in shaping the future of application
+Please try Apache Royale and become involved in shaping the future of application
 development.
 
 The Apache Royale Community
