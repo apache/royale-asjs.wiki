@@ -30,7 +30,7 @@ Please file bugs at:
 
     https://github.com/apache/royale-asjs/issues
 
-If you happen to know it is a compiler issue, please use:
+If you know it is a compiler issue, please use:
 
     https://github.com/apache/royale-compiler/issues
 
@@ -57,27 +57,27 @@ https://www.apache.org/dyn/closer.lua/royale/0.9.7/binaries/apache-royale-0.9.7-
 When downloading from a mirror site, please remember to verify the
 downloads using signatures or MD5 hashes.
 
-The binary packages can also be installed via NPM.
+You can also install the binary packages via NPM.
 
 Mac:
-  sudo npm install @apache-royale/royale-js -g
+  `sudo npm install @apache-royale/royale-js -g`
 
-Or for SWF Support:
-  sudo npm install @apache-royale/royale-js-swf -g
+Or for SWF support:
+  `sudo npm install @apache-royale/royale-js-swf -g`
 
 Windows:
-  npm install @apache-royale/royale-js -g
+  `npm install @apache-royale/royale-js -g`
 
-Or for SWF Support:
-  npm install @apache-royale/royale-js-swf -g
+Or for SWF support:
+  `npm install @apache-royale/royale-js-swf -g`
 
 See the README for more information. The language reference (ASDoc) is
-here: https://royale.apache.org/asdoc/
+here: [https://royale.apache.org/asdoc/](https://royale.apache.org/asdoc/)
 
-Additional documentation is here: https://apache.github.io/royale-docs/
+Additional documentation is here: [https://apache.github.io/royale-docs/](https://apache.github.io/royale-docs/). The documentation is still a work in progress. Volunteers are welcome to
+help improve it. 
 
-The documentation is still a work in progress. Volunteers are welcome to
-help improve it. Visit https://royale.apache.org/ for links to other
+Visit [https://royale.apache.org/](https://royale.apache.org/) for links to other
 resources.
 
 Please try Apache Royale and become involved in shaping the future of application
