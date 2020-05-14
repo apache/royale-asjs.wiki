@@ -71,14 +71,15 @@ Windows:
 Or for SWF support:
   `npm install @apache-royale/royale-js-swf -g`
 
-See the README for more information. The language reference (ASDoc) is
+## More information
+
+* See the README for more information about this release. 
+* The language reference (ASDoc) is
 here: [https://royale.apache.org/asdoc/](https://royale.apache.org/asdoc/)
-
-Additional documentation is here: [https://apache.github.io/royale-docs/](https://apache.github.io/royale-docs/). The documentation is still a work in progress. Volunteers are welcome to
+* Additional documentation is here: [https://apache.github.io/royale-docs/](https://apache.github.io/royale-docs/). The documentation is still a work in progress. Volunteers are welcome to
 help improve it. 
-
-Visit [https://royale.apache.org/](https://royale.apache.org/) for links to other
-resources.
+* Visit [https://royale.apache.org/](https://royale.apache.org/) for links to other
+resources, including code examples and how-to articles.
 
 Please try Apache Royale and become involved in shaping the future of application
 development.
