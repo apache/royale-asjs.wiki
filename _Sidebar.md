@@ -35,7 +35,7 @@
 ## Board Reports
 
 - [Board Report Overview](Board-Report-Overview)
-- [Current Board Report](Board-Report-2020-3)
+- [Current Board Report](Board-Report-2020-6)
 - [Report Archive](Board-Report-Archives)
 
 ## User Manual
