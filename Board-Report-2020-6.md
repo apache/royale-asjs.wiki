@@ -10,10 +10,10 @@ There are no issues requiring board attention at this time.
 - Apache Royale 0.9.7 was released on May 13 2020
 
 ## ACTIVITY
-- We have started long discussion about changing the way of release process. In the results release process should be easier and more frequent. 
-- Two PMCs member started current release process in order to understand it better and have better insight into potential changes.
-- Discussion about merging 3 repositories into one has been started on the list. 
-- We are still investing a lot of time in supporting users who wanted to port their applications from Flex to Apache Royale. 
+- We have started long discussion about changing the release process. The resulting release process should be easier, letting us create new releases more frequently. 
+- Two PMC members started the current release process in order to understand it better and have better insight into potential changes.
+- Discussion about merging three repositories into one has been started on the list. 
+- We are still investing a lot of time in supporting users who want to port existing applications from Flex to Apache Royale. 
 - Emulation of Flex components has been significantly improved. Developers can use emulation with success for porting most of their existing MX components and some Spark components.
 
 - We had a lot of activity on social networks, sharing what is happening in Apache Royale as we progress in the project. We think it is important to do this so people outside the project and not following it on a daily basis can get a notion of how we are doing. The numbers are:
@@ -24,10 +24,10 @@ There are no issues requiring board attention at this time.
 - We recently added a Slack channel, "royale", in the-asf.slack.com workspace as an experiment to support real-time collaboration.
 
 ## COMMUNITY
-- No new PMCs nor committers in last quarter. We are discussing about potential adding someone as a committer.
+- No new PMCs nor committers in the most recent quarter. We are discussing adding someone as a committer.
+- Alex Harui is no longer working full-time on Apache Royale, as Adobe has shifted him to other projects.
 
 ## Mailing list activity: 
- User-lists continue to grow:
    
  - users@royale.apache.org:  
     - 79 subscribers (no changes in the last 3 months)
