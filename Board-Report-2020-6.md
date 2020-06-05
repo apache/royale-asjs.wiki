@@ -25,7 +25,6 @@ There are no issues requiring board attention at this time.
 
 ## COMMUNITY
 - No new PMCs nor committers in the most recent quarter. We are discussing adding someone as a committer.
-- Alex Harui is no longer working full-time on Apache Royale, as Adobe has shifted him to other projects.
 
 ## Mailing list activity: 
    
