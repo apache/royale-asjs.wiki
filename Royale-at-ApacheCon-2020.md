@@ -20,9 +20,9 @@ Sessions could include:
 
 * From a blank screen to a running Royale app
 
-* Moving an app from Flex to Royale
+* Moving an app from Flex to Royale - (who can speak, or help to structure this, from experience?)
 
-* Behind the scenes at Tour de Jewel
+* Behind the scenes at Tour de Jewel - (presentation and expertise from Carlos Rovira)
 
 * What Royale 1.0 will offer
 
