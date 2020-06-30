@@ -35,9 +35,21 @@ tbd
 
 IF we decide this is something we (or a subgroup) want to do...
 
+From the ApacheCon staff: 
+
+_The CFP has been reopened for just 2 weeks - July 13 is the end date. As
+track chairs, you can draw from the CFP, or you can invite your track
+participants. But, either way, we need you to deliver me a schedule on
+or before July 17 so that we can start promoting this event, and make it
+awesome for the MORE THAN 500 PEOPLE who have already registered!!_
+
+Our tasks, then:
+
 * Choose a track (one or a set of presentations)
-* Select a coordinator
-* Inform the ApacheCon organizers
+* Select a coordinator - Andrew Wetmore
+* Inform the ApacheCon organizers - done
+* Assemble the topics
+* Inform ApacheCon
 * Develop the outline
 * Assign tasks
 * Prepare the assets
