@@ -1,6 +1,6 @@
 ## Royale presentation track ## 
 
-Proposal for a track of six sessions:
+Proposal for a track of five sessions:
 
 1. Hello, Royale!
     * History: from Adobe Flex to Apache Royale
