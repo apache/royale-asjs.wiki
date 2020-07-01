@@ -8,23 +8,35 @@ This would be a single survey of what Royale is trying to do, and what we can ex
 
 This would be a set of presentations, some of them shorter, for people who have not been following Royale. Some of this could become part of the Royale in a Week course.
 
-Sessions could include:
+Proposal for a track of six sessions:
 
-* From Flex to Royale (history)
+1. Hello, Royale!
+    * History: from Adobe Flex to Apache Royale
+    * Why Royale?
+        * Strength of strongly typed language, components for developers
+        * Coolio stuff like strands and beads
+        * Smooth integration with JS, including being able to make use of the universe of JS libraries
+        * Vast resource of existing Flex apps designed to work with Flash, now orphaned
+    * What Royale 1.0 will offer
 
-* Why Royale?
-    * Strength of strongly typed language for developers
-    * Coolio stuff like strands and beads
-    * Smooth integration with JS, including being able to make use of the universe of JS libraries
-    * Vast resource of existing Flex apps designed to work with Flash, now orphaned
+3. From an empty file to a running Royale app
+    * The command-line hello world
+    * Getting there with an IDE (Moonshine)
+    * From first run to making it pretty
 
-* From a blank screen to a running Royale app
+4. Moving an app from Flex to Royale - (who can speak, or help to structure this, from experience?)
+    * why do it?
+    * preparation steps
+    * setting up a project
+    * emulation
+    * work-arounds
+    * actual examples
 
-* Moving an app from Flex to Royale - (who can speak, or help to structure this, from experience?)
+5. Deploying your Royale app - 
+    * Examples on browser, desktop, mobile device, all from the same code base. 
+    * Detailed look at the MVC to-do list app
 
-* Behind the scenes at Tour de Jewel - (presentation and expertise from Carlos Rovira)
-
-* What Royale 1.0 will offer
+6. Behind the scenes at Tour de Jewel - (presentation and expertise from Carlos Rovira)
 
 
 ### Other ideas ###
@@ -49,8 +61,7 @@ Our tasks, then:
 * Select a coordinator - Andrew Wetmore
 * Inform the ApacheCon organizers - done
 * Assemble the topics
-* Inform ApacheCon
-* Develop the outline
+* Submit the CFP for each presentation in the track
 * Assign tasks
 * Prepare the assets
 * Select the presenters
