@@ -4,7 +4,7 @@ With Maven you can create a Royale Project using Maven Archetypes. The following
   1. Open Terminal Window and go to the folder where you want to create your new Royale Project (i.e: cd ~/Desktop, to create the project directly in Desktop).
   2. The following instruction is an example to create a project:
 
-    mvn -s /Users/<YourUser>/<Path-To-You-Royale-Repo>/settings-template.xml archetype:generate -DarchetypeGroupId=org.apache.royale.framework -DarchetypeArtifactId=royale-simple-application-archetype -DarchetypeVersion=0.9.0-SNAPSHOT
+    mvn archetype:generate -DarchetypeGroupId=org.apache.royale.framework -DarchetypeArtifactId=royale-simple-application-archetype -DarchetypeVersion=0.9.8-SNAPSHOT
 
   3. Maven will start to create the new project from scratch and will ask you some questions (the following are the questions and an example of possible responses):
 
