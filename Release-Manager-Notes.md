@@ -1,3 +1,5 @@
+Before starting make sure your public keys [are added to the KEYS file](Adding-Public-Key).
+
 [Task List for Royale Releases](Task-List-For-Royale-Releases)
 
 Royale releases will consist of the bundling of all 3 repos (royale-compiler, royale-typedefs, royale-asjs) into a single source artifact, as well as convenience binaries of Maven artifacts, NPM artifacts and IDE-compatible artifacts.
