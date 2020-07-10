@@ -13,13 +13,14 @@ To get the KEYS file, try creating a folder to store the working copy on your ma
 
 ```
 svn checkout --non-recursive https://dist.apache.org/repos/dist dist
-cd .\dist
+cd dist
 svn update --non-recursive release
 cd release
-svn update --depth infinity royale
+svn update --non-recursive royale
 ```
+If you want to download releases too you can use `svn update --depth infinity royale` instead.
 
-While you're at it, also run:
+While you're at it, you can also run:
 
 ```
 svn update --non-recursive dev
