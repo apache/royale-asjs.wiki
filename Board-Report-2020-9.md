@@ -10,7 +10,10 @@ There are no issues requiring board attention at this time.
 - Apache Royale 0.9.7 was released on May 13 2020
 
 ## ACTIVITY
+- More work on stability has been done in these months specially for Jewel UI set, where we see more user adopting it. Also documentation continue to be developed to cover all classes and components for Jewel.
+
 - Release of next version of SDK is on hold, due to lack of free volunteers. 
+
 - More time has been invested in supporting users who want to port existing applications from Flex to Apache Royale. 
 
 - We had a lot of activity on social networks, sharing what is happening in Apache Royale as we progress in the project. We think it is important to do this so people outside the project and not following it on a daily basis can get a notion of how we are doing. The numbers are:
