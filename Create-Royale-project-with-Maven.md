@@ -39,4 +39,6 @@ Inside the project you will have a basic Application, located in **/src/main/fle
 # Build Royale project
 In order to build created project, go to the root folder where Maven pom.xml file is located and type:
 
-    mvn -s /Users/<YourUser>/<Path-To-You-Royale-Repo>/settings-template.xml clean install
+    mvn clean install
+
+Note: you can add "-P option-with-swf" to build SWF and "-DskipTests" to avoid tests
