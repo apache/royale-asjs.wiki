@@ -52,4 +52,4 @@
 
 ## Release Manager Info
 - [Release Manager Notes](Release-Manager-Notes)
-- [WebSite Release Manager Notes](Release-Manger-(Web-Site))
+- [WebSite Release Manager Notes](Release-Manager-(Web-Site))
