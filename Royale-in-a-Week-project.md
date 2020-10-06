@@ -54,6 +54,8 @@ Tutorial materials delivered through the help docs, and as videos to illustrate 
 
 Carlos Rovira: "Videos should be between 1' and 3' mins long. Mostly as pills, more extended videos does not have impact today. In that way we can have lots of videos and promote in social media and have many material to share, and people will take the time to see it, instead of longs videos that people will never watch."
 
+Andrew Wetmore: With Carlos' point taken, perhaps we should call this series "Royale in a Minute". I am going to try to sketch out an alternative list of video presentations, each one lasting no more than three minutes.
+
 * Prerequisites
   * IDE or comfort with command line
   * Git or other code repository
