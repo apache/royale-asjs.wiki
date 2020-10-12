@@ -52,4 +52,15 @@ I am basing this list on the sections in the _Flex 3 Cookbook_, with extra categ
 
 21. Printing
 
+## Video format (five minutes maximum)
+
+* Standard intro and outro to make clear they are part of a series
+* Quick statement of what Royale feature this video touches
+* Problem statement: You need to do X
+* High-level how to do it
+* Step-by-step, with running example
+* Summary, significant observations
+
+Downloadable code samples, transcript
+
  
