@@ -58,7 +58,7 @@ I am basing this list on the sections in the _Flex 3 Cookbook_, with extra categ
 * Quick statement of what Royale feature this video touches
 * Problem statement: You need to do X
 * High-level how to do it
-* Step-by-step, with running example
+* Step-by-step. Start with a running example that does not have the needed feature, end with the running example with the feature added.
 * Summary, significant observations
 
 Downloadable code samples, transcript
