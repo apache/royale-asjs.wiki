@@ -10,7 +10,7 @@ We create the Royale Cookbook as a series of short videos (each one 5 minutes ma
 
 I am basing this list on the sections in the _Flex 3 Cookbook_, with extra categories in italics.
 
-1. Royale basics
+1. Royale basics (including strands and beads)
 
 2. Menus and controls
 
