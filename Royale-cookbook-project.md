@@ -1,6 +1,6 @@
 # Royale Cookbook
 
-The model for this is the O'Reilly _Flex 3 Cookbook_. It has hundreds of "recipes", divided into over 20 categories, for how to do all sorts of stuff in Flex. 
+The model for this is the O'Reilly _Flex 4 Cookbook_. It has hundreds of "recipes", divided into over 20 categories, for how to do all sorts of stuff in Flex. 
 
 ## Proposal
 
