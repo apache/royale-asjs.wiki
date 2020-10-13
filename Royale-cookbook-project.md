@@ -8,49 +8,49 @@ We create the Royale Cookbook as a series of short videos (each one 5 minutes ma
 
 ## Categories
 
-I am basing this list on the sections in the _Flex 3 Cookbook_, with extra categories in italics.
+I am basing this list on the sections in the _Flex 4 Cookbook_, with extra categories in italics.
 
-1. Royale basics (including strands and beads)
+1. _Royale basics_ (including strands and beads)
 
-2. Menus and controls
+2. Containers
 
-3. Containers
+3. Layout
 
-4. Text
+4. Graphics
 
-5. Lists, tiles, trees
+5. Components
 
-6. DataGrid
+6. Skinning, styles, _themes_
 
-7. Renderers and editors
+7. Text and TextFlows
 
-8. Images, bitmaps, videos, sound
+8. Lists and ItemRenderers
 
-9. Skinning, styling _and themes_
+9. DataGrid
 
-10. Dragging and dropping
+10. Video
 
-11. ViewStates
+11. Animation and Effects
 
-12. Effects
+12. Collections
 
-13. Collections
+13. Data Binding
 
-14. Data binding
+14. Validating, formatting, regular expressions
 
-15. Validation, formatting, regular expressions
+15. Working with services and server-side communications
 
-16. Working with services; server-side communications
+16. Browser communication
 
-17. Browser communication
+17. Modules and runtime shared libraries
 
-18. Modules and external libraries
+18. Charting
 
-19. Unit testing and debugging
+19. Unit testing
 
-20. Configuration, internationalization
+20. Compiling, debugging, deploying
 
-21. Printing
+21. Internationalization, Accessibility, Printing
 
 ## Video format (five minutes maximum)
 
