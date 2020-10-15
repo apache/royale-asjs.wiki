@@ -12,7 +12,7 @@ People changing things in website must do it through pre-production website. Thi
 
 3. Wait until the process finish, and click the link that will be know on screen: "Click here to download"
 
-4. Once you have downloaded the zip, uncompress the file and overlay over your local repo copy of "royale-website". Notice you MUST be in branch así-site: https://github.com/apache/royale-website/tree/asf-site
+4. Once you have downloaded the zip, uncompress the file and overlay over your local repo copy of "royale-website". Notice you MUST be in branch así-site: https://github.com/apache/royale-website/tree/asf-site. NOTE: Ensure folders "/tourdejewel" and "/blog-examples" are not overlayed (you must ignore it since those come from other updates)
 
 5. Before commit all the delta changes, you need to perform a find and replace operation in all repo to avoid problems in the final site.
 
@@ -30,7 +30,7 @@ People changing things in website must do it through pre-production website. Thi
 
 Since we use a plugin to remove "http:" and "https:" and make the website safe for browsers, we need to search for this links (without http:/https: part) and add "http:" to them.
 
-9. Finally you can commit all the changes to the branch but first __ensure to reset any changes in "/tourdejewel" and "/blog-examples"__ folders since those are not managed in Wordpress. Then as you commit in few seconds, the changes should be published automatically to production site
+9. Finally you can commit all the changes to the branch but first __ensure to reset any changes in "/tourdejewel" and "/blog-examples" if any__ folders since those are not managed in Wordpress. Then as you commit in few seconds, the changes should be published automatically to production site
 
 10. You can check the site in https://royale.apache.org, and ensure your changes are ok and you see, Disqus widget correctly showing in blog posts and the secure indicator in your browsers as in the following capture:
 
