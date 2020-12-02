@@ -22,7 +22,7 @@ We have done more work on stability over recent months, particularly for the Jew
 
 Work toward the release of version 0.9.8 of the SDK is under way.
 
-We have been working intensively with several users who want to port existing applications from Flex to Apache Royale.
+We have been working intensively with several users who want to port existing applications from Flex to Apache Royale. Each migrating application brings specific challenges; as we answer those challenges, we make Royale stronger and more useful to all users.
 
 We had a lot of activity on social networks, sharing what is happening in Apache Royale as we progress in the project. We think it is important to do this so people outside the project and not following it on a daily basis can get a notion of how we are doing. The numbers are:
 
