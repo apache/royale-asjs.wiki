@@ -1,17 +1,21 @@
 Board Report 2020 12
 
 DESCRIPTION
+
 Apache Royale is a new implementation of the principles of Apache Flex, designed for JavaScript instead of Adobe Flash/AIR runtimes. Apache Royale improves developer productivity in creating applications to run wherever JavaScript runs, including on browsers as well as in Apache Cordova applications, Node, etc.
 
 ISSUES
+
 There are no issues requiring board attention at this time.
 
 RELEASES
+
 Apache Royale 0.9.4 was released on November 14 2018
 Apache Royale 0.9.6 was released on October 1 2019
 Apache Royale 0.9.7 was released on May 13 2020
 
 ACTIVITY
+
 The Royale team offered five presentations at ApacheCon 2020. They are now available as YouTube videos on the Apache channel.
 
 We have done more work on stability over recent months, particularly for the Jewel UI set, which we see more users adopting. We have continued expanding documentation to cover all classes and components for Jewel. We are extending documentation of compiler options that make it possible to reduce the size of a compiled application.
