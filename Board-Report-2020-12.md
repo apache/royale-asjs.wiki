@@ -1,5 +1,5 @@
-Board Report 2020 9
-Andrew Wetmore edited this page on Sep 6 · 3 revisions
+Board Report 2020 12
+
 DESCRIPTION
 Apache Royale is a new implementation of the principles of Apache Flex, designed for JavaScript instead of Adobe Flash/AIR runtimes. Apache Royale improves developer productivity in creating applications to run wherever JavaScript runs, including on browsers as well as in Apache Cordova applications, Node, etc.
 
@@ -10,10 +10,13 @@ RELEASES
 Apache Royale 0.9.4 was released on November 14 2018
 Apache Royale 0.9.6 was released on October 1 2019
 Apache Royale 0.9.7 was released on May 13 2020
-ACTIVITY
-We have done more work on stability over recent months, particularly for the Jewel UI set, which we see more users adopting. We have continued expanding documentation to cover all classes and components for Jewel.
 
-Release of the next version of SDK is on hold pending the release master having available time.
+ACTIVITY
+The Royale team offered five presentations at ApacheCon 2020. They are now available as YouTube videos on the Apache channel.
+
+We have done more work on stability over recent months, particularly for the Jewel UI set, which we see more users adopting. We have continued expanding documentation to cover all classes and components for Jewel. We are extending documentation of compiler options that make it possible to reduce the size of a compiled application.
+
+Work toward the release of version 0.9.8 of the SDK is under way.
 
 We have been working intensively with several users who want to port existing applications from Flex to Apache Royale.
 
@@ -23,18 +26,23 @@ Our Twitter account has 677 (previously 661) followers.
 Our Facebook page has 162 (previously 147) likes.
 Our LinkedIn Group has 140 (previously 131) people.
 Our StackOVerFlow "apache-royale" tag currently has 56 (previously 50) questions.
-We recently added a Slack channel, "royale", in the-asf.slack.com workspace as an experiment to support real-time collaboration.
+Our Slack channel, "royale", in the-asf.slack.com workspace, makes quick team consultations more convenient.
 
 COMMUNITY
+
+Hugo Ferreira became a committer on 5 October 2020.
 Christofer Dutz became a committer on 4 September 2020.
 Raúl Núñez became a committer 26 June 2020.
+
 Mailing list activity:
 users@royale.apache.org:
 
 84 subscribers (increase in the last 3 months was 79)
 23% increase in traffic in the past quarter (277 emails compared to 225)
+
 dev@royale.apache.org:
 
 83 subscribers (increase in the last 3 months was 75)
 66% decrease in traffic in the past quarter (857 emails compared to 2478)
+
 Apache®, Apache Royale, Royale™, and the Royale logo are either registered trademarks or trademarks of the Apache Software Foundation in the United States and/or other countries.
