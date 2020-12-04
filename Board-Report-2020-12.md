@@ -26,8 +26,8 @@ We have been working intensively with several users who want to port existing ap
 
 We had a lot of activity on social networks, sharing what is happening in Apache Royale as we progress in the project. We think it is important to do this so people outside the project and not following it on a daily basis can get a notion of how we are doing. The numbers are:
 
-* Our Twitter account has 677 (previously 661) followers.
-* Our Facebook page has 162 (previously 147) likes.
+* Our Twitter account has 697 (previously 677) followers.
+* Our Facebook page has 170 (previously 162) likes.
 * Our LinkedIn Group has 140 (previously 131) people.
 * Our StackOVerFlow "apache-royale" tag currently has 56 (previously 50) questions.
 * Our Slack channel, "royale", in the-asf.slack.com workspace, makes quick team consultations more convenient.
