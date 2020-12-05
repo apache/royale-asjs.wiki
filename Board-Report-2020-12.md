@@ -16,7 +16,7 @@ RELEASES
 
 ACTIVITY
 
-The Royale team offered five presentations at ApacheCon 2020. They are now available as YouTube videos on the Apache channel.
+The Royale team offered four presentations at ApacheCon 2020. They are now available as YouTube videos on the Apache channel.
 
 We have done more work on stability over recent months, particularly for the Jewel UI set, which we see more users adopting. We have continued expanding documentation to cover all classes and components for Jewel. We are extending documentation of compiler options that make it possible to reduce the size of a compiled application.
 
@@ -28,7 +28,7 @@ We had a lot of activity on social networks, sharing what is happening in Apache
 
 * Our Twitter account has 697 (previously 677) followers.
 * Our Facebook page has 170 (previously 162) likes.
-* Our LinkedIn Group has 140 (previously 131) people.
+* Our LinkedIn Group has 153 (previously 140) people.
 * Our StackOVerFlow "apache-royale" tag currently has 56 (previously 50) questions.
 * Our Slack channel, "royale", in the-asf.slack.com workspace, makes quick team consultations more convenient.
 
