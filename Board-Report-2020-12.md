@@ -29,7 +29,7 @@ We had a lot of activity on social networks, sharing what is happening in Apache
 * Our Twitter account has 697 (previously 677) followers.
 * Our Facebook page has 170 (previously 162) likes.
 * Our LinkedIn Group has 153 (previously 140) people.
-* Our StackOVerFlow "apache-royale" tag currently has 56 (previously 50) questions.
+* Our StackOVerFlow "apache-royale" tag currently has 58 (previously 56) questions.
 * Our Slack channel, "royale", in the-asf.slack.com workspace, makes quick team consultations more convenient.
 
 COMMUNITY
