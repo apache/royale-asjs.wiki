@@ -36,18 +36,12 @@ COMMUNITY
 
 * Hugo Ferreira became a committer on 5 October 2020.
 * Christofer Dutz became a committer on 4 September 2020.
-* Raúl Núñez became a committer 26 June 2020.
 
 Mailing list activity:
 
-users@royale.apache.org:
+* `users@royale.apache.org`: 273 emails compared to 277 in the previous quarter
+* `dev@royale.apache.org`: 781 emails compared to 857 in the previous quarter
 
-84 subscribers (increase in the last 3 months was 79)
-23% increase in traffic in the past quarter (277 emails compared to 225)
-
-dev@royale.apache.org:
-
-83 subscribers (increase in the last 3 months was 75)
-66% decrease in traffic in the past quarter (857 emails compared to 2478)
+[Prepared and submitted by Andrew Wetmore, PMC member, at the direction of the Chair, who was unavailable]
 
 Apache®, Apache Royale, Royale™, and the Royale logo are either registered trademarks or trademarks of the Apache Software Foundation in the United States and/or other countries.
