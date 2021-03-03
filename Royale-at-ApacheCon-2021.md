@@ -6,14 +6,14 @@ This page is for proposing, discussing, assigning, and coordinating our presenta
 
 ## Presentation ideas:
 
--- Your app after Flash
--- Charts, dashboards, data display
--- Localizing your app
--- Building your responsive app
--- Frameworks: Royale and Crux
--- Tips and tricks (stuff that would not make a track by itself but would make people say 'Oh, that's neat' or 'Now I get how to do that'.
---
---
+* Your app after Flash
+* Charts, dashboards, data display
+* Localizing your app
+* Building your responsive app
+* Frameworks: Royale and Crux
+* Tips and tricks (stuff that would not make a track by itself but would make people say 'Oh, that's neat' or 'Now I get how to do that'.
+*
+*
 
 ## Tasks
 
