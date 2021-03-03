@@ -6,6 +6,8 @@ This page is for proposing, discussing, assigning, and coordinating our presenta
 
 ## Presentation ideas:
 
+Goal of five presentations
+
 * Your app after Flash
 * Charts, dashboards, data display
 * Localizing your app
@@ -17,20 +19,20 @@ This page is for proposing, discussing, assigning, and coordinating our presenta
 
 ## Tasks
 
-Select a coordinator - 
-Inform the ApacheCon organizers of interest in the track - done
-Assemble the topics
-Submit the CFP for each presentation in the track
-Assign tasks
-Prepare the assets
-Select the presenters
-Prepare the speaking script(s)
-Prepare downloadable resources
-REHEARSE
-Promote our track to the world
-Non-presenters engage in feedback during presentations
-Lightly edit the recordings of the presentations, under guidance from the ApacheCon team
-Promote the videos (once they are on the Apache YouTube channel) of our presentations
+* Select a coordinator - 
+* Inform the ApacheCon organizers of interest in the track - done
+* Assemble the topics
+* Submit the CFP for each presentation in the track
+* Assign tasks
+* Prepare the assets
+* Select the presenters
+* Prepare the speaking script(s)
+* Prepare downloadable resources
+* REHEARSE
+* Promote our track to the world
+* Non-presenters engage in feedback during presentations
+* Lightly edit the recordings of the presentations, under guidance from the ApacheCon team
+* Promote the videos (once they are on the Apache YouTube channel) of our presentations
 
 ## Other stuff?
 
