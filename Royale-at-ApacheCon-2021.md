@@ -1,4 +1,4 @@
-**ApacheCon At Home** 2021 will take place **September 21-23, 2021**, as a fully-online event.
+**ApacheCon At Home** (ACAH) 2021 will take place **September 21-23, 2021**, as a fully-online event.
 
 Andrew Wetmore has agreed to coordinate the Royale presentation track, unless someone else would like to do it.
 
@@ -33,6 +33,11 @@ Goal of five presentations
 * Non-presenters engage in feedback during presentations
 * Lightly edit the recordings of the presentations, under guidance from the ApacheCon team
 * Promote the videos (once they are on the Apache YouTube channel) of our presentations
+
+## Important info
+
+* The [Call for proposals](https://acah2021.jamhosted.net/) site
+* The ACAH [event website](http://apachecon.com/acah2021) (to become active sometime in March, 2021)
 
 ## Other stuff?
 
