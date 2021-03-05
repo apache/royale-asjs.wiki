@@ -16,9 +16,9 @@ RELEASES
 
 ACTIVITY
 
-One of the committer started improving are of building Apache Royale to distribution package using Maven. There is also significant amount of work around emulation components which helps users smoothly migrate their application from Apache Flex to Royale. We have been working intensively with several users who want to port existing applications from Flex to Apache Royale. Each migrating application brings specific challenges; as we answer those challenges, we make Royale stronger and more useful to all users.
+One of the committers has started improving how we build the Apache Royale distribution package using Maven. There is also a significant amount of work around emulation components, which help users smoothly migrate their application from Apache Flex to Royale. We have been working intensively with several users who want to port existing applications from Flex to Apache Royale. Each migrating application brings specific challenges; as we answer those challenges, we make Royale stronger and more useful to all users.
 
-Work toward release 0.9.8 has been on hold for some time due to unavailability of enough time from any committer to finish whole process. 
+Work toward release 0.9.8 has been on hold for some time due to unavailability of committers to finish the whole process. 
 
 Activity on social media:
 
