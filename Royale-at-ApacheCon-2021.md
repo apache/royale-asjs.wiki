@@ -19,8 +19,8 @@ Goal of five presentations
 
 ## Tasks
 
-* Select a coordinator - 
-* Inform the ApacheCon organizers of interest in the track - done
+* Select a coordinator - _Andrew Wetmore will do it unless someone else would like to_
+* Inform the ApacheCon organizers of interest in the track - **done**
 * Assemble the topics
 * Submit the CFP for each presentation in the track
 * Assign tasks
