@@ -8,11 +8,13 @@ This page is for proposing, discussing, assigning, and coordinating our presenta
 
 Goal of five presentations
 
-* Your app after Flash
-* Charts, dashboards, data display
+* Your app after Flash (general overview of AIR or JS, moving forward with Royale, emulation, rebuilding using Jewel...) 
+* Using external JS libraries in a Royale app - Yishay Weiss
+* Charts, dashboards, data display (focus on using eCharts?)
 * Localizing your app
 * Building your responsive app
-* Frameworks: Royale and Crux
+* Crux: a framework for a Royale app
+* Unit-testing your Royale app
 * Tips and tricks (stuff that would not make a track by itself but would make people say 'Oh, that's neat' or 'Now I get how to do that'.
 *
 *
