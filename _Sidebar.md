@@ -2,8 +2,8 @@
 
 ## Presentations
 
-    - [ApacheCon 2021](Royale-at-ApacheCon-2021)
-    - [ApacheCon 2020](Royale-at-ApacheCon-2020)
+- [ApacheCon 2021](Royale-at-ApacheCon-2021)
+- [ApacheCon 2020](Royale-at-ApacheCon-2020)
 
 ## Tutorials
 
