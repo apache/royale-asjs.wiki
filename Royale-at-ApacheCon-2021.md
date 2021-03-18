@@ -10,12 +10,16 @@ Goal of five presentations
 
 * Your app after Flash (general overview of AIR or JS, moving forward with Royale, emulation, rebuilding using Jewel...) 
 * Using external JS libraries in a Royale app - Yishay Weiss
+* Cross-browser compatibility
+* Beads: where are they, what do they do, and how do I use them?
+* Royale and AMF
+* How can a non-expert contribute to Royale?
 * Charts, dashboards, data display (focus on using eCharts?)
 * Localizing your app
 * Building your responsive app
 * Crux: a framework for a Royale app
 * Unit-testing your Royale app
-* Tips and tricks (stuff that would not make a track by itself but would make people say 'Oh, that's neat' or 'Now I get how to do that'.
+* Tips and tricks (stuff that would not make a track by itself but would make people say 'Oh, that's neat' or 'Now I get how to do that')
 *
 *
 
