@@ -313,7 +313,7 @@ Also make sure that your SVN repos for dist/dev/Royale are updated without confl
 
 Assuming you have set up properly, creating a release candidate involves:
 
-1) Run each [Release Steps job on the CI Server](http://apacheroyaleci2.westus2.cloudapp.azure.com:8080/view/Royale%20Release/) in order.  As each job completes, it will send an email to dev@royale.apache.org explaining what to do next.  The final steps should generate the packages and set up emails to send to the list for vote and discussion.  
+1) Run each [Release Steps job on the CI Server](http://apacheroyaleci2.westus2.cloudapp.azure.com:8080/view/Royale_Release_Steps/) in order.  As each job completes, it will send an email to dev@royale.apache.org explaining what to do next.  The final steps should generate the packages and set up emails to send to the list for vote and discussion.  
 
 For details on each job see: [Release Steps Jobs on Jenkins](Release-Steps-Jobs-On-Jenkins)
 When the vote passes, do
