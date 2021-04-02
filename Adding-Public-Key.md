@@ -31,6 +31,5 @@ The flags like `--non-recursive` are important so you don't pull down all Apache
 
 Then after modifying KEYS, run:
 ```
-svn add
 svn commit -m "adding [MY] key"
 ```
