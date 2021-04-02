@@ -20,7 +20,7 @@ svn update --non-recursive royale
 ```
 If you want to download releases too you can use `svn update --depth infinity royale` instead.
 
-While you're at it, you can also run:
+While you're at it, you can also cd back to 'dist' dir and run:
 
 ```
 svn update --non-recursive dev
