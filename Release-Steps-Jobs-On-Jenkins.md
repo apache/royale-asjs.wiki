@@ -9,7 +9,7 @@ The purpose of verification is to convince the RM that it is safe to GPG sign th
 Current versions are:
 * Java: 1.8.0_152
 * Ant: 1.9.9
-* Maven: Apache Maven 3.6.0
+* Maven: Apache Maven 3.8.1
 
 The Ant source package is verified in a slightly different way.  The verification script clones the tags from the 3 repos onto the RM's computer and builds its own source package.  The result will not binary match what the CI server generated because making it match would require running a Maven plug-in and we don't want to require that everyone who wants to build a release package (for nightly builds and other reasons) have both Ant and Maven.  We only want to require that of RMs for now.  So the verification script runs the Maven plugin on both the CI-generated Ant source package and the RM's generated source package and verifies that they are binary identical.
 
