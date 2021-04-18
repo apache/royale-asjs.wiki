@@ -1,37 +1,41 @@
 **ApacheCon At Home** (ACAH) 2021 will take place **September 21-23, 2021**, as a fully-online event.
 
-Andrew Wetmore has agreed to coordinate the Royale presentation track, unless someone else would like to do it.
+Andrew Wetmore has agreed to coordinate the Royale presentation track.
 
 This page is for proposing, discussing, assigning, and coordinating our presentations.
 
 ## Presentation ideas:
 
-Goal of five presentations
+Goal of five presentations. 
 
-* Your app after Flash (general overview of AIR or JS, moving forward with Royale, emulation, rebuilding using Jewel...) 
+### Top ideas, with presenters when known
+
+* Build the project website with Apache Royale - _Alina Kazi_
 * Using external JS libraries in a Royale app - Yishay Weiss
+* Beads: what they do, where they are, and how to use them in Apache Royale
+* Charts, dashboards, data display in Royale (focus on using eCharts?)
+* Localizing your Royale app
+
+### Other ideas
+* Your app after Flash (general overview of AIR or JS, moving forward with Royale, emulation, rebuilding using Jewel...) 
 * Cross-browser compatibility
-* Beads: where are they, what do they do, and how do I use them?
 * Royale and AMF
 * How can a non-expert contribute to Royale?
-* Charts, dashboards, data display (focus on using eCharts?)
-* Localizing your app
 * Building your responsive app
 * Crux: a framework for a Royale app
 * Unit-testing your Royale app
 * Tips and tricks (stuff that would not make a track by itself but would make people say 'Oh, that's neat' or 'Now I get how to do that')
-*
-*
+
 
 ## Tasks
 
-* Select a coordinator - _Andrew Wetmore will do it unless someone else would like to_
+* Select a coordinator - **done**
 * Inform the ApacheCon organizers of interest in the track - **done**
 * Assemble the topics
+* Select the presenters
 * Submit the CFP for each presentation in the track
 * Assign tasks
 * Prepare the assets
-* Select the presenters
 * Prepare the speaking script(s)
 * Prepare downloadable resources
 * REHEARSE
@@ -43,7 +47,7 @@ Goal of five presentations
 ## Important info
 
 * The [Call for proposals](https://acah2021.jamhosted.net/) site
-* The ACAH [event website](http://apachecon.com/acah2021) (to become active sometime in March, 2021)
+* The ACAH [event website](http://apachecon.com/acah2021) for getting your ticket and checking developments
 
 ## Other stuff?
 
