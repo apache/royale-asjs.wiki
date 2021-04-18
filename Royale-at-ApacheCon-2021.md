@@ -11,10 +11,10 @@ Goal of five presentations.
 ### Top ideas, with presenters when known
 
 * Build the project website with Apache Royale - _Alina Kazi_
-* Using external JS libraries in a Royale app - Yishay Weiss
-* Beads: what they do, where they are, and how to use them in Apache Royale
-* Charts, dashboards, data display in Royale (focus on using eCharts?)
-* Localizing your Royale app
+* Using external JS libraries in a Royale app - _Yishay Weiss_
+* Beads: what they do, where they are, and how to use them in Apache Royale - 
+* Charts, dashboards, data display in Royale (focus on using eCharts?) - 
+* Localizing your Royale app - 
 
 ### Other ideas
 * Your app after Flash (general overview of AIR or JS, moving forward with Royale, emulation, rebuilding using Jewel...) 
