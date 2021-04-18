@@ -44,7 +44,7 @@ There are two unfinished projects to use Royale for building our project site:
 
 * Alex Harui worked on a proof of concept in 2018. The repository is https://github.com/apache/royale-asjs/tree/develop/examples/royale/RoyaleWebsite
 
-* Chris Dutz: "a lot of years ago I built into the Royale build the option to build a static Royale Website with Maven. I tried it out and you currently need to remove the "<head>" block in compiler-repo/src/site/site.xml and in compiler-repo/pom.xml comment out the archiver plugin in line 472-476...if you then run "mvn site" you get a website built in "target/site"...the default uses markdown, I configured it to use asciidoctor. Website content is in "src/site" directory. I stopped working on this a long time ago and therefore the configuration is a bit outdated.
+* Chris Dutz: "a lot of years ago I built into the Royale build the option to build a static Royale Website with Maven. I tried it out and you currently need to remove the `<head>` block in compiler-repo/src/site/site.xml and in compiler-repo/pom.xml comment out the archiver plugin in line 472-476...if you then run "mvn site" you get a website built in "target/site"...the default uses markdown, I configured it to use asciidoctor. Website content is in "src/site" directory. I stopped working on this a long time ago and therefore the configuration is a bit outdated."
 
 
 ## Timeline?
