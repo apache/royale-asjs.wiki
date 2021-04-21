@@ -1,12 +1,15 @@
-The Emulation Components are components designed to emulate, but not guarantee 100% backward-compatibility with Flex components.  There are two sets right now:  MXRoyale contains emulations of UIComponent and other MX components.  SparkRoyale will contain emulation of Spark components
+The Emulation Components are components designed to emulate, but not guarantee, 100% backward-compatibility with Flex components.  There are two sets right now: 
+
+1. MXRoyale contains emulations of UIComponent and other MX components.
+1. SparkRoyale will contain emulation of Spark components
 
 This document has the following sections:
 
-* [Creating An Emulation Component](#creating-an-emulation-component)
-* [Getting An Emulation Component to Run](#getting-an-emulation-component-to-run)
-* [Finishing An Emulation Component](#finishing-an-emulation-component)
+* [Creating an Emulation Component](#creating-an-emulation-component)
+* [Getting an Emulation Component to Run](#getting-an-emulation-component-to-run)
+* [Finishing an Emulation Component](#finishing-an-emulation-component)
 
-## Creating An Emulation Component
+## Creating an Emulation Component
 
 There are two approaches to creating an emulation component.  Which approach to choose depends on what the Flex code for the component looked like and whether there are existing HTML-based components or HTMLElements that can better implement the component than migrating all of that Flex code.  For example, simple controls like Button and TextInput are better implemented as thin wrappers on HTMLElements.  Even Panel and much of DataGrid and AdvancedDataGrid are better implemented on top of the Royale basic components.  That's because those component's Flex code rely on Flash classes that have different behavior in the browser and there are HTMLElements that have the required functionality.
 
@@ -2219,7 +2222,7 @@ spark.skins.SparkSkin:updateDisplayList 	45
 spark.skins.SparkSkin:useChromeColor 	18
 ```
 
-## Getting An Emulation Component To Run
+## Getting an Emulation Component to Run
 
 Once you have finished the stubs for an emulation component, that component should allow the migration application to compile without errors about that component.  But to get the component to actually work, you have to implement code for those stubs.  The key principle for doing that is the use of Composition instead of Inheritance.
 
@@ -2237,7 +2240,7 @@ So far, the mx:Button, mx:CheckBox, mx:RadioButton, mx:TextInput, mx:TextArea, m
 
 A walk-through of getting MX Alert to run can be found here: [Getting MX Alert to Run](getting-mx-alert-to-run)
 
-## Finishing An Emulation Component
+## Finishing an Emulation Component
 
 The current set of running components are not finished.  They do not appear on the screen at roughly the same size and appearance as the Flex components.  We may not bother matching the appearance pixel-for-pixel and we may not match sizes exactly, but we do want the UI controls to be in the same places such that scrollbars aren't forced to appear.
 
