@@ -16,8 +16,8 @@ RELEASES
 
 ACTIVITY
 
-We have several questions from users interesting in using Apache Royale not only for project migration, but also for a new projects. We have been trying to answer some questions, but some of them are staying unanswered due unavailability of volunteers for that. 
-One of the committer is working on optimization for size of application. One user has created MS Word Add-In plugin in Apache Royale.
+We have several questions from users interesting in using Apache Royale not only for project migration, but also for new projects. We have been trying to answer some questions, but some of them are staying unanswered due to unavailability of volunteers for that. 
+One of the committers is working compiler options to improve optimizing the size of a compiled application. One user has created an MS Word Add-In plugin in Apache Royale.
 
 Work toward release 0.9.8 has been on hold for some time due to unavailability of committers to finish the whole process. 
 
