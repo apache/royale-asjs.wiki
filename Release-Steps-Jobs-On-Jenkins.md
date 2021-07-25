@@ -124,6 +124,10 @@ If one of your step fail with following stack trace:
 
 It is highly possible that you need to restart Jenkins slave agent on our Remote machine. Close opened application and double click on slave-agent app placed on our desktop. 
 
+If for some reason you did not get the 'SUCCEEDED' email after the completion of step XX, you can find the template for that email under 
+
+http://apacheroyaleci2.westus2.cloudapp.azure.com:8080/job/Royale_Release_Step_0XX/configure -> Post-build Actions -> Advanced Settings... -> Triggers -> Success -> Advanced...
+
 ## Future Improvements
 
 ### Uploading failures
