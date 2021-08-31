@@ -318,7 +318,7 @@ Assuming you have set up properly, creating a release candidate involves:
 For details on each job see: [Release Steps Jobs on Jenkins](Release-Steps-Jobs-On-Jenkins)
 When the vote passes, do
 1) Verify that your SVN is up to date.  Do an "svn status" on dist/dev and dist/release.  If you have non-Royale folders, they must be up to date otherwise the svn commit will fail.
-2) Run: `ant -f releasecandidate.xml "-Drelease.version=x.y.z" -Drc=1 release`
+2) Run: `ant -f releasecandidate.xml "-Drelease.version=x.y.z" -Drc=n release`
 Don't forget to run push --all in each repo folder
 
 The released artifacts should end up on [dist/release](https://dist.apache.org/repos/dist/release/royale/)
