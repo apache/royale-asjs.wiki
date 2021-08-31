@@ -320,6 +320,7 @@ When the vote passes, do
 1) Verify that your SVN is up to date.  Do an "svn status" on dist/dev and dist/release.  If you have non-Royale folders, they must be up to date otherwise the svn commit will fail.
 2) Run: `ant -f releasecandidate.xml "-Drelease.version=x.y.z" -Drc=n release`
 Don't forget to run push --all in each repo folder
+3) Hit the release button on [Apache Nexus](https://repository.apache.org/#stagingRepositories).
 
 The released artifacts should end up on [dist/release](https://dist.apache.org/repos/dist/release/royale/)
 Don't delete the older release until the mirrors have caught up.  If there is more than one older release in the royale folder, use "svn rm" to delete it.
