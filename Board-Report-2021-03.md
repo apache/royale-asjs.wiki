@@ -1,20 +1,18 @@
-Board Report 2021 03
-
-DESCRIPTION
+## DESCRIPTION
 
 Apache Royale implements the principles of Apache Flex to support development of applications designed for JavaScript instead of Adobe Flash/AIR runtimes. Apache Royale improves developer productivity in creating applications to run wherever JavaScript runs, including on browsers, in Apache Cordova applications, on Node, and on other platforms.
 
-ISSUES
+## ISSUES
 
 There are no issues requiring board attention at this time.
 
-RELEASES
+## RELEASES
 
 * Apache Royale 0.9.4 was released on November 14 2018
 * Apache Royale 0.9.6 was released on October 1 2019
 * Apache Royale 0.9.7 was released on May 13 2020
 
-ACTIVITY
+## ACTIVITY
 
 One of the committers has started improving how we build the Apache Royale distribution package using Maven. There is also a significant amount of work around emulation components, which help users smoothly migrate their application from Apache Flex to Royale. We have been working intensively with several users who want to port existing applications from Flex to Apache Royale. Each migrating application brings specific challenges; as we answer those challenges, we make Royale stronger and more useful to all users.
 
@@ -28,7 +26,7 @@ Activity on social media:
 * Our StackOVerFlow "apache-royale" tag currently has 62 (previously 58) questions.
 * Our Slack channel, "royale", in the-asf.slack.com workspace, makes quick team consultations more convenient.
 
-COMMUNITY
+## COMMUNITY
 
 * Hugo Ferreira became a committer on 5 October 2020.
 * Christofer Dutz became a committer on 4 September 2020.
