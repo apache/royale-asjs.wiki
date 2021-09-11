@@ -15,7 +15,7 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 
-We have released new version of framework 0.9.8. It contains huge amount of changes due to more than a year leap from last releases.
+We have released new version of framework 0.9.8. It contains huge amount of changes due to more than a year elapsing since the previous release.
 
 Activity on social media:
 
