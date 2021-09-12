@@ -15,7 +15,7 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 
-We have released new version of framework 0.9.8. It contains huge amount of changes due to more than a year elapsing since the previous release.
+We have released a new version of the Royale framework, 0.9.8. It contains a huge amount of changes due to more than a year elapsing since the previous release. A large number of the changes are to improve system stability and to replicate features and functions that were present in Apache Flex.
 
 Activity on social media:
 
