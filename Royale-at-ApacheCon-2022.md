@@ -1,4 +1,4 @@
-**ApacheCon At Home** (ACAH) 2021 will take place **September 21-23, 2021**, as a fully-online event.
+We did not make presentations at **ApacheCon At Home** (ACAH) 2021. I thought I would try to get the project organized way early for 2022.
 
 Andrew Wetmore has agreed to coordinate the Royale presentation track.
 
@@ -10,11 +10,11 @@ Goal of five presentations.
 
 ### Top ideas, with presenters when known
 
-* Build the project website with Apache Royale - _Alina Kazi_
+* Build the project website with Apache Royale - 
 * Using external JS libraries in a Royale app - _Yishay Weiss_
 * Beads: what they do, where they are, and how to use them in Apache Royale - _Andrew Wetmore_
 * Charts, dashboards, data display in Royale (focus on using eCharts?) - _Andrew Wetmore_
-* Localizing your Royale app - _Andrew Wetmore_
+* Localizing your Royale app - 
 
 ### Other ideas
 * Your app after Flash (general overview of AIR or JS, moving forward with Royale, emulation, rebuilding using Jewel...) 
@@ -30,7 +30,7 @@ Goal of five presentations.
 ## Tasks
 
 * Select a coordinator - **done**
-* Inform the ApacheCon organizers of interest in the track - **done**
+* Inform the ApacheCon organizers of interest in the track - 
 * Assemble the topics
 * Select the presenters
 * Submit the CFP for each presentation in the track
