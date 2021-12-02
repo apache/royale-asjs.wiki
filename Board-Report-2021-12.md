@@ -15,7 +15,7 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 
-We have increased activity of current active committer who provided many fixes for compiler and UI part of Royale framework. One of the committer introduced Action Script code formatter. We are seeing increased activity on Royale users mailing list with questions regarding some features in Royale. 
+We have increased activity of current active committers who provided many fixes for the compiler and UI parts of the Royale framework. One of the committers introduced and ActionScript code formatter. We are seeing increased activity on the Royale users@ mailing list with questions regarding some features in Royale. 
 
 Activity on social media:
 
