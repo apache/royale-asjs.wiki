@@ -1,1 +1,1 @@
-mx:ComboBox
+spark.components.ComboBox
