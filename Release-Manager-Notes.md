@@ -327,13 +327,13 @@ Don't delete the older release until the mirrors have caught up.  If there is mo
 
 You should also clean up the RC folders on [dist/dev](https://dist.apache.org/repos/dist/dev/royale/)
 
-3) Find the newly created tag on the [GitHub repo tags list](https://github.com/apache/royale-asjs/tags) and create a GitHub release based on that.
+4) Find the newly created tag on the [GitHub repo tags list](https://github.com/apache/royale-asjs/tags) and create a GitHub release based on that.
 
-4) Draft the announcement and send it to dev list.
+5) Draft the announcement and send it to dev list.
 
-5) Wait 48 hours and address any feedback given on the announcement draft.
+6) Wait 48 hours and address any feedback given on the announcement draft.
 
-6) Send the announcement to dev and user lists.
+7) Send the announcement to dev and user lists.
 
 ## Troubleshooting
 
