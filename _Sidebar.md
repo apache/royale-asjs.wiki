@@ -40,7 +40,7 @@
 ## Board Reports
 
 - [Board Report Overview](Board-Report-Overview)
-- [Current Board Report](Board-Report-2021-12)
+- [Current Board Report](Board-Report-2018-6)
 - [Report Archive](Board-Report-Archives)
 
 ## User Manual
@@ -48,6 +48,7 @@
 - [AS2WASM (Actionscript -> WebAssembly)](User-Manual-AS2WASM)
 
 ## RELEASE_NOTES Updates
+- [0.9.9](https://github.com/apache/royale-asjs/blob/apache-royale-0.9.9/RELEASE_NOTES)
 - [0.9.7](Release-Notes-0.9.7)
 - [0.9.6](Release-Notes-0.9.6)
 - [0.9.4](Release-Notes-0.9.4)
