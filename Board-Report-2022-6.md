@@ -16,7 +16,7 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 
-PMC members and community after longer break have successfully released new version of Apache Royale framework. Release contains many improvements to emulation components which has been widely used for migration from Flex. We are seeing a lot of activity related to emulation components and good usage of Jewel module by some of users. One committer has been invited to PMC members based on activities and improvements provided. 
+PMC members and community after longer break have successfully released new version of Apache Royale framework. Release contains many improvements to emulation components which has been widely used for migration from Flex. We are seeing a lot of activity related to emulation components and good usage of Jewel module by some of users. One committer has been invited to PMC members based on activities and improvements provided. We have problems with updating our website for some time, so there are still outdated information related to released version of Apache Royale. 
 
 Activity on social media:
 
