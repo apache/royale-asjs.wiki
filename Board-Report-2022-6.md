@@ -16,14 +16,14 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 
-PMC members and the community, after longer break, have successfully released a new version of the Apache Royale framework. The release contains many improvements to emulation components, which many users depend on for migrating their applications from Flex to Royale. We are seeing a lot of activity related to emulation components and good usage of Jewel modules by some Royale users. One committer has been invited to become a PMC member based on activities and improvements provided. We have had problems with updating our website for some time, so it still has outdated information related to the latest released version of Apache Royale. 
+PMC members and the community, after a long break, have successfully released a new version of the Apache Royale framework. The release contains many improvements to emulation components, which many users depend on for migrating their applications from Flex to Royale. We are seeing a lot of activity related to emulation components and good usage of Jewel modules by some Royale users. One committer has been invited to become a PMC member based on activities and improvements provided. We have had problems with updating our website for some time, so it still has outdated information related to the latest released version of Apache Royale. We have replaced our WordPress-based website with one that integrates well with the Apache build process, and will be updating the site information over the coming weeks. 
 
 Activity on social media:
 
 * Our Twitter account has 718 (previously 719) followers.
 * Our Facebook page has 184 (previously 185) likes.
 * Our LinkedIn Group has 158 (previously 158) people.
-* Our StackOVerFlow "apache-royale" tag currently has 63 (previously 76) questions.
+* Our StackOverFlow "apache-royale" tag currently has 63 (previously 76) questions.
 * Our Slack channel, "royale", in the-asf.slack.com workspace, makes quick team consultations more convenient.
 
 ## COMMUNITY
