@@ -16,7 +16,7 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 
-We are seeing constant activity related to emulation components and good usage of Jewel modules by some Royale users. We have had problems with updating our website for some time, but one of the PMC members moved it to recommended by Infra system called Pelican. We have gained new control over it. Link to the released Royale 0.9.9 has been updated.   
+We are seeing constant activity related to emulation components and good usage of Jewel modules by some Royale users. We have had problems with updating our website for some time, but one of the PMC members moved it to a system, based in Pelican, recommended by Infra. We have gained new control over the website, as we no longer have to edit in an external WordPress system. We have updated the links to released versions of Royale so that the latest version, 0.9.9, appears.   
 
 Activity on social media:
 
