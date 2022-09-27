@@ -47,6 +47,7 @@ When you are happy with your changes, commit them and push. The CI server should
 
 ```
 git commit -m "A description of your changes"
+git push origin master
 ```
 
 ## Notes
