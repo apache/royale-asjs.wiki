@@ -40,7 +40,7 @@
 ## Board Reports
 
 - [Board Report Overview](Board-Report-Overview)
-- [Current Board Report](Board-Report-2022-6)
+- [Current Board Report](Board-Report-2022-12)
 - [Report Archive](Board-Report-Archives)
 
 ## User Manual
