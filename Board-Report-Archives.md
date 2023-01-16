@@ -16,3 +16,4 @@
 - [March 2021](Board-Report-2021-03)
 - [September 2021](Board-Report-2021-09)
 - [March 2022](Board-Report-2022-03)
+- [June 2022](Board-Report-2022-6)
