@@ -16,7 +16,7 @@ There are no issues requiring board attention at this time.
 
 ## ACTIVITY
 
-PMC members and the community after release has started working on new features and more general fixes. One of the PMC has started also slow preparation for the next release. Activity related to emulation components is still quite high which bringing more improvements in that area. One committer has been invited to become a PMC member based on activities and improvements provided.
+PMC members and the community after release has started working on new features and more general fixes. One PMC member has started preparations for the next release. Activity related to emulation components is still quite high, making more improvements available in that area. One committer was invited to become a PMC member based on activities and improvements provided.
 
 Activity on social media:
 
