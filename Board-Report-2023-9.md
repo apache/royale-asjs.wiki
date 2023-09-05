@@ -4,7 +4,7 @@ Apache Royale implements the principles of Apache Flex to support development of
 
 ## Project Status
 
-- Current project status: There are couple of PMC members who are constantly improving some areas of the project and respond to the questions on mailing list.
+- Current project status: There are couple of PMC members who are constantly improving some areas of the project and responding to the questions on mailing list.
 - Issues for the board: There are no issues requiring board attention at this time.
 
 ## Membership Data
@@ -22,7 +22,7 @@ Activity on social media:
 - Our StackOVerFlow "apache-royale" tag currently has 65 questions.
 
 ## Project Activity
-We are seeing among our PMC members activity in several modules of our project. There are providing small improvements/fixes. Compiler part is being even more actively developed by one of our PMC. Unfortunately we don't have any social media activity which is quite important these days - there is no volunteer who would take care of at least weekly news about our activity.
+We are seeing among our PMC members activity in several modules of our project. They are providing small improvements/fixes. Compiler part is being even more actively developed by one of our PMC members. Unfortunately, we don't have any social media activity, which is quite important these days - there is no volunteer who would take care of at least weekly news about our activity.
 
 ## Community Health
 We are seeing fewer emails in our Users list, while our development list is more active recently.
