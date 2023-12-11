@@ -15,7 +15,7 @@
     - [Create project with Maven](Create-Royale-project-with-Maven)
 
 ## Build Development Environment
-- [Mac OS X Development Environment In 5'!](Apache-Royale-OS-X-development-environment-in-five-minutes)
+- [macOS Development Environment In 5 minutes!](Apache-Royale-OS-X-development-environment-in-five-minutes)
 ## Setup & Migration
 - [Source Code Repositories](Apache-Royale-Source-Code-Repositories)
 - [Building From Source](Building-From-Source)
