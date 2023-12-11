@@ -2,7 +2,7 @@
 
 This is a step by step guide on how to install build a development environment on macOS. The tool used in this guide for building Apache Royale is Maven.
 
-1. **Download and Install Xcode** from Apple Mac Store, since this will be required in the next step.
+1. **Download and Install Xcode** from Apple macOS App Store, since this will be required in the next step.
 
 2. **Install Homebrew**. This will software make very easy to install/uninstall the rest of required software pieces.
 
