@@ -1,6 +1,6 @@
 # Five Steps
 
-This is a guide step by step on how to install build a development environment on Mac OS X High Sierra since is the latest official version. The tools used in this guide for build Apache Royale is Maven.
+This is a step by step guide on how to install build a development environment on macOS. The tool used in this guide for building Apache Royale is Maven.
 
 1. **Download and Install Xcode** from Apple Mac Store, since this will be required in the next step.
 
@@ -10,15 +10,14 @@ This is a guide step by step on how to install build a development environment o
 
 Note: this step will download and install latest Xcode Command Line Tools
 
-3. **Install Java**. Latest Java version is 10, you can use latest version with:
+3. **Install Java**. At the time of this writing, the latest Java version is 21. You can install latest version with the following command:
 
-`brew cask install java`
+`brew cask install openjdk`
 
-Or a previous version (Royale needs Java 7 or later. For example for Java 8 you need to do:
+Or a previous version (Royale needs Java 8 or later). For example, to install Java 8, you can run this command:
 
 ```
-brew tap caskroom/versions
-brew cask install java8
+brew cask install openjdk@8
 ```
 
 4. **Install Maven** (latest at the time I write this is 3.5.4)
@@ -29,7 +28,7 @@ brew cask install java8
 
 `brew install git`
 
-From this point you can start cloning Apache Royale repositories. You need at least "compiler", "typedefs" and "asjs" and build in that order. You can go to step 4 in this url:
+From this point you can start cloning Apache Royale repositories. You need at least _royale-compiler_, _royale-typedefs_ and _royale-asjs_, and they should be built in that order. You can go to step 4 in this url:
 
 https://github.com/apache/royale-asjs/wiki/Build-Apache-Royale-with-Maven
 
