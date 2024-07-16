@@ -346,3 +346,12 @@ Run first:
 ```
 export GPG_TTY=$(tty)
 ```
+
+-----
+
+
+Did you hope to test releasecandidate.xml locally, and discovered that it unexpectedly pushed some commits upstream?
+
+This can be fixed by following the [Canceling an RC](#Canceling-an-RC) steps above.
+
+Edit releasecandidate.xml locally and uncomment lines with `<!--<arg value="-DpushChanges=false" />-->` to avoid pushing any commits that the script makes on your behalf.
