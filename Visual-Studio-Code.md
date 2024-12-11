@@ -50,7 +50,7 @@
     }
     ```
 
-  - The '*.mxml*' file will contain:
+  - The '*.mxml*' file in the '*src*' directory will contain:
 
     ```xml
     <?xml version="1.0" encoding="utf-8"?>
