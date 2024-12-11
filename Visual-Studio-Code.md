@@ -1,14 +1,14 @@
-- Download and install [Visual Studio Code](https://code.visualstudio.com/)
+- Download and install [Visual Studio Code](https://code.visualstudio.com/).
 
-- Install the [AS3 & MXML extension for VSCode](https://marketplace.visualstudio.com/items?itemName=bowlerhatllc.vscode-as3mxml) by Bowler Hat LLC. (Searching within VSCode is the easiest way to do this.)
+- Install the [ActionScript & MXML extension for VSCode](https://marketplace.visualstudio.com/items?itemName=bowlerhatllc.vscode-as3mxml) by Bowler Hat LLC. (Searching within VSCode's **Extensions** view is the easiest way to do this.)
 
-- In the Explorer view, there should be a **Create ActionScript Project** button.
+- In the **Explorer** view, if no workspaces are currently open, there should be a **Create ActionScript Project** button.
 
-  <img src="https://github.com/user-attachments/assets/d5ba566a-4882-474e-a98f-bf1420092e2d" style="max-width:min(100%,200px)">
+  <img src="https://github.com/user-attachments/assets/d5ba566a-4882-474e-a98f-bf1420092e2d" height="250" alt="Create ActionScript Project button in Visual Studio Code's Explorer">
 
   (Alternatively, go to the **View** menu and choose **Command Palette…**. Search for and run the **ActionScript: Create New Project…** command.)
 
-  <img src="https://github.com/user-attachments/assets/24f2f3df-30cd-484c-b634-438f286c8462" style="max-width:min(100%,400px)" alt="ActionScript: Create New Project in command palette">
+  <img src="https://github.com/user-attachments/assets/24f2f3df-30cd-484c-b634-438f286c8462" height="100" alt="ActionScript: Create New Project in Visual Studio Code's Command Palette">
 
 - The command will ask you to select a directory for your new ActionScript project.
 
