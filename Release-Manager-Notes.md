@@ -4,7 +4,7 @@ Before starting make sure your public keys [are added to the KEYS file](Adding-P
 
 Royale releases will consist of the bundling of all 3 repos (royale-compiler, royale-typedefs, royale-asjs) into a single source artifact, as well as convenience binaries of Maven artifacts, NPM artifacts and IDE-compatible artifacts.
 
-The release manager must be able to run Maven and Ant and have an Adobe AIR SDK and Adobe Flash SDK ([playerglobal.swc](https://helpx.adobe.com/flash-player/kb/archived-flash-player-versions.html) and [Flash Player Projector Content Debugger](https://www.adobe.com/support/flashplayer/debug_downloads.html)) installed, and environment variables set up.
+The release manager must be able to run Maven and Ant and have an Adobe AIR SDK ([Windows](https://airdownload.adobe.com/air/win/download/32.0/AdobeAIRSDK.zip), [macOS](https://airdownload.adobe.com/air/mac/download/32.0/AdobeAIRSDK.dmg)), [playerglobal.swc](https://fpdownload.macromedia.com/get/flashplayer/updaters/32/playerglobal32_0.swc), and Flash Player Projector Content Debugger ([Windows](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.exe), [macOS](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flashplayer_32_sa_debug.dmg), [Linux](https://fpdownload.macromedia.com/pub/flashplayer/updaters/32/flash_player_sa_linux_debug.x86_64.tar.gz)) installed, and environment variables set up.
 
 * AIR_HOME
 * PLAYERGLOBAL_HOME
