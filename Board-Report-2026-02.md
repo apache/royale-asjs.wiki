@@ -15,7 +15,7 @@ issues at this time..
 Latest release of Apache Royale (0.9.10) was on June 05 2023.
 
 Activity on social media: 
-(andrew: I propose not including this section in this month's report. Or social media activity is minimal.)
+(andrew: I propose not including this section in this month's report. Our social media activity is minimal.)
 
 
 ## Project Activity
