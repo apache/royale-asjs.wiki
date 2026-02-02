@@ -9,10 +9,10 @@ issues at this time..
 
 ## Membership Data
 
-- No new PMC members. Last addition was Hugo Ferreira on 2022-10-27.
-- No new committers. Last addition was María José Esteve on 2021-11-23.
+- No new PMC members. Most recent addition was Alina Kazai on 2024-10-29.
+- No new committers. Most recent addition was María José Esteve on 2021-11-23.
 
-Last release of Apache Royale 0.9.10 was on June 05 2023.
+Latest release of Apache Royale (0.9.10) was on June 05 2023.
 
 Activity on social media: 
 (andrew: I propose not including this section in this month's report. Or social media activity is minimal.)
