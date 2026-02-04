@@ -4,9 +4,9 @@
 
 ## Transferring Beads
 
-It is possible to transfer beads from one component strand to another, but it must be done at the right point within the strand life cycle.
+It is possible to transfer beads from one component strand to another, but you must do it at the right point within the strand life cycle.
 
-Consider the Royale Panel component. The Panel is a composite component that uses a Container to hold the contents of the Panel. When you right something like:
+Consider the Royale Panel component. The Panel is a composite component that uses a Container to hold the contents of the Panel. When you write something like:
 
     <js:Panel>
         <js:beads>
