@@ -32,5 +32,6 @@
 - [October 2025](Board-Report-10-2025)
 - [February 2026](Board-Report-02-2026)
 - March 2026
+- June 2026
 - September 2026
 - December 2026
