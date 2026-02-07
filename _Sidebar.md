@@ -41,6 +41,7 @@
 - [Compiler speed improvements](compiler-speed-improvements)
 - [Port the compiler Java code to another language](porting-compiler-code)
 - [Support for Markdown](support-for-markdown)
+- [ExternsJS Development](externsjs-development)
 
 
 
