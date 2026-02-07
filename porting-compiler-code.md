@@ -1,0 +1,1 @@
+Harbs says, "some of the agents are good at porting code. It would be interesting to let an agent loose to try to port the compiler from Java to something else. (Rust, maybe?)
