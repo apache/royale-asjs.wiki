@@ -35,7 +35,7 @@
 - [CI Server Setup](CI-Server-Setup)
 
 ## To Add
-- [Improvements to TypeDefs](typdefs-improvements)
+- [Improvements to Typedefs](typedefs-improvements)
 - [Button States](feature-button-states)
 - [Support for Royale on Tailwind](tailwind-support)
 - [Compiler speed improvements](compiler-speed-improvements)
