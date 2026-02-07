@@ -34,8 +34,17 @@
 ## Continuous Integration (CI) Server
 - [CI Server Setup](CI-Server-Setup)
 
-## Missing Features
-[Button States](feature-button-states)
+## To Add
+- [Improvements to TypeDefs](typdefs-improvements)
+- [Button States](feature-button-states)
+- [Support for Royale on Tailwind](tailwind-support)
+- [Compiler speed improvements](compiler-speed-improvements)
+- [Port the compiler Java code to another language](porting-compiler-code)
+- [Support for Markdown](support-for-markdown)
+
+
+
+
 
 ## Board Reports
 
