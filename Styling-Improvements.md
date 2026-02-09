@@ -33,3 +33,9 @@ The end result would be that all the CSS would be completely dynamic and would n
 - Using stylesheets might be more performant. (Not sure about that.)
 - Using stylesheets give much more flexibility for styling
 - It addresses pain points like hover behavior.
+
+In “Royale” css, is there any way to declare default properties to be assigned to bead classes? i.e. something like this (ignore the exact syntax)
+
+IBeadLayout: ClassReference("org.apache.royale.html.beads.layouts.FlexLayout”),vertical:true;
+
+The idea being it would create a FlexLayout, set the vertical property to true and add the bead. Being able to declare properties on beads would allow reusing beads for declaring CSS defaults with slight differences in different cases.
