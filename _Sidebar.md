@@ -36,6 +36,7 @@
 
 ## To Add
 - [Improvements to Typedefs](typedefs-improvements)
+- [Improve Royale styling](styling-improvements)
 - [Button States](feature-button-states)
 - [Support for Royale on Tailwind](tailwind-support)
 - [Compiler speed improvements](compiler-speed-improvements)
