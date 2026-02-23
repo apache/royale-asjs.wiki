@@ -348,7 +348,9 @@ As part of evaluating a release candidate, PMCs may choose to run the _ApproveRo
     ant -f ApproveRoyale.xml -Drelease.version=x.y.z -Drc=1 main-no-download
     ```
 
-    By default, if no target is specified, the `main` target will run. In this case, the `main-no-download` target is selected instead. This will use the source and binary distributions in the current directory, instead of downloading them.
+    Replace `x.y.z` with the version of the current release. Set the `rc` to the appropriate value for the upcoming release candidate.
+
+    By default, if no target is specified, the `main` target will run. In this case, the `main-no-download` target is selected instead. This will use the source and binary distributions from the current directory, instead of downloading them from the server. This makes it possible to run the script with source and binary distributions before they are uploaded.
 
 ## Troubleshooting
 
