@@ -355,3 +355,18 @@ Did you hope to test releasecandidate.xml locally, and discovered that it unexpe
 This can be fixed by following the [Canceling an RC](#Canceling-an-RC) steps above.
 
 Edit releasecandidate.xml locally and uncomment lines with `<!--<arg value="-DpushChanges=false" />-->` to avoid pushing any commits that the script makes on your behalf.
+
+### Testing the Approval Script
+
+As part of evaluating a release candidate, PMCs may choose to run the _ApproveRoyale.xml_ script. The release manager may run this script locally before submitting artifacts for approval.
+
+1. Create an empty directory.
+1. Copy ApproveRoyale.xml into the same directory.
+1. Copy the source and binary distributions into the same directory.
+1. Run the following command in a terminal:
+
+    ```sh
+    ant -f ApproveRoyale.xml -Drelease.version=x.y.z -Drc=1 main-no-download
+    ```
+
+    By default, if no target is specified, the `main` target will run. In this case, the `main-no-download` target is selected instead. This will use the source and binary distributions in the current directory, instead of downloading them.
