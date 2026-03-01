@@ -26,10 +26,10 @@
 - [March 2024](Board-Report-03-2024)
 - [June 2024](Board-Report-06-2024)
 - [September 2024](Board-Report-09-2024)
-- [December 2024](Board-Report-12-2024)
+- [December 2024](Board-Report-2024-12)
 - [March 2025](Board-Report-03-2025)
 - [June 2025](Board-Report-06-2025)
-- [October 2025](Board-Report-10-2025)
+- [October 2025](Board-Report-2025-10)
 - [February 2026](Board-Report-2026-02)
 - March 2026
 - June 2026
