@@ -16,7 +16,7 @@ Community changes, past quarter:
 - No new committers. Last addition was María José Esteve on 2021-11-23.
 
 ## Project Activity:
-Mainly minor bug fixes. Some progress in improving integration with 3rd party JS libs. Also, work was done to integrate some of new AS3 language features in to Royale.
+Mainly minor bug fixes. Some progress in improving integration with 3rd party JS libs. Also, work was done to integrate some of new AS3 language features into Royale.
 
 ## Community Health:
 Community health remains reasonably good, with some users showing interest in joining the project, while others moving on.
