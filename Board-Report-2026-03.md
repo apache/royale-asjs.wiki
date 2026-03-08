@@ -4,8 +4,7 @@ related to improving developer productivity in creating applications for
 wherever Javascript runs (and other runtimes)
 
 ## Project Status:
-Current project status: The project is productive, working on final fixes and
-extensions to the code before starting on the new release. A number of
+Current project status: The project is productive, and beginning work on the long-awaited 1.0.0 release. A number of
 conversations are in progress about possible future work. 
 
 There are no issues for the Board at this time.
