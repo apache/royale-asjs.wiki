@@ -1,7 +1,7 @@
 ## Description:
 The mission of Apache Royale is the creation and maintenance of software 
 related to improving developer productivity in creating applications for 
-wherever Javascript runs (and other runtimes)
+wherever JavaScript runs (and other runtimes).
 
 ## Project Status:
 Current project status: The project is productive, and beginning work on the long-awaited 1.0.0 release. A number of
