@@ -12,4 +12,11 @@ Anyone can submit items for the report at any time.  The PMC members receive an 
 
 **It is important to remember to use the REFLOW button when submitting the report.**  It shows the board that the PMC chair respects the board's task of reading all of these reports and having consistent appearance in the tools they use to read reports is good etiquette.  It is also a good idea to remove the markdown 'markup' like the double-hashes that denote headers.  And also check that REFLOW didn't remove line breaks and stick the content on the same line as the header.
 
-Report can be sent through https://reporter.apache.org/wizard/
+## Reporting tools
+
+The report can be created and submitted through 
+
+  - https://reporter.apache.org/wizard/
+  - https://agenda.apache.org/
+
+You can update the report, if needed, using either tool, and the update replaces the original submission.
