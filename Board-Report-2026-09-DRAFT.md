@@ -17,7 +17,9 @@ No new committers. Last addition was María José Esteve on 2021-11-23.
 
 There are active conversations, many related to work on the coming releases and to prepare Royale for AI-related submissions and use. A codegraph generator for Royale framework code is in development. The objective is to make AI agents more efficient and effective when working with Royale applications. We have started discussing whether to make use of the Apache Trusted Releases (ATR) platform when it becomes available.
 
-Work on the 1.0.0 release continues.
+We released Apache Royale Compiler Build Tools 1.2.2 and Apache Royale Compiler JBurg Types 1.1.1.
+
+Voting is in progress on the Apache Royale 1.0.0 release.
 
 
 # Community Health:
