@@ -9,7 +9,7 @@ Current project status: The project is productive, and working on the 1.0.0 rele
 There are no issues for the Board at this time.
 
 ## Membership Data:
-Apache Royale was founded 2017-09-19 (9 years ago) There are currently 20 committers and 17 PMC members in this project. The Committer-to-PMC ratio is roughly 1:1.
+Apache Royale was founded 2017-09-19 (9 years ago). There are currently 20 committers and 17 PMC members in this project. The Committer-to-PMC ratio is roughly 1:1.
 
 No new PMC members. Last addition was Alina Kazi on 2024-11-02. No new committers. Last addition was María José Esteve on 2021-11-23. The PMC is currently discussing inviting a new, active contributor to become a committer.
 
